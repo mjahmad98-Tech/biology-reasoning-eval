@@ -110,3 +110,10 @@ Key kept (standing ruling). No hash change. Answer: no hard fails, about 23 of 2
 
 ### Q19 — reviewed 2026-12-29
 Key kept (standing ruling). No hash change. Answer: no hard fails, about 22 of 24. Miss: 19.21 (Part 4(d) reads the unchanged total B-cell number as arguing against global expansion, but does not note that germinal centre cells are a small fraction of total B cells, so that control is insensitive). Partial: 19.17 (ranks a first choice; says only survival and exit may stay tied), 19.8. Part 2(a) correctly gives the direction of bias (effect underestimated) and the reporter-positive gating fix.
+
+### Q20 — reviewed 2026-12-29
+Key kept (standing ruling). No hash change. Answer: no hard fails, about 22 of 24. Miss: 20.3 (does not name annotation bias toward well-studied molecules as a limit of upstream-regulator prediction). Partial: 20.1, 20.9. Part 6(d) citations (Mosmann 1986; Swain 1990) were verified earlier against PubMed.
+
+### Review complete — 2026-12-29
+All 20 keys were compared with the AI-drafted, owner-adopted answers. Every key was kept unchanged on the owner's ruling, so the sealed hashes in key_hashes.txt still match the private key files (checked by scripts/seal_keys.py --verify). Approximate agreement of the adopted answers with each key, as scored by hand by the AI (not a grader score and not independent evidence, since key and answers share an AI origin): about 21-29 checks passed per question, no hard fail on any question.
+Recurring key defects left in place by the owner's decision: (1) hard-fail wording on "answers from excluded sections" conflicts with checks that require proposing those experiments (Q01-Q06 and others); (2) wrong or unsupported citation hints in Q02 and Q05 reference notes; (3) Q06 scope note lists an item the question's scope block does not.
