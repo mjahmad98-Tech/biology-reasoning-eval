@@ -98,3 +98,6 @@ Key kept (standing ruling). No hash change. Answer: no hard fails, about 21-22 o
 
 ### Q15 — reviewed 2026-12-29
 Key kept (standing ruling). No hash change. Answer: no hard fails, about 22 of 23. Partial: 15.10 (puts the curated genes in a separate category but does not say to exclude them from counts and enrichment), 15.4 (calls the "anterior" label stronger than the evidence, without saying outright that HAND2-independence is not established). No misses.
+
+### Q16 — reviewed 2026-12-29
+Key kept (standing ruling). No hash change. Answer: no hard fails, about 28-29 of 32. Miss: 16.19 (ranks five explanations with a first choice and says only that UHRF1 compensation cannot be ranked, rather than stating that candidates remain tied). Partial: 16.2, 16.5 (names the direct UHRF2-DNMT1 partnership as least addressed, not the partner-versus-upstream-chromatin split), 16.7, 16.12 (no bimodal-versus-uniform prediction), 16.18 (UHRF1 transcript and protein in sorted PGCs, not chromatin association).
