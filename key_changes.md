@@ -70,3 +70,6 @@ Answer set: AI-drafted, owner-adopted. Key unchanged; owner ruled to keep it. No
 ### Standing ruling — 2026-12-29
 After Q06 the owner ruled: keep the key for every remaining question (Q07-Q20) and review them all without stopping for a ruling on each. Each is logged below as "key kept (standing ruling)". No key hash changes.
 
+
+### Q07 — reviewed 2026-12-29
+Key kept (standing ruling). No hash change. Answer: no hard fails, about 25 of 29. Misses: 7.7 (population dilution of a mark in ~23% of cells), 7.21 (no note that Panel 5 lacks an expression comparison for the MTF2 rescue proteins), 7.28 (names integration site and transformed line, not the artificial tethered initiator, as the most limiting feature). Partial: 7.24 (fraction readout described as penetrance, not as a digital/bistable signature). Hard-fail wording as in earlier questions.
