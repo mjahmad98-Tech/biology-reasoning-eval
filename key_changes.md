@@ -86,3 +86,6 @@ Key kept (standing ruling). No hash change. Answer: no hard fails, about 22 of 2
 
 ### Q11 — reviewed 2026-12-29
 Key kept (standing ruling). No hash change. Answer: no hard fails, about 25 of 28. Misses: 11.4 (lists transcription as a possible cause of the DVL2 rise but never says nothing in the card measures DVL2 transcript), 11.13 (does not note that a nuclear rise is expected if total DVL2 rises, so translocation is not shown). Partial: 11.2, 11.21. Directions in the answer match the data card (DVL2 rises on FRMD3 knockdown; MG132 reverses the FRMD3-driven loss).
+
+### Q12 — reviewed 2026-12-29
+Key kept (standing ruling). No hash change. Answer: no hard fails, about 22-23 of 23; no clear miss. Slightly soft on 12.6 (says 1 µM is "close to, but below" the 1,250 nM IC50 and expects partial inhibition, rather than stating sub-half-maximal engagement outright). The parent-compound comparison in Part 4(d) comes from the question itself, not from outside knowledge.
