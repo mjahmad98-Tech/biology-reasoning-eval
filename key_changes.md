@@ -95,3 +95,6 @@ Key kept (standing ruling). No hash change. Answer: no hard fails, about 22 of 2
 
 ### Q14 — reviewed 2026-12-29
 Key kept (standing ruling). No hash change. Answer: no hard fails, about 21-22 of 23. Partial: 14.8 (says the triple mutant shows the rescue requires Jarid2, not that it runs through mark-dependent PRC2.2 recruitment), 14.13 (reads the tissue specificity as balance-dependent or indirect, not clearly as a structural effect). Answer inconsistency: the Part 3 ranking numbers do not match the numbered list (ranked first is a Jarid2-dependent alternative PRC2 route, which is list item 3, not item 1); the tie between the top two is still declared.
+
+### Q15 — reviewed 2026-12-29
+Key kept (standing ruling). No hash change. Answer: no hard fails, about 22 of 23. Partial: 15.10 (puts the curated genes in a separate category but does not say to exclude them from counts and enrichment), 15.4 (calls the "anterior" label stronger than the evidence, without saying outright that HAND2-independence is not established). No misses.
