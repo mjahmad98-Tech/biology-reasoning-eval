@@ -107,3 +107,6 @@ Key kept (standing ruling). No hash change. Answer: no hard fails, about 21 of 2
 
 ### Q18 — reviewed 2026-12-29
 Key kept (standing ruling). No hash change. Answer: no hard fails, about 23 of 24. Partial: 18.13 (a legend sentence with n and the patient count, but no test, estimate or interval written into it). No misses. The answer's reading of the antioxidant argument (premise about the untrained condition is the step that does not follow) matches the key.
+
+### Q19 — reviewed 2026-12-29
+Key kept (standing ruling). No hash change. Answer: no hard fails, about 22 of 24. Miss: 19.21 (Part 4(d) reads the unchanged total B-cell number as arguing against global expansion, but does not note that germinal centre cells are a small fraction of total B cells, so that control is insensitive). Partial: 19.17 (ranks a first choice; says only survival and exit may stay tied), 19.8. Part 2(a) correctly gives the direction of bias (effect underestimated) and the reporter-positive gating fix.
