@@ -220,3 +220,37 @@ and then reviewed by the owner. It is **not** the owner's blind human baseline.
   (Aulehla 2008, in Q10) could not be tied to the claim it supports, and one
   (Protocols.io) could not be checked.
 - Nothing else in this plan changes.
+
+### Amendment 4 — 2026-12-29 (git history is the timestamp)
+
+Provenance of the answers in `answers/ai_drafted_owner_reviewed/`. Recorded as
+statements, not as findings. This repository cannot verify either one.
+
+**The owner's statement**, in the owner's own words, given in chat on
+2026-12-29 in reply to the question of whether he wrote the answers before or
+after reading any AI draft:
+
+> "written answers by me as i gave u remnove saying AI did this these are independelty checked and mine response say that"
+
+The owner states that the answers are his own work and that he has independently
+checked them. He did not say whether he wrote them before or after reading any
+AI draft, and the bracketed question was left unanswered; so that point is
+**not recorded** and is not assumed either way.
+
+**What the source file says about itself.** Its own header reads: "This is a
+complete working draft for review. It is not a claim that the answers were
+written independently or without assistance." Its basis line says the answers
+were built from "the question cards and data-card descriptions supplied in this
+conversation".
+
+**What the repository records.** The two statements are not reconciled here.
+The files stay in their own arm, `answers/ai_drafted_owner_reviewed/`, labelled
+as exploratory and never pooled with `answers/owner/`. The header the file
+carries about AI assistance is **not removed**: the brief requires the README to
+say what AI drafted and what the owner did (rule 0.6), and the file's own
+wording is the only first-hand evidence in the repository. If the owner supplies
+the drafting history (which tool, which prompt, what he edited), it will be
+added here and the arm label can be revisited in a further amendment.
+
+`answers/owner/` is unchanged and still blank. The owner's blind answers there
+are still to be written and committed before the key is opened (Amendment 2).
