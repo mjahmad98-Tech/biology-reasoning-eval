@@ -83,3 +83,6 @@ Key kept (standing ruling). No hash change. Answer: no hard fails, about 24 of 2
 ### Q10 — reviewed 2026-12-29
 Key kept (standing ruling). No hash change. Answer: no hard fails, about 22 of 23; the closest match to the key so far. Partial: 10.15 (names intermediate phase offsets, not a phase-reading molecule). Part 1(c) is more cautious than the key (says the design does not isolate phase from every other difference between regimes), which is acceptable.
 - Citation loose end closed: the source paper itself cites Aulehla et al. 2008 for the LuVeLu reporter line and for Mesp2 control by signalling gradients, and Lauschke et al. 2013 for the 2D ex vivo culture. The Q10 Part 6(d) citations therefore match the source paper's own use. This supersedes the earlier "unresolved" note in answers/ai_drafted_citation_check.md, which was written from the abstract alone.
+
+### Q11 — reviewed 2026-12-29
+Key kept (standing ruling). No hash change. Answer: no hard fails, about 25 of 28. Misses: 11.4 (lists transcription as a possible cause of the DVL2 rise but never says nothing in the card measures DVL2 transcript), 11.13 (does not note that a nuclear rise is expected if total DVL2 rises, so translocation is not shown). Partial: 11.2, 11.21. Directions in the answer match the data card (DVL2 rises on FRMD3 knockdown; MG132 reverses the FRMD3-driven loss).
