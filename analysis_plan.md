@@ -175,4 +175,21 @@ The owner will answer **all 20** questions blind, not only the 10 drawn.
 - Not changed by this amendment: the plan's earlier provision that the owner
   adjudicates the key for the questions outside the draw. Because the owner
   will now already have answered those questions blind, any such adjudication
-  happens only after those answers are committed.
+  happens only after those answers are committed. (Superseded in part by
+  Amendment 2 below, which sets the timing for all 20.)
+
+### Amendment 2 — 2026-12-29 (git history is the timestamp)
+
+Made by the owner, before any owner answer was written and before any model was
+run.
+
+Because the owner answers all 20 questions blind, the key for **every**
+question, not only the secondary 10, is opened and reviewed only after all 20
+answers are committed. No key is reviewed question by question as each answer
+is finished. Until that commit exists, the key stays sealed and unread, and the
+owner confirms in each answer file that no key or reference answer was seen.
+
+After all 20 answers are committed, the owner may review the keys and adjudicate
+any of them. Every disagreement between an answer and the key is recorded in
+`key_changes.md` with the owner's decision, and any key change is logged there
+with its new hash, before any model is graded.
