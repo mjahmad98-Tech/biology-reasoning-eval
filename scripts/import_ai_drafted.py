@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Split an AI-drafted, owner-reviewed answer file into answers/ai_drafted_owner_reviewed/.
+"""Split an AI-drafted, owner-adopted answer file into answers/ai_drafted_owner_adopted/.
 
 The answer text is copied unchanged. Only the header is replaced, because the
 source file's header claimed question hashes that do not match the committed
@@ -14,7 +14,7 @@ import re
 import sys
 
 REPO = pathlib.Path(__file__).resolve().parents[1]
-OUT = REPO / "answers" / "ai_drafted_owner_reviewed"
+OUT = REPO / "answers" / "ai_drafted_owner_adopted"
 TOK = re.compile(r"[a-z0-9]+")
 
 
@@ -47,7 +47,7 @@ def main(src):
         answer = re.sub(r"\n---\s*$", "\n", answer)
         qhash = sha((REPO / "questions" / f"{q}.md").read_bytes())
         header = (
-            f"# AI-drafted, owner-reviewed answer — {q}\n\n"
+            f"# AI-drafted, owner-adopted answer — {q}\n\n"
             "Set: AI-DRAFTED ARM. This is **not** a blind human answer and is never\n"
             "pooled with answers/owner/.\n"
             f"Question: questions/{q}.md\n"

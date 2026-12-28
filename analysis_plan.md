@@ -254,3 +254,22 @@ added here and the arm label can be revisited in a further amendment.
 
 `answers/owner/` is unchanged and still blank. The owner's blind answers there
 are still to be written and committed before the key is opened (Amendment 2).
+
+### Amendment 5 — 2026-12-29 (git history is the timestamp)
+
+Made by the owner, before any model was run and with the key sealed and unread.
+
+The arm created in Amendment 3 is relabelled **"AI-drafted, owner-adopted"** at
+the owner's choice, and its folder is renamed from
+`answers/ai_drafted_owner_reviewed/` to `answers/ai_drafted_owner_adopted/`.
+Amendments 3 and 4 keep the old name as written; they are history.
+
+- Meaning of the label: an AI model drafted the answers; the owner reviewed them
+  and states that he stands behind them as his position. The AI-assistance
+  disclosure stays in every file header, the README and this plan.
+- The arm remains exploratory, is graded by the same judge and rubric, is
+  reported on its own line, and is never pooled with `answers/owner/` or used in
+  the primary outcome. The label does not make it a blind human baseline.
+- Answer text is unchanged. Only file headers and folder name changed.
+- `answers/owner/` is still blank; the owner's blind answers are still to be
+  written and committed before the key is opened (Amendment 2).

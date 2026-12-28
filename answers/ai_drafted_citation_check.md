@@ -1,4 +1,4 @@
-# Citation check for the AI-drafted, owner-reviewed answers
+# Citation check for the AI-drafted, owner-adopted answers
 
 Checked 2026-12-29 against PubMed (title, authors, journal, year, volume, pages).
 "Exists" means the reference matches a PubMed record. "Claim" says whether the
