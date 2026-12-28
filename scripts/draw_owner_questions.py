@@ -39,10 +39,16 @@ def parts_of(question_md: str):
     return re.findall(r"^### (Part \d+ — .+)$", question_md, re.M)
 
 
-def template(qid: str, qhash: str, parts) -> str:
+def template(qid: str, qhash: str, parts, secondary: bool = False) -> str:
     body = "\n\n".join(f"## {p}\n\n" for p in parts)
+    tag = (
+        "Set: SECONDARY (not in the pre-registered draw; analysed as exploratory)\n"
+        if secondary else
+        "Set: PRIMARY (drawn by the pre-registered seeded draw)\n"
+    )
     return (
         f"# Owner answer — {qid}\n\n"
+        f"{tag}"
         f"Question: questions/{qid}.md\n"
         f"Question file SHA-256 at draw: {qhash}\n\n"
         "Status: NOT YET ANSWERED\n"
@@ -56,8 +62,33 @@ def template(qid: str, qhash: str, parts) -> str:
     )
 
 
+def make_secondary():
+    """Blank templates for the 10 questions not in the primary draw.
+
+    Reads draw_record.json (never modifies it) and never overwrites a file.
+    Added by the dated amendment in analysis_plan.md.
+    """
+    record = json.loads((REPO / "draw_record.json").read_text(encoding="utf-8"))
+    out_dir = REPO / "answers" / "owner"
+    made = []
+    for q in record["owner_adjudicates_key"]:
+        target = out_dir / f"{q}.md"
+        if target.exists():
+            print(f"refusing to overwrite {target.name}")
+            return 1
+        text = (REPO / "questions" / f"{q}.md").read_text(encoding="utf-8")
+        qhash = hashlib.sha256(text.replace("\r\n", "\n").encode("utf-8")).hexdigest()
+        target.write_text(template(q, qhash, parts_of(text), secondary=True),
+                          encoding="utf-8", newline="\n")
+        made.append(q)
+    print("secondary templates:", " ".join(made))
+    return 0
+
+
 def main():
     sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+    if "--secondary" in sys.argv[1:]:
+        return make_secondary()
     hash_file = REPO / "key_hashes.txt"
     if not hash_file.exists():
         print("key_hashes.txt not found: run seal_keys.py and commit it first")

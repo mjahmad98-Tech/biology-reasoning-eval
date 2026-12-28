@@ -155,4 +155,24 @@ is stated next to the result so a null is not read as "no effect".
 
 ## plan_changes
 
-None.
+### Amendment 1 — 2026-12-29 (git history is the timestamp)
+
+Made by the owner, after the seeded draw and before any owner answer was
+written and before any model was run.
+
+The owner will answer **all 20** questions blind, not only the 10 drawn.
+
+- The 10 questions drawn by the seeded draw (Q01, Q02, Q03, Q06, Q07, Q08, Q10,
+  Q11, Q17, Q18) remain the **pre-registered primary owner set**. Section 5's
+  owner reference line uses these 10, as originally written.
+- The owner's answers to the other 10 (Q04, Q05, Q09, Q12, Q13, Q14, Q15, Q16,
+  Q19, Q20) are **secondary and exploratory**. They are reported separately,
+  labelled as such, and are not pooled with the primary set in any estimate.
+- Blank templates for the secondary 10 are in `answers/owner/`, marked
+  "SECONDARY" in each file. `draw_record.json` is unchanged.
+- Nothing else in this plan changes. The primary outcome, decision rule,
+  judge, and limitations are as committed. The key stays sealed and unread.
+- Not changed by this amendment: the plan's earlier provision that the owner
+  adjudicates the key for the questions outside the draw. Because the owner
+  will now already have answered those questions blind, any such adjudication
+  happens only after those answers are committed.
