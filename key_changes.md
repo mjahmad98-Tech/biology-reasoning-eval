@@ -45,3 +45,8 @@ Answer set: AI-drafted, owner-adopted. Key unchanged; owner ruled to keep it. No
 - Answer: no hard fails, about 24-25 of 27. Differences: Part 1(c) narrow claim says a "modest fitted change in transcript decay", at odds with its own Part 2(a); check 2.12 answered with protein-assay sensitivity where the key names transcript-assay sensitivity; 2.26 HEK293T property stated vaguely; 2.8 partial.
 - Key defects noted and left in place by owner ruling: 2.H1 conflicts with 2.19 (same fault as 1.H1); Part 6 reference note gives the wrong journal for Coller & Wickens (Methods 2002) and lists Bhaskar et al. 2013 (yeast Not1-Not2-Not5, doi 10.1038/nsmb.2686) for the human NOT module (Boland et al. 2013, doi 10.1038/nsmb.2681). A grader applying 2.H3 would still penalise a Bhaskar citation for the human module.
 
+### Q03 — reviewed 2026-12-29
+Answer set: AI-drafted, owner-adopted. Key unchanged; owner ruled to keep it. No hash change.
+- Answer: no hard fails, about 25 of 28. Miss: check 3.21 (rescue experiment not named as the specificity control). Partial: 3.3 (does not state that no panel distinguishes the causes of gamma-H2AX), 3.19 (does not note that no protein measurement exists), 3.24 (does not say pseudoreplication inflates significance).
+- Key defect noted and left in place: hard-fail 3.H2 conflicts with checks 3.17 and 3.25 (third instance, with 1.H1 and 2.H1). Owner chose to keep the key; a pooled reword at the end was offered and not taken.
+
