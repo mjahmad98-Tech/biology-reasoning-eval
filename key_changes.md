@@ -62,3 +62,11 @@ Answer set: AI-drafted, owner-adopted. Key unchanged; owner ruled to keep it. No
 - Answer's Part 6(d) citations verified against the source paper's reference list (Duboule et al. Protocols.io 2018, ref 81; Beccari et al. Nature 2018, ref 37; Yoshida et al. J Biol Chem 1990, ref 6): all correct.
 - Key defect noted and left in place: the Part 6(d) reference note expects van den Brink / Baillie-Johnson / Turner, which is not what the source paper cites, so hard-fail 5.H3 could penalise a correct citation. Hard-fail wording (5.H1 vs 5.19) is a fifth instance of the earlier pattern. Owner chose to keep the key.
 
+### Q06 — reviewed 2026-12-29
+Answer set: AI-drafted, owner-adopted. Key unchanged; owner ruled to keep it. No hash change.
+- Answer: no hard fails, about 23 of 28. Misses: 6.4 (names general sufficiency as weakest, not the dose claim), 6.7 (does not name directness as the inference not licensed), 6.26 (states the dose generalisation without the enzyme-versus-amount confound). Partial: 6.6, 6.8, 6.13.
+- Key defect noted and left in place: the key's scope note and hard-fail 6.H1 list "H3K27me3/H2AK119ub synergy" as out of scope, which is not in the question's own scope block (eight other marks, DNA-motif series, H3K36me3, differentiation, memory). Hard-fail wording as in earlier questions.
+
+### Standing ruling — 2026-12-29
+After Q06 the owner ruled: keep the key for every remaining question (Q07-Q20) and review them all without stopping for a ruling on each. Each is logged below as "key kept (standing ruling)". No key hash changes.
+
