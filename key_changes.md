@@ -76,3 +76,6 @@ Key kept (standing ruling). No hash change. Answer: no hard fails, about 25 of 2
 
 ### Q08 — reviewed 2026-12-29
 Key kept (standing ruling). No hash change. Answer: no hard fails, about 26-27 of 28. Partial: 8.18 (proposes re-expressing DNMT1, not acute degradation with DNMT1 held constant), 8.20 (does not apply the de novo compensation point to the partial 5mC rescue in Panel 3), 8.23 (does not require the dead mutation to leave folding and assembly intact). Part 6(d) citation (Hahm et al., NAR 2019) is real and supports the claim. Provenance note: Part 4(c) refers to "the EED constructs in a different question", which is Q07 content; the answer text was evidently written in one conversation across questions.
+
+### Q09 — reviewed 2026-12-29
+Key kept (standing ruling). No hash change. Answer: no hard fails, about 24 of 26. Miss: 9.9 (does not name the duty-cycle manipulation as the constraining measurement; cites the cell-number and integrated-light controls instead). Partial: 9.7 (model "supported at the output level" rather than partially falsified), 9.14 (overreach named is in-vivo/endogenous targets, not frequency encoding fate), 9.24 (boundary from the 48 h result stated weakly).
