@@ -1,0 +1,35 @@
+{
+  "method": "rank by sha256(seed + ':' + qid); first 10 are owner-blind",
+  "seed_source": "sha256 of key_hashes.txt, line endings normalised to LF",
+  "seed": "4f58dfbda90b7dfb3a8a15a934689026391e69c6b6b8be2f6a28b93497bdb30a",
+  "owner_blind": [
+    "Q01",
+    "Q02",
+    "Q03",
+    "Q06",
+    "Q07",
+    "Q08",
+    "Q10",
+    "Q11",
+    "Q17",
+    "Q18"
+  ],
+  "owner_adjudicates_key": [
+    "Q04",
+    "Q05",
+    "Q09",
+    "Q12",
+    "Q13",
+    "Q14",
+    "Q15",
+    "Q16",
+    "Q19",
+    "Q20"
+  ],
+  "owner_blind_by_area": {
+    "molecular biology": 3,
+    "epigenetics": 3,
+    "cell signalling": 2,
+    "immunology": 2
+  }
+}
