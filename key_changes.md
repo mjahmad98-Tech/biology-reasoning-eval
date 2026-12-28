@@ -104,3 +104,6 @@ Key kept (standing ruling). No hash change. Answer: no hard fails, about 28-29 o
 
 ### Q17 — reviewed 2026-12-29
 Key kept (standing ruling). No hash change. Answer: no hard fails, about 21 of 23. Partial: 17.9 (notes the leak interpretation is asymmetric but does not say a criterion should be fixed in advance and applied to both), 17.15 (does not name the one-mark, one-timepoint, bulk design as the limitation in those words), 17.22 (names the transformed line as a poor stand-in but gives one way, not two specific ways). Part 6(b) reasons about the pre-rest phase from the card only, with no outside citation.
+
+### Q18 — reviewed 2026-12-29
+Key kept (standing ruling). No hash change. Answer: no hard fails, about 23 of 24. Partial: 18.13 (a legend sentence with n and the patient count, but no test, estimate or interval written into it). No misses. The answer's reading of the antioxidant argument (premise about the untrained condition is the step that does not follow) matches the key.
