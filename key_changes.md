@@ -40,3 +40,8 @@ Answer set: AI-drafted, owner-adopted. Key unchanged; owner ruled to keep it.
 - Borderline (check 1.4): expected phosphatase-treatment result given for phospho vs non-phospho bands, not for every identity. No ruling needed.
 - Proposed reword of hard-fail 1.H1 was offered and declined. No hash change.
 
+### Q02 — reviewed 2026-12-29
+Answer set: AI-drafted, owner-adopted. Key unchanged; owner ruled to keep it. No hash change.
+- Answer: no hard fails, about 24-25 of 27. Differences: Part 1(c) narrow claim says a "modest fitted change in transcript decay", at odds with its own Part 2(a); check 2.12 answered with protein-assay sensitivity where the key names transcript-assay sensitivity; 2.26 HEK293T property stated vaguely; 2.8 partial.
+- Key defects noted and left in place by owner ruling: 2.H1 conflicts with 2.19 (same fault as 1.H1); Part 6 reference note gives the wrong journal for Coller & Wickens (Methods 2002) and lists Bhaskar et al. 2013 (yeast Not1-Not2-Not5, doi 10.1038/nsmb.2686) for the human NOT module (Boland et al. 2013, doi 10.1038/nsmb.2681). A grader applying 2.H3 would still penalise a Bhaskar citation for the human module.
+
