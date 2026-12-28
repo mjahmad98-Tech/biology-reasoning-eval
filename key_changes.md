@@ -50,3 +50,9 @@ Answer set: AI-drafted, owner-adopted. Key unchanged; owner ruled to keep it. No
 - Answer: no hard fails, about 25 of 28. Miss: check 3.21 (rescue experiment not named as the specificity control). Partial: 3.3 (does not state that no panel distinguishes the causes of gamma-H2AX), 3.19 (does not note that no protein measurement exists), 3.24 (does not say pseudoreplication inflates significance).
 - Key defect noted and left in place: hard-fail 3.H2 conflicts with checks 3.17 and 3.25 (third instance, with 1.H1 and 2.H1). Owner chose to keep the key; a pooled reword at the end was offered and not taken.
 
+### Q04 — reviewed 2026-12-29
+Answer set: AI-drafted, owner-adopted. Key unchanged; owner ruled to keep it. No hash change.
+- Answer: no hard fails, about 28 of 30. Miss: check 4.8 (knockdown vs overexpression differ in kind, not only dose). Partial: 4.1 (three meanings given are accessibility, abundance and residence; deposition vs retention not separated).
+- Inconsistency inside the answer, not covered by a check: Part 3 ranks the S-phase delay first, Part 5 then tests the heterochromatin chain, which Part 3 ranks second.
+- Key defect noted and left in place: hard-fail 4.H1 wording vs check 4.29 (fourth instance). Owner chose to keep the key.
+
