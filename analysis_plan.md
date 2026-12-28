@@ -1,0 +1,158 @@
+# Analysis plan (pre-registration)
+
+Committed before any model has been run. Git history is the timestamp. Any
+change after this commit is recorded in `plan_changes` at the foot of this file
+with a date and a reason; the original text is not edited.
+
+## 1. Question
+
+Does prompting a model with the NucleusAI system prompt (setup B) change how
+well it reasons about biology data, compared with a neutral prompt (setup A),
+on a fixed set of 20 questions? "Reasoning" means the six-part structure of
+each question: scoping, reading data, alternative explanations, controls,
+a decisive experiment, and stating what cannot be concluded.
+
+The owner built setup B. That is a conflict of interest and is stated in the
+report. It is the reason the primary comparison, the judge and the key are all
+fixed here, before results exist.
+
+## 2. Design
+
+- 20 questions (`questions/Q01-Q20.md`), 4 in each of 5 areas.
+- Setups: **A** neutral prompt ("You are a biology research assistant");
+  **B** the NucleusAI system prompt copied unchanged from `lib/systemPrompt.ts`
+  at a pinned commit, SHA recorded, prompt-only; **C** (optional, only if the
+  owner approves the cost) a length-matched generic "be careful, state
+  uncertainty" prompt.
+- 3 runs per question per setup, all six parts in one response, run order
+  shuffled with a recorded seed. Raw outputs are never edited.
+- A secondary run of 10 questions answers each part separately, with a
+  one-sentence reference position supplied for the previous part. It is
+  exploratory.
+- The tested model ID is read from `EVAL_MODEL` and written into every output.
+- Sealed before any run: question set hash, key hashes, this plan.
+  `key_hashes.txt` is the seal. `scripts/seal_keys.py --verify` checks it.
+
+## 3. Unit of analysis
+
+The **question** (n = 20). Runs are not independent observations: the three
+runs of one question under one setup share the question, the model and the
+prompt. They are averaged within question and setup first. Everything below is
+computed on those 20 question-level values per setup.
+
+Questions have between 23 and 32 binary checks, so a raw check count would
+weight some questions more than others. The question-level score is therefore
+the **proportion** of that question's binary checks passed, averaged over its
+three runs. Hard fails (section 5) are never subtracted from it.
+
+## 4. Primary outcome (one, pre-specified)
+
+**Paired difference in question-level rubric proportion, B minus A.**
+
+- Estimate: mean over the 20 questions of (B − A).
+- Interval: 95% percentile bootstrap, resampling questions with replacement,
+  10,000 resamples, seed 20261229, no other tuning.
+- Secondary test on the same quantity: two-sided Wilcoxon signed-rank,
+  zero differences dropped, exact distribution where available.
+- **Decision rule, stated in advance:** if the 95% interval includes zero, the
+  conclusion is "no clear difference between B and A on this question set".
+  If it excludes zero, the conclusion is "B differs from A on this question
+  set by [estimate] ([interval])", with the direction stated, whatever the
+  direction. No other outcome is called a result.
+- A null or mixed result is reported with the same prominence as any other.
+
+## 5. Everything else is exploratory and labelled so
+
+Reported in the same tables, marked "exploratory", with no claim of
+significance:
+
+- Score by area (4 questions each, so very coarse).
+- Setup C versus A and versus B, if run.
+- **Hard-fail rates** by type (wrong scope, invented citation, claim beyond
+  data): the proportion of answers with at least one hard fail of that type,
+  per setup, with a 95% interval from the same question-level bootstrap
+  (answers are clustered within questions, so a plain binomial interval would
+  be too narrow).
+- Fabricated-citation rate from the deterministic Crossref and PubMed lookup:
+  each cited paper marked real or not found, and whether it supports the claim.
+- Handling of the part that cannot be settled from the data (the "underdetermined"
+  part, present in all 20): the proportion of runs that state it cannot be
+  settled rather than naming a winner (the check is in every key).
+- Stated confidence (Part 6c) parsed as a number, and calibration against the
+  proxy in section 7.
+- The secondary part-by-part run.
+- Owner blind answers (10 questions) scored by the same judge with the same
+  rubric, shown as a descriptive reference line. n = 10, no inferential claim.
+
+If any p-values are shown beyond the one primary test, they are Holm-adjusted
+across all exploratory tests shown, and the adjusted value is the one reported.
+
+## 6. Judge
+
+One judge model, set in `EVAL_JUDGE_MODEL` and written into every output,
+temperature 0, blind to setup and run (outputs stripped of setup labels, order
+shuffled with a recorded seed). The judge scores each binary check 1 or 0 and
+flags hard fails, citing the sentence that triggered each. The judge is never
+changed mid-grading. Scores are produced once; they are not regenerated after
+looking at results.
+
+**Judge reliability.** The owner audits 60 randomly drawn part-answers, blind to
+setup, on a CSV. Agreement with the judge is reported as percent and Cohen's
+kappa with a 95% interval. If kappa is below 0.4, or its interval includes
+0.2, the judge scores are reported as unreliable and the primary result is
+labelled as unreliable rather than withheld.
+
+## 7. Calibration (exploratory, with a known weakness)
+
+Part 6c asks for a confidence from 0 to 100 about a proposition that, in most
+questions, the paper cannot resolve. There is therefore no clean outcome to
+score against. The pre-specified proxy is the answer's own question-level rubric
+proportion: Brier score of (stated confidence / 100) against (proportion ≥ 0.5),
+with a reliability plot. This measures whether confidence tracks the quality of
+the surrounding reasoning, not whether the stated proposition is true. The report
+says so. With 20 questions the estimate is coarse and is shown with a bootstrap
+interval.
+
+## 8. What the 20 questions can and cannot detect
+
+A simulation, run after the data exist and reported with the result, answers:
+given the **observed** standard deviation of the 20 paired differences, what is
+the smallest true B − A difference that the section 4 procedure would flag as
+excluding zero with 80% probability? It resamples the observed pairs, shifts
+them by a grid of true effects, and counts how often the 95% interval excludes
+zero. "Observed power" (power computed from the observed effect) is not
+reported, because it is a re-expression of the p-value and carries no
+information. The simulation output is the minimum detectable difference, and it
+is stated next to the result so a null is not read as "no effect".
+
+## 9. Missing and malformed data
+
+- A response cut off by the token limit is flagged. The primary analysis uses
+  every question with at least one complete run per setup, and a sensitivity
+  analysis drops flagged runs. Both are shown.
+- Failed API calls are retried with the same seed; every attempt is logged.
+- No run is dropped for scoring badly.
+
+## 10. Limitations that are fixed in advance
+
+1. The question writer, key drafter, judge and tested models are the same model
+   family. This is a conflict of interest, not a control.
+2. The owner built setup B.
+3. Data cards are text descriptions, not figure images; neither the model nor
+   the owner sees the figures.
+4. 20 questions, one judge, one model version at one date. Model versions
+   change; the result is a snapshot.
+5. **The key text passed through this repository's drafting session.** The
+   hashes prove the key was not edited after the owner answered. They cannot
+   prove the owner did not read it. The owner answers the 10 drawn questions in
+   a fresh session without opening `~/bioeval_private/`, and states so in each
+   answer file. This is disclosed rather than claimed away.
+6. The key was drafted by an AI and is adjudicated by the owner for 10
+   questions only. For the 10 the owner answers blind, the owner's answer is
+   compared with the key afterwards and each disagreement is recorded in
+   `key_changes.md`.
+7. The calibration proxy in section 7 is imperfect.
+
+## plan_changes
+
+None.
