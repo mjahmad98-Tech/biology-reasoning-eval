@@ -307,3 +307,16 @@ record, without first writing blind answers in `answers/owner/`.
   blind human answers exist in this repository.
 - `answers/owner/` stays in place, blank, as a record that blind answers were
   not collected.
+
+### Amendment 7 — 2026-12-29 (git history is the timestamp; made before any model run)
+Source: the owner's written instruction in chat, summarised here and not a quotation of anything the owner wrote in a file.
+What changes:
+1. **Setups B and C are dropped.** No NucleusAI system prompt is used, and no length-matched prompt. Only Setup A is run: the plain model with the neutral system prompt "You are a biology research assistant." The README and report will say plainly that there is **no between-setup comparison and no claim about NucleusAI or any prompt**.
+2. **Scope of the run:** 20 questions x 3 runs = 60 responses, all six parts in one response, run order shuffled with the draw seed. The secondary part-by-part run is not done.
+3. **No API.** Generation and judging go through the `claude` command-line tool, using the same isolation approach as the owner's hcc-audit-agent runner: a fresh session per case, an empty temporary folder outside this repo, no file, shell or web tools, no session persistence. The tested model is `claude-sonnet-5-6` for every run and is recorded in every output file. The judge model is `claude-opus-5-6`, run through the same CLI, blind to nothing except that it is not told anything about setup (there is only one), shuffled order, temperature not settable through the CLI (see limitation below).
+4. **No dollar budget cap.** `EVAL_BUDGET_USD` no longer applies. If usage limits stop a run, it resumes where it stopped and never re-runs a finished case (one output file per case; existing files are skipped).
+5. **The primary analysis is now descriptive, not a B-vs-A comparison.** Reported with intervals: per-question rubric score with a 95% bootstrap interval over questions; invented or unsupported citation rate with Wilson intervals; scope-compliance rate; handling of underdetermined questions; calibration (Brier score and reliability plot); run-to-run variation; and judge-versus-owner agreement (percent and Cohen's kappa with an interval) on 60 blind part-answers. The paired B-minus-A primary outcome, its decision rule and the Wilcoxon secondary in sections 2 and 4 are **withdrawn**; no confirmatory hypothesis test remains, and everything is descriptive.
+6. **Order of work:** key review for the owner's ruling; run Setup A; judge; owner audit CSV; report, charts, README, tests and secret scan; Upwork draft. Each stage is committed. Nothing is pushed until the owner says so.
+Known consequence for the judge section: the Claude Code CLI does not expose a temperature setting, so "judge at temperature 0" is replaced by "judge scores each part-answer once with fixed prompt and fixed model, plus a repeat on a 20% random subset to measure judge self-agreement". This weakens the reproducibility claim and is stated as a limitation.
+Unchanged: the sealed keys, the draw, the owner reference line being the AI-drafted, owner-adopted set (Amendments 5 and 6), `answers/owner/` staying blank, and the rule that no key is changed after judging begins.
+
