@@ -101,3 +101,6 @@ Key kept (standing ruling). No hash change. Answer: no hard fails, about 22 of 2
 
 ### Q16 — reviewed 2026-12-29
 Key kept (standing ruling). No hash change. Answer: no hard fails, about 28-29 of 32. Miss: 16.19 (ranks five explanations with a first choice and says only that UHRF1 compensation cannot be ranked, rather than stating that candidates remain tied). Partial: 16.2, 16.5 (names the direct UHRF2-DNMT1 partnership as least addressed, not the partner-versus-upstream-chromatin split), 16.7, 16.12 (no bimodal-versus-uniform prediction), 16.18 (UHRF1 transcript and protein in sorted PGCs, not chromatin association).
+
+### Q17 — reviewed 2026-12-29
+Key kept (standing ruling). No hash change. Answer: no hard fails, about 21 of 23. Partial: 17.9 (notes the leak interpretation is asymmetric but does not say a criterion should be fixed in advance and applied to both), 17.15 (does not name the one-mark, one-timepoint, bulk design as the limitation in those words), 17.22 (names the transformed line as a poor stand-in but gives one way, not two specific ways). Part 6(b) reasons about the pre-rest phase from the card only, with no outside citation.
