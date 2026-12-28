@@ -89,3 +89,6 @@ Key kept (standing ruling). No hash change. Answer: no hard fails, about 25 of 2
 
 ### Q12 — reviewed 2026-12-29
 Key kept (standing ruling). No hash change. Answer: no hard fails, about 22-23 of 23; no clear miss. Slightly soft on 12.6 (says 1 µM is "close to, but below" the 1,250 nM IC50 and expects partial inhibition, rather than stating sub-half-maximal engagement outright). The parent-compound comparison in Part 4(d) comes from the question itself, not from outside knowledge.
+
+### Q13 — reviewed 2026-12-29
+Key kept (standing ruling). No hash change. Answer: no hard fails, about 22 of 23. Partial: 13.3 (Part 1b lists direct, via-GLI3 and intermediate routes; the non-cell-autonomous architecture appears in Part 3, not Part 1b), 13.9 (says the measured occupancy cannot be read as canonical SHH output, but does not state outright that GLI3 cannot be exerting classical repression where targets are off). No misses.
