@@ -193,3 +193,30 @@ After all 20 answers are committed, the owner may review the keys and adjudicate
 any of them. Every disagreement between an answer and the key is recorded in
 `key_changes.md` with the owner's decision, and any key change is logged there
 with its new hash, before any model is graded.
+
+### Amendment 3 — 2026-12-29 (git history is the timestamp)
+
+Made at the owner's choice, before any model was run and with the key still
+sealed and unread.
+
+The owner supplied a file of answers to all 20 questions that, by its own
+header, was drafted by an AI model in a conversation outside this repository
+and then reviewed by the owner. It is **not** the owner's blind human baseline.
+
+- The files are stored in `answers/ai_drafted_owner_reviewed/`, with the
+  answer text unchanged, correct question hashes, and a provenance header.
+  `scripts/import_ai_drafted.py` made them. SHA-256 of the source file:
+  `2f1de17cd56f195de8c2dfa6888be914ea9627ec74c671462f7f1d9d8e14c7bb`.
+- This is a separate, **exploratory** arm: "AI-drafted, owner-reviewed". It is
+  graded by the same judge and rubric as the model outputs, reported on its own
+  line, and never pooled with `answers/owner/` or used in the primary outcome.
+- `answers/owner/` stays blank. The owner's blind answers, primary 10 and
+  secondary 10, are still to be written by the owner and committed before the
+  key is opened (Amendment 2).
+- The AI model, its prompt, and the owner's review edits are not recorded. This
+  is a limitation of the arm and is stated wherever it is reported.
+- The 11 references the file lists as outside sources were checked against
+  PubMed (`answers/ai_drafted_citation_check.md`): none invented; one
+  (Aulehla 2008, in Q10) could not be tied to the claim it supports, and one
+  (Protocols.io) could not be checked.
+- Nothing else in this plan changes.
