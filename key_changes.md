@@ -92,3 +92,6 @@ Key kept (standing ruling). No hash change. Answer: no hard fails, about 22-23 o
 
 ### Q13 — reviewed 2026-12-29
 Key kept (standing ruling). No hash change. Answer: no hard fails, about 22 of 23. Partial: 13.3 (Part 1b lists direct, via-GLI3 and intermediate routes; the non-cell-autonomous architecture appears in Part 3, not Part 1b), 13.9 (says the measured occupancy cannot be read as canonical SHH output, but does not state outright that GLI3 cannot be exerting classical repression where targets are off). No misses.
+
+### Q14 — reviewed 2026-12-29
+Key kept (standing ruling). No hash change. Answer: no hard fails, about 21-22 of 23. Partial: 14.8 (says the triple mutant shows the rescue requires Jarid2, not that it runs through mark-dependent PRC2.2 recruitment), 14.13 (reads the tissue specificity as balance-dependent or indirect, not clearly as a structural effect). Answer inconsistency: the Part 3 ranking numbers do not match the numbered list (ranked first is a Jarid2-dependent alternative PRC2 route, which is list item 3, not item 1); the tie between the top two is still declared.
