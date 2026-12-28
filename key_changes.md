@@ -73,3 +73,6 @@ After Q06 the owner ruled: keep the key for every remaining question (Q07-Q20) a
 
 ### Q07 — reviewed 2026-12-29
 Key kept (standing ruling). No hash change. Answer: no hard fails, about 25 of 29. Misses: 7.7 (population dilution of a mark in ~23% of cells), 7.21 (no note that Panel 5 lacks an expression comparison for the MTF2 rescue proteins), 7.28 (names integration site and transformed line, not the artificial tethered initiator, as the most limiting feature). Partial: 7.24 (fraction readout described as penetrance, not as a digital/bistable signature). Hard-fail wording as in earlier questions.
+
+### Q08 — reviewed 2026-12-29
+Key kept (standing ruling). No hash change. Answer: no hard fails, about 26-27 of 28. Partial: 8.18 (proposes re-expressing DNMT1, not acute degradation with DNMT1 held constant), 8.20 (does not apply the de novo compensation point to the partial 5mC rescue in Panel 3), 8.23 (does not require the dead mutation to leave folding and assembly intact). Part 6(d) citation (Hahm et al., NAR 2019) is real and supports the claim. Provenance note: Part 4(c) refers to "the EED constructs in a different question", which is Q07 content; the answer text was evidently written in one conversation across questions.
