@@ -273,3 +273,37 @@ Amendments 3 and 4 keep the old name as written; they are history.
 - Answer text is unchanged. Only file headers and folder name changed.
 - `answers/owner/` is still blank; the owner's blind answers are still to be
   written and committed before the key is opened (Amendment 2).
+
+### Amendment 6 — 2026-12-29 (git history is the timestamp)
+
+Made by the owner, before the key was opened, before any model was run.
+Committed first; the key is opened only after this commit exists.
+
+The owner directs that the key be opened and compared with his answers now,
+treating the answers in `answers/ai_drafted_owner_adopted/` as his answers of
+record, without first writing blind answers in `answers/owner/`.
+
+- **This departs from Amendment 2**, which required all 20 blind owner answers in
+  `answers/owner/` to be committed before the key is opened. That condition is
+  not met in its letter: `answers/owner/` is still blank. The owner has chosen
+  to proceed; this amendment records that it is a deviation and why it
+  matters (below).
+- **Check done before opening:** for all 20 questions, the question hash in each
+  answer header, the hash of the committed question file and the sealed hash in
+  `key_hashes.txt` are identical.
+- **Consequence for the design.** The owner reference line in section 5 is now
+  the AI-drafted, owner-adopted answers, for the 10 originally drawn questions
+  (Q01, Q02, Q03, Q06, Q07, Q08, Q10, Q11, Q17, Q18) as the primary set and the
+  other 10 as secondary. It is **not** a blind human baseline and is labelled
+  "AI-drafted, owner-adopted" wherever it appears. Any statement about "human"
+  performance is withdrawn from the plan; the line shows what an AI-drafted
+  answer set, adopted by the owner, scores against the key.
+- **Consequence for the key.** The key was drafted by an AI model and the adopted
+  answers were also drafted by an AI model. Agreement between them is therefore
+  not independent evidence that the key is right. The owner adjudicates each
+  disagreement on the merits and each decision is logged in `key_changes.md`,
+  with new hashes for any key change, before any model is graded.
+- The blind-answers limitation in section 10 is replaced by: no independent,
+  blind human answers exist in this repository.
+- `answers/owner/` stays in place, blank, as a record that blind answers were
+  not collected.
