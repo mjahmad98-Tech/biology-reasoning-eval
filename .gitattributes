@@ -1,0 +1,6 @@
+# stable line endings so the 12-word overlap test behaves identically on any clone
+* text=auto eol=lf
+*.py text eol=lf
+*.md text eol=lf
+*.csv text eol=lf
+*.json text eol=lf

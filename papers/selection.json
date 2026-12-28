@@ -1,0 +1,106 @@
+[
+  {
+    "id": "Q01", "area": "molecular biology", "pmcid": "PMC13443452",
+    "results_contains": "CTDP1 degron/knockdown in human cells; Pol II CTD phospho-state westerns (Ser2P/Ser5P/Ser7P and an intermediate), phosphatase assays on recombinant protein, ChIP-seq and ChIP-qPCR for Pol II and Mediator, PRO-seq, co-IP, subcellular fractionation, splicing readouts; replicate counts stated in captions.",
+    "verification_note": "Full text read from PMC XML. Title, journal, year, DOI, author list and licence taken from the article XML, not from memory. Not on the owner's original list: added to fill the molecular-biology (transcription) slot. Has the phospho-western panels the brief asked for and a direction-ambiguity hook (a phosphorylation intermediate)."
+  },
+  {
+    "id": "Q02", "area": "molecular biology", "pmcid": "PMC13809886",
+    "results_contains": "SHFL depletion/overexpression in human cells; immunoblots of CCR4-NOT subunits, tethered-reporter and luciferase decay assays, mRNA half-life measurements, RNA-seq and RT-qPCR of target transcripts, CNOT3 dependence tested by knockdown; replicate numbers in captions.",
+    "verification_note": "Full text read from PMC XML; metadata and licence from the XML. Not on the owner's original list: added to fill the molecular-biology (RNA degradation) slot. Clean knockdown-plus-rescue logic with reporter and endogenous readouts."
+  },
+  {
+    "id": "Q03", "area": "molecular biology", "pmcid": "PMC12709183",
+    "results_contains": "Two CRISPR frameshift alleles of tatdn2 in medaka (Oryzias latipes); germ-cell counts from live imaging across embryonic stages, R-loop immunofluorescence with the S9.6 antibody plus RNase H/III/T1 specificity controls, gammaH2AX and PARP1 foci counts, fragmented-nuclei and TUNEL apoptosis scoring, qRT-PCR of germ-cell and gonadal somatic markers, whole-mount in situ hybridisation.",
+    "verification_note": "Full text read from PMC XML; metadata and licence from the XML. Not on the owner's original list: added to fill the molecular-biology (DNA repair) slot. The organism is medaka, not zebrafish or mouse. Readouts are imaging and qRT-PCR rather than western blot, and the paper reports no antibody against the protein at all, so the Data card must not imply either."
+  },
+  {
+    "id": "Q04", "area": "molecular biology", "pmcid": "PMC11023358",
+    "results_contains": "CFDP1 knockdown/knockout in human cells; immunoblots of CFDP1 and partners, ChIP of pericentric heterochromatin marks, immunofluorescence of spindle and centromere markers, RAN GTPase activity assays, rescue with wild-type and mutant constructs, mitotic phenotype quantification with replicate counts.",
+    "verification_note": "Full text read from PMC XML; metadata and licence from the XML. Not on the owner's original list: added to fill the molecular-biology (protein stability / chromatin) slot. Rescue plus knockdown makes it suitable for the clonal-effects and compensation parts."
+  },
+
+  {
+    "id": "Q05", "area": "epigenetics", "pmcid": "PMC12900649",
+    "results_contains": "Mouse ESCs given transient trichostatin A (HDAC inhibition) then washed out; histone-acetylation westerns, ATAC-seq, RNA-seq, Hi-C/Capture-C style 3D contact maps before, during and after treatment, differentiation into NPCs and gastruloids, PRC1 dependence of retained loops; replicate numbers stated.",
+    "verification_note": "On the owner's list as 'Paldi et al., Nat Genet 2026, 58:404, doi 10.1038/s41588-025-02489-4'. DOI resolves to PMC12900649; title, author list, volume and pages were taken from the XML and should be read off papers.csv rather than from the original note. Full text read. Strong 'memory after the stimulus is gone' structure, which is the underdetermined-answer case the brief wants."
+  },
+  {
+    "id": "Q06", "area": "epigenetics", "pmcid": "PMC11176084",
+    "results_contains": "Targeted epigenome editing at endogenous loci in mouse ESCs; dCas9-effector recruitment with reporter and endogenous-gene readouts, CUT&RUN for H3K4me3, H3K27me3, H3K36me3 and H2AK119ub, ATAC-seq, RNA-seq, release-of-recruitment time courses for memory, combinations of marks and TF motifs; replicate counts given.",
+    "verification_note": "On the owner's list as 'Hackett lab, Nat Genet 2024, doi 10.1038/s41588-024-01706-w'. DOI resolves to PMC11176084; full text read. Author list and exact title in papers.csv come from the XML. This is the systematic-epigenome-editing paper the note described."
+  },
+  {
+    "id": "Q07", "area": "epigenetics", "pmcid": "PMC11078181",
+    "results_contains": "Human cell reporter system for heritable Polycomb silencing; release-and-follow silencing assays by flow cytometry, ChIP for H3K27me3 and H2AK119ub1, PRC2 and vPRC1 mutant alleles including an H3K27me3-binding-deficient EED and an MTF2 DNA-binding mutant, qPCR of reporter and endogenous targets, co-IP between Polycomb complexes.",
+    "verification_note": "On the owner's list as 'Sci Adv 2024, doi 10.1126/sciadv.adl4529'. DOI resolves to PMC11078181; full text read. Separation-of-function mutants make it a good source for the alternative-explanations part."
+  },
+  {
+    "id": "Q08", "area": "epigenetics", "pmcid": "PMC11377572",
+    "results_contains": "LSD1 knockout and catalytically dead LSD1 knock-in mouse ESCs; westerns for LSD1, DNMT and demethylase partners, whole-genome bisulfite and RNA-seq, ChIP for LSD1 and associated factors, rescue with catalytic-dead construct separating scaffolding from enzymatic activity; replicate numbers stated.",
+    "verification_note": "REPLACEMENT. The owner's list had 'Holoch et al., Nat Genet 2021 (Polycomb transcriptional memory in cis)'. That paper is PMID 34782763 and has no PMC record, so no open-access full text is available and rule 1 forbids writing a question from the abstract. Replaced with this CC BY paper, full text read from PMC XML. It keeps the epigenetics slot and adds a catalytic-versus-scaffolding contrast, which is a textbook default the paper complicates."
+  },
+
+  {
+    "id": "Q09", "area": "cell signalling", "pmcid": "PMC12823063",
+    "results_contains": "Engineered HEK293T and H9 hESC lines for optogenetic control and live reporter readout of Wnt signalling; frequency-swept light stimulation with live beta-catenin reporter traces, a model prediction of anti-resonance tested against measured response amplitude, mesodermal differentiation scored by marker expression and flow cytometry under different stimulation frequencies.",
+    "verification_note": "On the owner's list as 'Rosen et al., eLife 2026, doi 10.7554/eLife.107794 (Wnt anti-resonance)'. DOI resolves to PMC12823063; title confirmed from the XML as an anti-resonance paper; full text read. Readouts are live reporter traces and flow, not western blots, so the Data card must not imply blots."
+  },
+  {
+    "id": "Q10", "area": "cell signalling", "pmcid": "PMC5847172",
+    "results_contains": "Mouse presomitic mesoderm explants and a dynamic Wnt signalling reporter; live imaging of Wnt and Notch reporter oscillations along the PSM, microfluidic entrainment with pulsed pathway modulators, measured phase shift between the two oscillators, segmentation phenotype scored when the phase relationship is forced; replicate numbers stated.",
+    "verification_note": "On the owner's list as 'Sonnen et al., Cell 2018 (Wnt-Notch oscillation phase shift)'. Confirmed: PMC5847172, CC BY-NC-ND, full text with a complete Results section, read from the XML. Older than the 2024-2026 preference but kept because the phase-shift design is unusually good for the deductive-prediction part."
+  },
+  {
+    "id": "Q11", "area": "cell signalling", "pmcid": "PMC11221522",
+    "results_contains": "FRMD3 loss and re-expression in mammary epithelial cells and mouse models; westerns of Notch pathway components including cleaved NICD, RNA-seq and qPCR of Notch targets, immunofluorescence of lineage markers, gamma-secretase inhibitor treatment, flow cytometry of basal versus luminal populations; replicate counts in captions.",
+    "verification_note": "REPLACEMENT/ADDITION. The owner's list left two signalling slots open and suggested 'a fly Hedgehog/Notch/ERK paper from 2026' and one 'with western blot panels'. This CC BY-NC paper supplies the western-blot requirement. Full text read from PMC XML; metadata and licence from the XML."
+  },
+  {
+    "id": "Q12", "area": "cell signalling", "pmcid": "PMC11794477",
+    "results_contains": "OLIG2 inhibitor CT-179 in SHH-subgroup medulloblastoma models; westerns of OLIG2 and phospho-OLIG2 and of SHH pathway output, RNA-seq, flow-cytometry cell-cycle analysis, reporter assays, tumour-sphere and in vivo recurrence experiments with stated group sizes and replicates.",
+    "verification_note": "ADDITION, filling the second open signalling slot. Full text read from PMC XML; metadata and licence from the XML. Preclinical pharmacology only. The question built from it must stay on mechanism and readout interpretation and must not ask for any clinical recommendation (rule 4)."
+  },
+
+  {
+    "id": "Q13", "area": "developmental biology", "pmcid": "PMC13564204",
+    "results_contains": "Mouse skin dermal condensate formation; EdU incorporation for cell-cycle exit, whole-mount immunofluorescence and fluorescent in situ hybridisation for Wnt and SHH pathway output, single-cell RNA-seq trajectories, ATAC-seq, genetic elevation of Wnt activity, SHH pathway activation, and a GLI3 chromatin-binding mutant; replicate and embryo numbers stated.",
+    "verification_note": "On the owner's list as 'Genes Dev 2026, 40(21-22):1910 (Wnt/Hedgehog/GLI3 boundaries)'. The DOI and exact volume/issue/pages in papers.csv were read from the XML and should be used in place of the original note. Full text read."
+  },
+  {
+    "id": "Q14", "area": "developmental biology", "pmcid": "PMC12758141",
+    "results_contains": "Drosophila mutants for PR-DUB (l(3)73Ah), cPRC1 (Psc-Su(z)2) and PRC2.1/PRC2.2 accessory subunits; ChIP-seq profiles of H2Aub1 and H3K27me3 genome-wide and at Polycomb targets, homeotic phenotype scoring, Abd-B expression analysis, genetic rescue combinations separating the two PRC2 subcomplexes.",
+    "verification_note": "On the owner's list as 'Genes Dev 2026, 40(1-2):43 (Drosophila PR-DUB and PRC2.1)'. The DOI and exact volume/issue/pages in papers.csv were read from the XML and should be used in place of the original note. Full text read. Assigned to developmental biology because the readouts are homeotic phenotypes in embryos; it could equally be filed under epigenetics."
+  },
+  {
+    "id": "Q15", "area": "developmental biology", "pmcid": "PMC11190573",
+    "results_contains": "Conditional Tbx3 and Hand2 mouse limb-bud mutants; whole-mount in situ hybridisation for anterior and posterior markers, ChIP-seq for TBX3 and HAND2 binding, ATAC-seq of limb-bud chromatin, RNA-seq of mutant versus control buds, double-mutant genetic interaction, western validation of the alleles; embryo numbers stated.",
+    "verification_note": "REPLACEMENT. The owner's list had 'Mol Cell 2025, 85(16):3057 (PRC2.1 vs PRC2.2, cardiac differentiation)'. That paper is PMC12352605, and its PMC record carries only a fair-use/text-mining notice, not a reuse licence, so it fails rule 1 as written. Replaced with this CC BY paper, full text read from PMC XML. It keeps a boundary-formation theme and adds a genetic-interaction design."
+  },
+  {
+    "id": "Q16", "area": "developmental biology", "pmcid": "PMC12335541",
+    "results_contains": "Uhrf2 knockout mouse primordial germ cells; whole-genome bisulfite sequencing of methylation reprogramming, westerns for UHRF1/UHRF2 and DNMT levels, immunofluorescence of 5mC and germ-cell markers, RNA-seq, flow sorting of PGC populations at staged time points; replicate counts stated.",
+    "verification_note": "ADDITION, filling the fourth developmental slot the owner's list left open. Full text read from PMC XML; metadata and licence from the XML. Chosen because methylation reprogramming in PGCs is a textbook default (global erasure) that the paper complicates with locus-specific resistance."
+  },
+
+  {
+    "id": "Q17", "area": "immunology", "pmcid": "PMC12892905",
+    "results_contains": "Mycobacterium avium-infected versus naive mice; CUT&RUN or ChIP for H3K27ac and H3K4me3 and ATAC-seq across HSC, MPP3, GMP, monocyte and macrophage populations, motif enrichment, a time course testing persistence of H3K4me3, and IRF1 and GBP6 knockout human monocyte lines assayed for mitochondrial respiration and bacterial killing; replicate numbers stated.",
+    "verification_note": "On the owner's list as 'JCI Insight 2026, 11(2):e193686 (PMID 41364527)'. PMID resolves to PMC12892905. Note the dating: the PMC XML gives 2025 for the electronic version and the PubMed record gives a 2026 Jan 23 issue date; papers.csv records the earliest year on the XML, and the volume/issue confirm 11(2). Full text read. Infection biology only, no pathogen-enhancement content (rule 4)."
+  },
+  {
+    "id": "Q18", "area": "immunology", "pmcid": "PMC7890679",
+    "results_contains": "Human monocytes trained in vitro and monocytes from bladder-cancer patients given BCG; G9a/EHMT2 expression by qPCR and western, H3K9me2 ChIP at trained-immunity gene promoters, cytokine production after restimulation with and without a G9a inhibitor, ROS measurement with and without NADPH-oxidase inhibition, RNA-seq of inhibitor-treated monocytes; replicate numbers stated.",
+    "verification_note": "On the owner's list as the spare ('the G9a and trained immunity paper, PMC7890679'). Promoted to the main set because three of the four listed immunology papers failed the licence rule. Confirmed as Clinical & Translational Immunology 2021, CC BY-NC-ND; full text read. Pharmacological inhibition rather than knockout, which is itself a useful specificity-and-controls hook."
+  },
+  {
+    "id": "Q19", "area": "immunology", "pmcid": "PMC13658786",
+    "results_contains": "Conditional Brwd1 knockout mouse B cells; ATAC-seq and RNA-seq across germinal-centre stages, immunofluorescence of germinal-centre architecture, flow cytometry of B-cell subsets, immunisation time courses testing initiation versus maintenance, transcription-factor motif accessibility analysis; replicate and mouse numbers stated.",
+    "verification_note": "REPLACEMENT. The owner's list had 'Pauken et al., Science 2016, doi 10.1126/science.aaf2807'. That record (PMC5484795) is an author manuscript whose PMC copy carries only a fair-use/text-mining notice and contains no Results body, so it fails rule 1 twice over. Replaced with this CC BY-NC-ND paper, full text read from PMC XML."
+  },
+  {
+    "id": "Q20", "area": "immunology", "pmcid": "PMC11393358",
+    "results_contains": "Human CAR T cells exposed to IL-4; flow cytometry of exhaustion markers and differentiation state, ATAC-seq of IL-4-exposed versus control CAR T cells, RNA-seq, cytokine and killing assays, genetic or pharmacological blockade of IL-4 signalling as a rescue, repeated-stimulation time course; replicate numbers stated.",
+    "verification_note": "REPLACEMENT. The owner's list had two further exhaustion papers: PMC5568784 (which is Ghoneim et al., Cell 2017, not a standalone methylation-and-PD-1 paper as the note implied) and PMC8323971 (Nature Immunology 2021). Both PMC copies carry publisher notices permitting viewing and text mining only, not reuse, so both fail rule 1. Replaced with this CC BY-NC-ND paper, full text read from PMC XML, which keeps the T-cell exhaustion theme."
+  }
+]

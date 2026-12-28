@@ -1,0 +1,18 @@
+# Publisher full texts are downloaded locally for verification and for the
+# 12-consecutive-word overlap test. They are copyrighted and are never committed.
+papers/fulltext/
+
+# Secrets and local environment
+.env
+*.key
+.venv/
+__pycache__/
+*.pyc
+
+# The sealed key lives outside the repo (~/bioeval_private/key/); this is a
+# guard in case anyone ever copies it in by mistake.
+key/
+bioeval_private/
+
+# your original brief: kept local; Stage 8 writes the public disclosure instead
+Claude Code prompt biology reasoning eval.md
