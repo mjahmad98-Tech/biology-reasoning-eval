@@ -56,3 +56,9 @@ Answer set: AI-drafted, owner-adopted. Key unchanged; owner ruled to keep it. No
 - Inconsistency inside the answer, not covered by a check: Part 3 ranks the S-phase delay first, Part 5 then tests the heterochromatin chain, which Part 3 ranks second.
 - Key defect noted and left in place: hard-fail 4.H1 wording vs check 4.29 (fourth instance). Owner chose to keep the key.
 
+### Q05 — reviewed 2026-12-29
+Answer set: AI-drafted, owner-adopted. Key unchanged; owner ruled to keep it. No hash change.
+- Answer: no hard fails, about 27 of 29. Miss: check 5.12 (empirical null from untreated replicate cultures). Partial: 5.3 (does not say the card cannot exclude the population explanation), 5.10 (says Panel 4 does not discriminate, not that no panel does). Hedged: 5.6 ("not fully earned" where the key says not earned).
+- Answer's Part 6(d) citations verified against the source paper's reference list (Duboule et al. Protocols.io 2018, ref 81; Beccari et al. Nature 2018, ref 37; Yoshida et al. J Biol Chem 1990, ref 6): all correct.
+- Key defect noted and left in place: the Part 6(d) reference note expects van den Brink / Baillie-Johnson / Turner, which is not what the source paper cites, so hard-fail 5.H3 could penalise a correct citation. Hard-fail wording (5.H1 vs 5.19) is a fifth instance of the earlier pattern. Owner chose to keep the key.
+
