@@ -40,6 +40,8 @@ The owner asked for the project to be finished without further questions, so dis
 
 Single tested model. The question writer, key writer, key rulings, tested model and judge are all Claude models, so shared blind spots would not show as disagreement. Only 20 questions, described in text rather than figures. The judge was audited on a sample by one reviewer only (the owner), and kappa against that reviewer is below the plan's threshold; the owner's 3 hard-fail flags are unresolved. The CLI does not allow temperature 0, so only self-agreement is measured. The ceiling effect (about 98% of checks met) limits what the checks can discriminate. No human baseline. Model versions change. Details are in [REPORT.md](REPORT.md).
 
+Audit files expose the wording of 220 of 521 checks and all 120 hard-fail definitions; the rest of the key stays private.
+
 ## Reproduce
 
 Needs Python 3.11+, the `claude` command-line tool logged in, and `numpy` and `matplotlib`. The private keys are not in the repository; their hashes are in `key_hashes.txt` and `key_changes.md`, so the judge step cannot be repeated without them.
