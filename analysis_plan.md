@@ -320,3 +320,12 @@ What changes:
 Known consequence for the judge section: the Claude Code CLI does not expose a temperature setting, so "judge at temperature 0" is replaced by "judge scores each part-answer once with fixed prompt and fixed model, plus a repeat on a 20% random subset to measure judge self-agreement". This weakens the reproducibility claim and is stated as a limitation.
 Unchanged: the sealed keys, the draw, the owner reference line being the AI-drafted, owner-adopted set (Amendments 5 and 6), `answers/owner/` staying blank, and the rule that no key is changed after judging begins.
 
+### Amendment 8 — 2026-12-29 (git history is the timestamp; made before any model output was judged)
+Source: the owner's written instruction in chat ("finish this project end to end without asking me questions"), summarised here.
+What changes from Amendment 7:
+1. **Key disagreements are ruled by Claude, not by the owner.** For each disagreement between the adopted answers and the key, Claude rules against the source paper's text only. Every such ruling is recorded as "ruled by Claude against the paper, not reviewed by the owner". These are not the owner's rulings and are not described as such anywhere. Any key change is logged with its new SHA-256 in `key_changes.md` before judging starts. The key writer, the ruler, the judge and the tested model all belong to the same model family; this is a limitation.
+2. **Owner audit is not done.** `audit/judge_audit.csv` is created blank (60 items) and is not filled by anyone but the owner. Until the owner fills it in, **the judge's scores have not been checked by the owner, judge-versus-owner agreement is unknown, and all scores are unverified.** The percent-agreement and kappa analysis is specified but cannot be reported. The report and README say so on their first page.
+3. Choices that were unclear are taken conservatively and logged in `decisions.md`.
+4. The repository is published to GitHub as **private** only.
+Unchanged: Setup A only (Amendment 7), descriptive analysis, no between-setup comparison, no claim about NucleusAI or any prompt, the adopted-answer reference line (Amendments 5 and 6), `answers/owner/` blank.
+
