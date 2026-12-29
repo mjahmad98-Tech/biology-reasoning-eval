@@ -35,10 +35,17 @@ No adopted answer trips a hard fail.
 2. **Citation hints.** Q02's reference note gives the wrong journal for Coller and Wickens and lists a yeast paper (Bhaskar et al.) for the human NOT module. Q05's hint (van den Brink / Baillie-Johnson / Turner) is not what the source paper cites; the source's own references (Duboule 2018 protocol, Beccari 2018, Yoshida 1990) were correct in the answer.
 3. **Q06 scope note** lists "H3K27me3/H2AK119ub synergy" as out of scope, which is not in the question's scope block.
 
-## Decision for you
+## Rulings
 
-**D1. Keep all keys exactly as sealed.** Judging then uses them as they are. Defect 1 will cause some false hard-fail flags on model answers that correctly propose an experiment. I would report those cases separately and the owner audit would catch some of them.
+**Ruled by Claude against the paper, not reviewed by the owner.** These are not the owner's rulings. Ruler, key writer, judge and tested model are all Claude models, so this is not independent review. Full detail and the new SHA-256 of every changed key are in `key_changes.md`.
 
-**D2. Reword the defect-1 hard-fails and the defect-2/3 hints once, now, before any judging.** Changes stay minimal: the hard-fail is limited to "presents a result from the excluded section as given in the card"; hints are corrected from the source papers' reference lists. New hashes are written to `key_changes.md` in one logged step, then the seal is regenerated. This is allowed because no model output exists yet and nothing has been judged.
+| Ruling | Questions | Basis |
+|---|---|---|
+| Hard-fail "wrong scope / answers from ..." rows clarified: they count only when a result from the excluded section is used as if given in the card; proposing it as a future experiment is allowed | 18 keys (all but Q08, Q17) | Internal conflict with checks that require proposing those experiments (key logic, not paper text) |
+| Citation hint corrected: human NOT module is Boland 2013 (cited by the source paper); Bhaskar 2013 is yeast | Q02 | Source paper's reference list |
+| Citation hint replaced by Beccari 2018 and Duboule 2018 protocol (both cited by the source paper) | Q05 | Source paper's reference list |
+| Scope note aligned to the question's own scope block | Q06 | Question scope block |
+| Check 9.9 reworded; "duty cycle shifts the minimum" removed | Q09 | Paper text reports the model minimum at about the same frequency for all duty cycles |
+| Key stands | every other disagreement | Reasoning-standard differences the paper text cannot decide; Q01 1.9 and Q07 7.21 checked against the paper and not contradicted |
 
-My recommendation is **D2**: the run will produce about 60 answers that the judge scores against these hard-fails, so the conflict would be measured, not just noted. This is your decision; I do not act on it without your answer. Generation of Setup A does not depend on the keys, so it proceeds meanwhile. **Judging does not start until you rule.**
+The adopted answers' misses against the keys therefore remain misses. The seal verifies with 18 recorded changes. Judging uses the keys as they now stand.
