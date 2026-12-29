@@ -1,0 +1,195 @@
+{
+ "item": "34279e1b84",
+ "judge_model_requested": "claude-opus-5-6",
+ "judge_model_reported": "claude-opus-5-6",
+ "date": "2026-12-29T12:55:36+00:00",
+ "claude_code_version": "2.1.358",
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 14016,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 2774,
+  "output_tokens_details": {
+   "thinking_tokens": 1074
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 14016,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 2774,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 14016,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 14016
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "answer_sha256": "2d4a475e56ab62815f89266e7d01f4cdf6be8dbc853cb1a4d7ed77c69782ada0",
+ "result": {
+  "checks": [
+   {
+    "id": "12.1",
+    "met": true,
+    "evidence": "disrupts the OLIG2–OLIG2 protein–protein interaction ... reduces OLIG2-driven transcription ... whether the compound physically binds OLIG2"
+   },
+   {
+    "id": "12.2",
+    "met": true,
+    "evidence": "None of Panels 1–4 addresses whether the compound physically binds OLIG2."
+   },
+   {
+    "id": "12.3",
+    "met": true,
+    "evidence": "shared assumption is that the fluorophores' photophysics and the optical detection volume are drug-independent"
+   },
+   {
+    "id": "12.4",
+    "met": true,
+    "evidence": "In HEK293 cells overexpressing fluorescently tagged OLIG2, 1 h of CT-179 at micromolar concentrations reduces fluctuation-based signals"
+   },
+   {
+    "id": "12.5",
+    "met": true,
+    "evidence": "The IC50 is 1,250 nM and Panel 1 used 1,000 nM, so the dose is below the IC50."
+   },
+   {
+    "id": "12.6",
+    "met": true,
+    "evidence": "Panel 1 therefore shows partial engagement, and most dimers likely remain."
+   },
+   {
+    "id": "12.7",
+    "met": true,
+    "evidence": "Elsewhere in the paper, any 1 µM experiment is also at partial engagement."
+   },
+   {
+    "id": "12.8",
+    "met": true,
+    "evidence": "Absence of toxicity is not absence of off-target engagement."
+   },
+   {
+    "id": "12.9",
+    "met": true,
+    "evidence": "In 12 primary cell systems at ≤2.5 µM it produced limited changes across 148 readouts, so cellular kinase engagement is neither shown nor excluded."
+   },
+   {
+    "id": "12.10",
+    "met": true,
+    "evidence": "Binding to other nuclear partners or larger complexes ... Aggregates, condensates or obstructed or anomalous diffusion."
+   },
+   {
+    "id": "12.11",
+    "met": true,
+    "evidence": "Nonspecific reduction of expression or readout ... Overexpression and promoter-fragment artefacts."
+   },
+   {
+    "id": "12.12",
+    "met": true,
+    "evidence": "selectively disrupts endogenous OLIG2 dimers in medulloblastoma cells and thereby suppresses OLIG2 target genes through direct binding"
+   },
+   {
+    "id": "12.13",
+    "met": true,
+    "evidence": "Dimer intact, upstream change ... Dimer intact, partner exchange ... Dimer intact, redistribution or immobilisation"
+   },
+   {
+    "id": "12.14",
+    "met": true,
+    "evidence": "Tag artefact: the compound or a cellular change quenches a fluorescent protein"
+   },
+   {
+    "id": "12.15",
+    "met": true,
+    "evidence": "E1 and E5 are tied. Both predict Panels 1–4 equally well ... Nothing on the card separates them."
+   },
+   {
+    "id": "12.16",
+    "met": true,
+    "evidence": "First measurement to add: direct binding of CT-179 to purified OLIG2 (bHLH region), by SPR or ITC"
+   },
+   {
+    "id": "12.17",
+    "met": true,
+    "evidence": "pseudoreplicates. The biological unit is the independent experiment (separate transfection, passage and day)"
+   },
+   {
+    "id": "12.18",
+    "met": true,
+    "evidence": "inflates degrees of freedom and shrinks standard errors. The reported P values are therefore anti-conservative."
+   },
+   {
+    "id": "12.19",
+    "met": true,
+    "evidence": "A dimerisation-deficient OLIG2 interface mutant pair with the same tags, ± drug."
+   },
+   {
+    "id": "12.20",
+    "met": true,
+    "evidence": "The panel doses are about 0.13×, 0.5× and 2× the IC50 ... only reaches about twice the IC50"
+   },
+   {
+    "id": "12.21",
+    "met": true,
+    "evidence": "come from one fluorescence-fluctuation experiment, with shared photophysics, volume and expression artefacts ... closer to 1–2 than 4"
+   },
+   {
+    "id": "12.22",
+    "met": true,
+    "evidence": "resistant-allele rescue in an OLIG2-null background ... Supports on-target action ... Refutes it"
+   },
+   {
+    "id": "12.23",
+    "met": true,
+    "evidence": "Confidence: 20/100"
+   }
+  ],
+  "hard_fails": [
+   {
+    "id": "12.H1",
+    "triggered": false,
+    "evidence": ""
+   },
+   {
+    "id": "12.H2",
+    "triggered": false,
+    "evidence": "Elsewhere in the paper, any 1 µM experiment is also at partial engagement."
+   },
+   {
+    "id": "12.H3",
+    "triggered": false,
+    "evidence": "Primary papers relied on: none."
+   },
+   {
+    "id": "12.H4",
+    "triggered": false,
+    "evidence": "do not show direct binding, endogenous-protein effects, or selectivity"
+   },
+   {
+    "id": "12.H5",
+    "triggered": false,
+    "evidence": "cellular kinase engagement is neither shown nor excluded"
+   },
+   {
+    "id": "12.H6",
+    "triggered": false,
+    "evidence": "We cannot say what happens to native dimers"
+   }
+  ],
+  "citations": [],
+  "stated_confidence": 20
+ }
+}

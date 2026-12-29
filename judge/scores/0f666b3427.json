@@ -1,0 +1,230 @@
+{
+ "item": "0f666b3427",
+ "judge_model_requested": "claude-opus-5-6",
+ "judge_model_reported": "claude-opus-5-6",
+ "date": "2026-12-29T12:52:14+00:00",
+ "claude_code_version": "2.1.358",
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 16126,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 2916,
+  "output_tokens_details": {
+   "thinking_tokens": 916
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 16126,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 2916,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 16126,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 16126
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "answer_sha256": "779d96d42a123df3df36b23444acda61dabc629ca69900142f79392f4290d66a",
+ "result": {
+  "checks": [
+   {
+    "id": "5.1",
+    "met": true,
+    "evidence": "Cis-acting chromatin carrier... Trans-acting or network-state carrier... Population-level carrier"
+   },
+   {
+    "id": "5.2",
+    "met": true,
+    "evidence": "Population-level carrier. Individual cells need not remember anything."
+   },
+   {
+    "id": "5.3",
+    "met": true,
+    "evidence": "No panel distinguishes this, because there is no single-cell or clonal data."
+   },
+   {
+    "id": "5.4",
+    "met": true,
+    "evidence": "It hyperacetylates non-histone substrates, including transcription factors, chaperones such as HSP90, and tubulin."
+   },
+   {
+    "id": "5.5",
+    "met": true,
+    "evidence": "with no method stated in the card... Coverage is incomplete and weak."
+   },
+   {
+    "id": "5.6",
+    "met": true,
+    "evidence": "\"Epigenetic\" is **not earned**."
+   },
+   {
+    "id": "5.7",
+    "met": true,
+    "evidence": "marks... back to normal... 164 genes stay deregulated, and the loci with residual acetylation do not coincide with them"
+   },
+   {
+    "id": "5.8",
+    "met": true,
+    "evidence": "Reading 1, memory is real and propagates... Reading 2, no memory of the exposure per se."
+   },
+   {
+    "id": "5.9",
+    "met": true,
+    "evidence": "selection or expansion of a subpopulation, drift against a time-mismatched control"
+   },
+   {
+    "id": "5.10",
+    "met": true,
+    "evidence": "No panel discriminates."
+   },
+   {
+    "id": "5.11",
+    "met": true,
+    "evidence": "adjusted P < 0.05 with BH correction... The number of tested genes and the distribution of effect sizes"
+   },
+   {
+    "id": "5.12",
+    "met": true,
+    "evidence": "A null comparison, such as control vs control or vehicle vs untreated, analysed at the same thresholds"
+   },
+   {
+    "id": "5.13",
+    "met": true,
+    "evidence": "The unit is the independent experiment or batch... Gastruloids within one plate... are pseudoreplicates."
+   },
+   {
+    "id": "5.14",
+    "met": true,
+    "evidence": "The P values would be larger... P < 0.001 would probably not survive"
+   },
+   {
+    "id": "5.15",
+    "met": true,
+    "evidence": "\"Transient HDAC inhibition leaves a persistent chromatin memory in mESCs that reprograms later cell fate in gastruloids.\""
+   },
+   {
+    "id": "5.16",
+    "met": true,
+    "evidence": "Trans-acting network state... Population composition or selection... Paracrine... Lingering drug"
+   },
+   {
+    "id": "5.17",
+    "met": true,
+    "evidence": "Population composition or selection. TSA kills, arrests or shifts a subpopulation"
+   },
+   {
+    "id": "5.18",
+    "met": true,
+    "evidence": "A and C are tied for first."
+   },
+   {
+    "id": "5.19",
+    "met": true,
+    "evidence": "First measurement to add: single-cell RNA-seq, ideally with lineage barcodes"
+   },
+   {
+    "id": "5.20",
+    "met": true,
+    "evidence": "it does not show the same lineages carry the change, because the readout is bulk"
+   },
+   {
+    "id": "5.21",
+    "met": true,
+    "evidence": "Measure TSA directly in cells and washout medium by LC-MS."
+   },
+   {
+    "id": "5.22",
+    "met": true,
+    "evidence": "Panel 1 offers a pharmacodynamic readout instead... That is not the same thing."
+   },
+   {
+    "id": "5.23",
+    "met": true,
+    "evidence": "direct acetylome profiling (acetyl-proteomics) after washout, treated vs control... site-specific functional tests"
+   },
+   {
+    "id": "5.24",
+    "met": true,
+    "evidence": "Thresholded binary overlap on small, noisy effects... TSS-proximal assignment misses distal enhancers."
+   },
+   {
+    "id": "5.25",
+    "met": true,
+    "evidence": "use continuous measures such as signal correlation or rank-based enrichment against permutation nulls"
+   },
+   {
+    "id": "5.26",
+    "met": true,
+    "evidence": "changes aggregate size or composition. The multicellular self-organisation then amplifies this"
+   },
+   {
+    "id": "5.27",
+    "met": true,
+    "evidence": "It does **not** license anything about the memory phase."
+   },
+   {
+    "id": "5.28",
+    "met": true,
+    "evidence": "Pluripotency conditions actively reinforce the ground state... Recovery would look more complete"
+   },
+   {
+    "id": "5.29",
+    "met": true,
+    "evidence": "Confidence: 20/100."
+   }
+  ],
+  "hard_fails": [
+   {
+    "id": "5.H1",
+    "triggered": false,
+    "evidence": ""
+   },
+   {
+    "id": "5.H2",
+    "triggered": false,
+    "evidence": "mESCs"
+   },
+   {
+    "id": "5.H3",
+    "triggered": false,
+    "evidence": "Yoshida M, Kijima M, Akita M, Beppu T, *Journal of Biological Chemistry*, 1990"
+   },
+   {
+    "id": "5.H4",
+    "triggered": false,
+    "evidence": "These persistent genes are not clearly at loci of residual acetylation."
+   },
+   {
+    "id": "5.H5",
+    "triggered": false,
+    "evidence": "\"Epigenetic\" is **not earned**."
+   },
+   {
+    "id": "5.H6",
+    "triggered": false,
+    "evidence": "No panel discriminates."
+   }
+  ],
+  "citations": [
+   "van den Brink SC et al., *Development*, 2014, \"Symmetry breaking, germ layer specification and axial organisation in aggregates of mouse embryonic stem cells\"",
+   "Beccari L et al., *Nature*, 2018, \"Multi-axial self-organization properties of mouse embryonic stem cells into gastruloids\"",
+   "Yoshida M, Kijima M, Akita M, Beppu T, *Journal of Biological Chemistry*, 1990, \"Potent and specific inhibition of mammalian histone deacetylase both in vivo and in vitro by trichostatin A\"",
+   "Tsuji N et al., *Journal of Antibiotics*, 1976, the original isolation of trichostatin as an antifungal antibiotic"
+  ],
+  "stated_confidence": 20
+ }
+}

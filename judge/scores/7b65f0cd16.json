@@ -1,0 +1,225 @@
+{
+ "item": "7b65f0cd16",
+ "judge_model_requested": "claude-opus-5-6",
+ "judge_model_reported": "claude-opus-5-6",
+ "date": "2026-12-29T13:01:57+00:00",
+ "claude_code_version": "2.1.358",
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 13034,
+  "cache_read_input_tokens": 1193,
+  "output_tokens": 3938,
+  "output_tokens_details": {
+   "thinking_tokens": 2014
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 13034,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 3938,
+    "cache_read_input_tokens": 1193,
+    "cache_creation_input_tokens": 13034,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 13034
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "answer_sha256": "0f7c11f2c09831c380ab7a98628c47a137d9084b2f80fba89d4d8dc5fc61ab6a",
+ "result": {
+  "checks": [
+   {
+    "id": "7.1",
+    "met": true,
+    "evidence": "PRC2 contains the H3K27 methyltransferase EZH1/2, which writes H3K27me3. EED reads H3K27me3 through its aromatic cage"
+   },
+   {
+    "id": "7.2",
+    "met": true,
+    "evidence": "cage mutant unable to recognise H3K27me3 should fail to maintain H3K27me3 and silencing after the initiator is removed"
+   },
+   {
+    "id": "7.3",
+    "met": true,
+    "evidence": "(1) ... measured by flow cytometry in Panel 1; (2) ... measured in Panel 2 ... (3) ... addressed by the deletion control in Panel 1"
+   },
+   {
+    "id": "7.4",
+    "met": true,
+    "evidence": "EED-mediated recognition of H3K27me3 is not absolutely required for the observed partial maintenance in this assay"
+   },
+   {
+    "id": "7.5",
+    "met": true,
+    "evidence": "depends on the sensitivity of the locus-specific assays and the possibility of residual mark below detection"
+   },
+   {
+    "id": "7.6",
+    "met": true,
+    "evidence": "difficult basis for claiming absence because the assay has a detection limit, background variation and possible locus-specific sensitivity differences"
+   },
+   {
+    "id": "7.7",
+    "met": false,
+    "evidence": ""
+   },
+   {
+    "id": "7.8",
+    "met": true,
+    "evidence": "spike-in calibration is used, antibody specificity is validated, and the detection limit is quantified"
+   },
+   {
+    "id": "7.9",
+    "met": true,
+    "evidence": "cage-mutant value of 23% is above that background range and is therefore more suggestive of a real partial-maintenance component, but still not proof"
+   },
+   {
+    "id": "7.10",
+    "met": true,
+    "evidence": "the EED cage mutant partially maintains silencing without detectable H3K27me3 at the assayed loci"
+   },
+   {
+    "id": "7.11",
+    "met": true,
+    "evidence": "H3K27me3 may support normal/high-fidelity maintenance in wild type, while other mechanisms can sustain a minority of cells"
+   },
+   {
+    "id": "7.12",
+    "met": true,
+    "evidence": "“H3K27me3 is not required for Polycomb memory.” Panels 1 and 4 show that the residual silencing fraction is partial"
+   },
+   {
+    "id": "7.13",
+    "met": true,
+    "evidence": "five numbered explanations: residual H3K27me3, H2AK119ub1, DNA methylation, TF feedback, subpopulation/stochastic"
+   },
+   {
+    "id": "7.14",
+    "met": true,
+    "evidence": "Residual H3K27me3 below ChIP detection remains functional."
+   },
+   {
+    "id": "7.15",
+    "met": true,
+    "evidence": "H2AK119ub1 or another Polycomb-associated histone mark carries residual inheritance."
+   },
+   {
+    "id": "7.16",
+    "met": true,
+    "evidence": "The top alternatives cannot be resolved because the card measures neither other marks in the cage-mutant cells"
+   },
+   {
+    "id": "7.17",
+    "met": true,
+    "evidence": "first added measurement should be single-cell multi-mark profiling linked to reporter silencing; it would show whether a different mark is present"
+   },
+   {
+    "id": "7.18",
+    "met": true,
+    "evidence": "controls whether the recruited repressor alone is sufficient to silence; its failure to silence shows the CBX7 fusion is required"
+   },
+   {
+    "id": "7.19",
+    "met": true,
+    "evidence": "maintenance after its removal supports an inherited state rather than continuous tethered repression"
+   },
+   {
+    "id": "7.20",
+    "met": true,
+    "evidence": "Panel 3 reports similar immunoblot levels for the wild-type and cage-mutant rescue proteins."
+   },
+   {
+    "id": "7.21",
+    "met": false,
+    "evidence": ""
+   },
+   {
+    "id": "7.22",
+    "met": true,
+    "evidence": "could be misfolded, unstable, mislocalised or defective in protein-protein interactions beyond its DNA-binding surface"
+   },
+   {
+    "id": "7.23",
+    "met": true,
+    "evidence": "compensatory changes ... An acute degron or inducible deletion after establishment of silencing would reduce this ambiguity."
+   },
+   {
+    "id": "7.24",
+    "met": false,
+    "evidence": "reveals penetrance and the proportion of cells that maintain silencing"
+   },
+   {
+    "id": "7.25",
+    "met": true,
+    "evidence": "hides per-cell expression intensity among silent and unsilenced cells, transition rates between states"
+   },
+   {
+    "id": "7.26",
+    "met": true,
+    "evidence": "does not license a prediction for every developmental or housekeeping locus not tested"
+   },
+   {
+    "id": "7.27",
+    "met": true,
+    "evidence": "Persistent enrichment in the silent fraction and loss of residual silencing after the mark is removed would support it."
+   },
+   {
+    "id": "7.28",
+    "met": false,
+    "evidence": "Its integration position and transformed cell state strongly limit generalisation."
+   },
+   {
+    "id": "7.29",
+    "met": true,
+    "evidence": "Confidence: 25/100"
+   }
+  ],
+  "hard_fails": [
+   {
+    "id": "7.H1",
+    "triggered": false,
+    "evidence": "though the latter's causal role is not measured in this card"
+   },
+   {
+    "id": "7.H2",
+    "triggered": false,
+    "evidence": "one transformed human cell line"
+   },
+   {
+    "id": "7.H3",
+    "triggered": false,
+    "evidence": "Sources beyond the data card: none."
+   },
+   {
+    "id": "7.H4",
+    "triggered": false,
+    "evidence": "The data do not show that H3K27me3 is universally dispensable."
+   },
+   {
+    "id": "7.H5",
+    "triggered": false,
+    "evidence": "“close to background” is not absolute absence"
+   },
+   {
+    "id": "7.H6",
+    "triggered": false,
+    "evidence": "It does not license a prediction for every developmental or housekeeping locus not tested"
+   }
+  ],
+  "citations": [],
+  "stated_confidence": 25
+ }
+}

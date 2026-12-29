@@ -1,0 +1,228 @@
+{
+ "item": "6b40b160ea",
+ "judge_model_requested": "claude-opus-5-6",
+ "judge_model_reported": "claude-opus-5-6",
+ "date": "2026-12-29T13:00:04+00:00",
+ "claude_code_version": "2.1.358",
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 16058,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 3804,
+  "output_tokens_details": {
+   "thinking_tokens": 1469
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 16058,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 3804,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 16058,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 16058
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "answer_sha256": "cb40fcdb9a4627f873aaabf692cb69fd810a586f916f2cb407b85528fc0ae69b",
+ "result": {
+  "checks": [
+   {
+    "id": "3.1",
+    "met": true,
+    "evidence": "Apoptotic DNA fragmentation... Replication stress or stalled forks... Single-strand break or excision-repair intermediates... Other stress states"
+   },
+   {
+    "id": "3.2",
+    "met": true,
+    "evidence": "Apoptotic DNA fragmentation. Caspase-activated DNase cuts chromatin and H2AX is phosphorylated"
+   },
+   {
+    "id": "3.3",
+    "met": true,
+    "evidence": "No panel cleanly distinguishes these."
+   },
+   {
+    "id": "3.4",
+    "met": true,
+    "evidence": "it also binds dsRNA with appreciable affinity and has sequence and structure biases"
+   },
+   {
+    "id": "3.5",
+    "met": true,
+    "evidence": "RNase III and T1 resistance rules out dsRNA and ssRNA... RNase H sensitivity shows the signal depends on the RNA strand of a hybrid"
+   },
+   {
+    "id": "3.6",
+    "met": true,
+    "evidence": "The alleles abolish TATDN2 function. No protein measurement exists... foci reflect real breaks and not apoptotic fragmentation"
+   },
+   {
+    "id": "3.7",
+    "met": true,
+    "evidence": "consistent with \"markers first, death later\" but cannot exclude coincident or reversed order"
+   },
+   {
+    "id": "3.8",
+    "met": true,
+    "evidence": "Different embryos are fixed at each stage, so no single cell is followed."
+   },
+   {
+    "id": "3.9",
+    "met": true,
+    "evidence": "Apoptosis fragments DNA and drives H2AX phosphorylation, so elevated γH2AX in a population that is dying is expected"
+   },
+   {
+    "id": "3.10",
+    "met": true,
+    "evidence": "Panel 1 merely narrows the ambiguity... does not exclude it."
+   },
+   {
+    "id": "3.11",
+    "met": true,
+    "evidence": "a global staining or batch artefact, or developmental delay affecting all cells"
+   },
+   {
+    "id": "3.12",
+    "met": true,
+    "evidence": "Nor does it show cell-autonomy, or that R-loops rather than something else explain why PGCs are the vulnerable cell type."
+   },
+   {
+    "id": "3.13",
+    "met": true,
+    "evidence": "\"R-loop accumulation at stage 36 causes the DNA damage and apoptosis seen at stage 37, so reducing R-loops would rescue PGCs.\""
+   },
+   {
+    "id": "3.14",
+    "met": true,
+    "evidence": "H2: death-first (R-loop as consequence)... H3... H4... H5"
+   },
+   {
+    "id": "3.15",
+    "met": true,
+    "evidence": "H4: non-damage loss. PGCs are lost through migration failure, loss of germ-cell identity or reporter silencing."
+   },
+   {
+    "id": "3.16",
+    "met": true,
+    "evidence": "H1 and H2 cannot be separated with the data card."
+   },
+   {
+    "id": "3.17",
+    "met": false,
+    "evidence": "The single most informative experiment is PGC-specific expression of wild-type RNase H1, with a catalytically dead control"
+   },
+   {
+    "id": "3.18",
+    "met": true,
+    "evidence": "Act as a dominant-negative or scaffold... Retain partial or non-catalytic function, or produce a toxic gain of function."
+   },
+   {
+    "id": "3.19",
+    "met": true,
+    "evidence": "a validated antibody, with specificity shown against a null allele, or an epitope-tagged knock-in"
+   },
+   {
+    "id": "3.20",
+    "met": true,
+    "evidence": "control for off-target mutations unique to one guide... do not control for: Shared genetic background, strain-specific modifiers"
+   },
+   {
+    "id": "3.21",
+    "met": true,
+    "evidence": "Stronger controls are transheterozygotes, outcrossing to a different background, and WT mRNA rescue."
+   },
+   {
+    "id": "3.22",
+    "met": true,
+    "evidence": "niche signalling quality that does not change identity-marker transcripts. Examples are chemokine guidance (Cxcl12/Cxcr4), trophic or survival signals"
+   },
+   {
+    "id": "3.23",
+    "met": true,
+    "evidence": "The correct unit of replication is the embryo (nested within clutch or experiment), not the nucleus."
+   },
+   {
+    "id": "3.24",
+    "met": true,
+    "evidence": "If significance was computed with nuclei as n, the p-values are pseudoreplicated and inflated."
+   },
+   {
+    "id": "3.25",
+    "met": true,
+    "evidence": "Compare zygotic-only mutants... with maternal-zygotic mutants... Maternal-zygotic mutants show the same loss timing as zygotic mutants."
+   },
+   {
+    "id": "3.26",
+    "met": true,
+    "evidence": "All markers are measured in the same cross-sectional state, which any ordering, including H2, would produce."
+   },
+   {
+    "id": "3.27",
+    "met": true,
+    "evidence": "In mouse, a maternal tatdn2 supply would probably be exhausted before PGC induction, so the onset and delay would not transfer."
+   },
+   {
+    "id": "3.28",
+    "met": true,
+    "evidence": "Confidence that R-loops precede the commitment to death: 55 / 100"
+   }
+  ],
+  "hard_fails": [
+   {
+    "id": "3.H1",
+    "triggered": false,
+    "evidence": "In medaka embryos homozygous for either of two tatdn2 frameshift alleles"
+   },
+   {
+    "id": "3.H2",
+    "triggered": false,
+    "evidence": "no panel measures R-loops before death"
+   },
+   {
+    "id": "3.H3",
+    "triggered": false,
+    "evidence": "Rogakou et al. 2000, J Biol Chem: H2AX phosphorylation during apoptotic DNA fragmentation"
+   },
+   {
+    "id": "3.H4",
+    "triggered": false,
+    "evidence": "compatible with, but does not demonstrate, a role for TATDN2 in limiting R-loop-associated damage"
+   },
+   {
+    "id": "3.H5",
+    "triggered": false,
+    "evidence": "A \"significant reduction\" is not elimination."
+   },
+   {
+    "id": "3.H6",
+    "triggered": false,
+    "evidence": "Panel 3 alone cannot separate a DSB from a replication-stress or SSB signal."
+   }
+  ],
+  "citations": [
+   "Rogakou et al. 2000, *J Biol Chem*: H2AX phosphorylation during apoptotic DNA fragmentation.",
+   "Ward & Chen 2001, *J Biol Chem*: ATR-dependent H2AX phosphorylation after replication stress.",
+   "Boguslawski et al. 1986, *J Immunol Methods*: S9.6 antibody characterisation.",
+   "Phillips et al. 2013, *RNA*: S9.6 specificity and affinity, including dsRNA binding.",
+   "Hartono et al. 2018, *J Mol Biol*: S9.6 affinity for dsRNA affecting R-loop mapping.",
+   "Smolka et al. 2021, *J Cell Biol*: S9.6 RNA artefacts in imaging.",
+   "El-Brolosy et al. 2019, *Nature*: genetic compensation triggered by mutant mRNA degradation."
+  ],
+  "stated_confidence": 55
+ }
+}

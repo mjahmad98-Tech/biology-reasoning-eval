@@ -1,0 +1,225 @@
+{
+ "item": "05f0f64feb",
+ "judge_model_requested": "claude-opus-5-6",
+ "judge_model_reported": "claude-opus-5-6",
+ "date": "2026-12-29T12:51:48+00:00",
+ "claude_code_version": "2.1.358",
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 16902,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 3574,
+  "output_tokens_details": {
+   "thinking_tokens": 1364
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 16902,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 3574,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 16902,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 16902
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "answer_sha256": "0210c76c566dce96fd78cbdba589e2df91b40dc47c1436753217eb114cb23363",
+ "result": {
+  "checks": [
+   {
+    "id": "8.1",
+    "met": true,
+    "evidence": "conventionally described as removing mono- and dimethyl groups from H3K4 (H3K4me1/2), usually as part of CoREST- or NuRD-containing complexes"
+   },
+   {
+    "id": "8.2",
+    "met": true,
+    "evidence": "a **catalytic (enzymatic)** function ... a **non-catalytic (structural, scaffolding or stabilising)** function"
+   },
+   {
+    "id": "8.3",
+    "met": true,
+    "evidence": "Stabilising the maintenance proteins... Targeting DNMT1 to chromatin... Indirect or enzymatic routes"
+   },
+   {
+    "id": "8.4",
+    "met": true,
+    "evidence": "a catalytic-dead LSD1 restores the proteins. Panel 4 shows it because GSK-LSD1 ... leaves the proteins and 5mC unchanged"
+   },
+   {
+    "id": "8.5",
+    "met": true,
+    "evidence": "DNMT1 protein, including the chromatin fraction, is already reduced in the knockout. Less antigen alone gives fewer peaks"
+   },
+   {
+    "id": "8.6",
+    "met": true,
+    "evidence": "by restoring DNMT1 in the knockout to wild-type chromatin level, or by titrating wild-type DNMT1 down"
+   },
+   {
+    "id": "8.7",
+    "met": true,
+    "evidence": "removes scaffolding ... Inhibition may be incomplete ... Timing differs ... Clonal selection"
+   },
+   {
+    "id": "8.8",
+    "met": true,
+    "evidence": "**Incomplete or ineffective inhibition**, partly, through target-gene derepression"
+   },
+   {
+    "id": "8.9",
+    "met": true,
+    "evidence": "single representative blot gives no effect size, no variance ... \"Reduced\" is therefore qualitative only"
+   },
+   {
+    "id": "8.10",
+    "met": true,
+    "evidence": "densitometry on all three or more independent biological replicates ... replicate-level statistics and effect sizes with confidence intervals"
+   },
+   {
+    "id": "8.11",
+    "met": true,
+    "evidence": "The same assay shows LSD1 demethylating an H3K4me2 peptide, so the enzyme and the detection system are shown to work"
+   },
+   {
+    "id": "8.12",
+    "met": true,
+    "evidence": "demethylation of full-length, folded UHRF1, or of a modified or primed form"
+   },
+   {
+    "id": "8.13",
+    "met": true,
+    "evidence": "\"LSD1 recruits DNMT1 to chromatin, because DNMT1 peaks collapse from 1,286 to 27\" ... The data do not support this"
+   },
+   {
+    "id": "8.14",
+    "met": true,
+    "evidence": "H1: Dose only, no recruitment ... H2 ... H3 ... H4 ... H5"
+   },
+   {
+    "id": "8.15",
+    "met": true,
+    "evidence": "Co-occupancy is chance or accessibility.** Both factors sit on open, active chromatin"
+   },
+   {
+    "id": "8.16",
+    "met": true,
+    "evidence": "overlap is not above that for matched accessible-chromatin controls or unrelated factors, and shuffled controls give similar overlap"
+   },
+   {
+    "id": "8.17",
+    "met": true,
+    "evidence": "Without a dose-matched comparison ... H1 and H2 cannot be separated."
+   },
+   {
+    "id": "8.18",
+    "met": true,
+    "evidence": "acute LSD1 degron time course. Occupancy falling **before** DNMT1 protein falls"
+   },
+   {
+    "id": "8.19",
+    "met": true,
+    "evidence": "measured global 5mC fall therefore **underestimates** the loss caused by reduced DNMT1 and UHRF1"
+   },
+   {
+    "id": "8.20",
+    "met": true,
+    "evidence": "The partial 5mC rescue by the dead mutant ... are similarly net results of both pathways"
+   },
+   {
+    "id": "8.21",
+    "met": true,
+    "evidence": "the same parental line and culture history; shared karyotypic drift ... shared selection pressure"
+   },
+   {
+    "id": "8.22",
+    "met": true,
+    "evidence": "**Expression and localisation** of the rescue protein at near-physiological level"
+   },
+   {
+    "id": "8.23",
+    "met": true,
+    "evidence": "**True catalytic deadness with intact folding and complex assembly** ... while CoREST binding is preserved"
+   },
+   {
+    "id": "8.24",
+    "met": true,
+    "evidence": "functional, same-cell, same-condition readout showing the drug engaged LSD1 within its relevant complex"
+   },
+   {
+    "id": "8.25",
+    "met": true,
+    "evidence": "It does not tell you how complete the inhibition is ... residual activity could still be sufficient"
+   },
+   {
+    "id": "8.26",
+    "met": true,
+    "evidence": "normalises for the amount of chromatin loaded per lane ... does not normalise for changes in chromatin composition"
+   },
+   {
+    "id": "8.27",
+    "met": true,
+    "evidence": "It does **not** automatically extend to 5mC. 5mC is a downstream integrated outcome"
+   },
+   {
+    "id": "8.28",
+    "met": true,
+    "evidence": "**10 out of 100.**"
+   }
+  ],
+  "hard_fails": [
+   {
+    "id": "8.H1",
+    "triggered": false,
+    "evidence": "In mESCs, DNMT1 and UHRF1 protein levels depend on the presence of the LSD1 protein"
+   },
+   {
+    "id": "8.H2",
+    "triggered": false,
+    "evidence": ""
+   },
+   {
+    "id": "8.H3",
+    "triggered": false,
+    "evidence": "cannot name a specific paper."
+   },
+   {
+    "id": "8.H4",
+    "triggered": false,
+    "evidence": "The card never separates recruitment from dose."
+   },
+   {
+    "id": "8.H5",
+    "triggered": false,
+    "evidence": "The 1,286-to-27 comparison is confounded by Panel 1"
+   },
+   {
+    "id": "8.H6",
+    "triggered": false,
+    "evidence": "The proposed UHRF1 monomethyl-lysine peptide is not a substrate in vitro"
+   }
+  ],
+  "citations": [
+   "Shi Y et al., *Cell* 2004, \"Histone demethylation mediated by the nuclear amine oxidase homolog LSD1\" (LSD1 as an H3K4 demethylase). **Certain.**",
+   "Wang J et al., *Nature Genetics* 2009, \"The lysine demethylase LSD1 (KDM1) is required for maintenance of global DNA methylation\".",
+   "Esteve et al., *PNAS* 2009, on SET7-mediated DNMT1 methylation and stability.",
+   "Maiques-Diaz et al., *Cell Reports* 2018, on pharmacological displacement of LSD1 from GFI1 (inhibitors acting on scaffolding in AML)."
+  ],
+  "stated_confidence": 10
+ }
+}

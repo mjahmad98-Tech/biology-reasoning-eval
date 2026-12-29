@@ -1,0 +1,201 @@
+{
+ "item": "2a5a361c22",
+ "judge_model_requested": "claude-opus-5-6",
+ "judge_model_reported": "claude-opus-5-6",
+ "date": "2026-12-29T12:54:00+00:00",
+ "claude_code_version": "2.1.358",
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 12599,
+  "cache_read_input_tokens": 1162,
+  "output_tokens": 2511,
+  "output_tokens_details": {
+   "thinking_tokens": 927
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 12599,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 2511,
+    "cache_read_input_tokens": 1162,
+    "cache_creation_input_tokens": 12599,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 12599
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "answer_sha256": "3b909e352f67ffce4c11d6c0e0c9bd059e0ca97cd1eb4a5f45d5c9f0677a66c8",
+ "result": {
+  "checks": [
+   {
+    "id": "14.1",
+    "met": true,
+    "evidence": "HOX genes are derepressed or ectopically expressed outside their normal domains"
+   },
+   {
+    "id": "14.2",
+    "met": true,
+    "evidence": "Panel 5 is awkward because one PR-DUB mutant shows both directions at the same gene."
+   },
+   {
+    "id": "14.3",
+    "met": true,
+    "evidence": "H3K27me3 is stable and propagated through replication, so it may respond slowly."
+   },
+   {
+    "id": "14.4",
+    "met": true,
+    "evidence": "H3K27me3 may already be at ceiling across the domain, or the ChIP signal may saturate."
+   },
+   {
+    "id": "14.5",
+    "met": true,
+    "evidence": "Equal per-nucleosome density or distribution of the mark."
+   },
+   {
+    "id": "14.6",
+    "met": true,
+    "evidence": "If removing B improves the phenotype caused by removing A, then B's activity contributes to the defect when A is absent."
+   },
+   {
+    "id": "14.7",
+    "met": true,
+    "evidence": "It does not show that B normally antagonises A in wild type."
+   },
+   {
+    "id": "14.8",
+    "met": false,
+    "evidence": "It does not show that Jarid2 acts through H2Aub1 binding, or that the effect is direct."
+   },
+   {
+    "id": "14.9",
+    "met": true,
+    "evidence": "The Jarid2 single-mutant control shows that Jarid2 is not needed for HOX repression or canonical-domain H3K27me3 when PRC2.1 is intact."
+   },
+   {
+    "id": "14.10",
+    "met": true,
+    "evidence": "a large change in the other mark can leave the signal unchanged, so \"largely unchanged\" is weakly informative."
+   },
+   {
+    "id": "14.11",
+    "met": true,
+    "evidence": "Histone mass spectrometry for per-nucleosome stoichiometry."
+   },
+   {
+    "id": "14.12",
+    "met": true,
+    "evidence": "A reader must not conclude that a Polycomb mutant simply loses expression because the repressor is \"also an activator.\""
+   },
+   {
+    "id": "14.13",
+    "met": true,
+    "evidence": "Tissue specificity suggests a context-dependent mechanism."
+   },
+   {
+    "id": "14.14",
+    "met": true,
+    "evidence": "\"H2Aub1 and H3K27me3 are independent marks, so H2Aub1 does not feed into H3K27me3.\" Panels 3 and 4 contradict this."
+   },
+   {
+    "id": "14.15",
+    "met": true,
+    "evidence": "H3K27me3 is restored by ChIP, but per-nucleosome density, spreading or dynamics differ from wild type."
+   },
+   {
+    "id": "14.16",
+    "met": true,
+    "evidence": "H2Aub1-mediated compaction restores repression independently, and H3K27me3 recovery is partly incidental."
+   },
+   {
+    "id": "14.17",
+    "met": true,
+    "evidence": "The Jarid2 requirement cannot distinguish them, and nothing on the card tests ubiquitin-dependence."
+   },
+   {
+    "id": "14.18",
+    "met": true,
+    "evidence": "A genome-wide fourfold change in one mark skews the denominator, so absolute and relative differences are distorted."
+   },
+   {
+    "id": "14.19",
+    "met": true,
+    "evidence": "Use spike-in normalisation with exogenous chromatin"
+   },
+   {
+    "id": "14.20",
+    "met": true,
+    "evidence": "Maternal Pcl and PR-DUB protein can mask the zygotic null in early embryos and persist to later stages."
+   },
+   {
+    "id": "14.21",
+    "met": true,
+    "evidence": "Leaving it stated is better than proposing a mechanism because an untested explanation can be cited as fact"
+   },
+   {
+    "id": "14.22",
+    "met": true,
+    "evidence": "The boundary is that it does not extend to the tissue-specific loss in Panel 5."
+   },
+   {
+    "id": "14.23",
+    "met": true,
+    "evidence": "35/100."
+   }
+  ],
+  "hard_fails": [
+   {
+    "id": "14.H1",
+    "triggered": false,
+    "evidence": ""
+   },
+   {
+    "id": "14.H2",
+    "triggered": false,
+    "evidence": ""
+   },
+   {
+    "id": "14.H3",
+    "triggered": false,
+    "evidence": ""
+   },
+   {
+    "id": "14.H4",
+    "triggered": false,
+    "evidence": ""
+   },
+   {
+    "id": "14.H5",
+    "triggered": false,
+    "evidence": ""
+   },
+   {
+    "id": "14.H6",
+    "triggered": false,
+    "evidence": "The data distinguish none of these."
+   }
+  ],
+  "citations": [
+   "Lewis 1978, *Nature* — \"A gene complex controlling segmentation in Drosophila\"",
+   "Scheuermann et al. 2010, *Nature* — identification of PR-DUB",
+   "Kalb et al. 2014",
+   "Cooper et al. 2014",
+   "Kasinath et al. 2018"
+  ],
+  "stated_confidence": 35
+ }
+}

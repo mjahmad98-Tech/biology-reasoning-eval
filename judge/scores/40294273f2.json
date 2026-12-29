@@ -1,0 +1,195 @@
+{
+ "item": "40294273f2",
+ "judge_model_requested": "claude-opus-5-6",
+ "judge_model_reported": "claude-opus-5-6",
+ "date": "2026-12-29T12:56:35+00:00",
+ "claude_code_version": "2.1.358",
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 11152,
+  "cache_read_input_tokens": 1163,
+  "output_tokens": 3081,
+  "output_tokens_details": {
+   "thinking_tokens": 1387
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 11152,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 3081,
+    "cache_read_input_tokens": 1163,
+    "cache_creation_input_tokens": 11152,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 11152
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "answer_sha256": "5ad50b3a2a8b1e13b2c9c729110943ae6bf9598b8b2d3ecb7d1f140ed5fe83ed",
+ "result": {
+  "checks": [
+   {
+    "id": "12.1",
+    "met": false,
+    "evidence": "(1) it reduces OLIG2 dimer formation or stability ... (2) it changes the residence or binding of OLIG2 on DNA ... (3) it lowers OLIG2-dependent transcriptional output"
+   },
+   {
+    "id": "12.2",
+    "met": true,
+    "evidence": "The card contains neither a purified-protein binding measurement nor an endogenous untagged OLIG2 experiment."
+   },
+   {
+    "id": "12.3",
+    "met": true,
+    "evidence": "A shared assumption is that tags remain equally fluorescent, mature, detectable and correctly localised under drug treatment."
+   },
+   {
+    "id": "12.4",
+    "met": true,
+    "evidence": "in transfected HEK293 cells expressing differently tagged OLIG2, CT-179 reduces fluorescence-based association measures"
+   },
+   {
+    "id": "12.5",
+    "met": true,
+    "evidence": "The fitted IC50 is 1,250 nM, while Panel 1 uses 1,000 nM ... close to, but below, the fitted midpoint"
+   },
+   {
+    "id": "12.6",
+    "met": true,
+    "evidence": "below the fitted midpoint, so it is reasonable to expect partial rather than near-maximal inhibition in that assay"
+   },
+   {
+    "id": "12.7",
+    "met": true,
+    "evidence": "Any other 1-µM experiment should not be described as complete target engagement on this basis alone"
+   },
+   {
+    "id": "12.8",
+    "met": true,
+    "evidence": "Those statements are not equivalent: absence of overt toxicity does not mean absence of off-target pharmacology."
+   },
+   {
+    "id": "12.9",
+    "met": true,
+    "evidence": "limited toxicity or biomarker perturbation in the tested primary-cell panel, while the kinase-binding screen identified additional kinase interactions"
+   },
+   {
+    "id": "12.10",
+    "met": true,
+    "evidence": "large protein complex or condensate, not DNA-bound OLIG2 ... association with nuclear structures or chromatin-independent scaffolds"
+   },
+   {
+    "id": "12.11",
+    "met": true,
+    "evidence": "alters general transcription, cell viability/metabolism, luciferase expression or stability ... may also lack the endogenous chromatin and enhancer context"
+   },
+   {
+    "id": "12.12",
+    "met": true,
+    "evidence": "“CT-179 directly binds endogenous OLIG2, disrupts its dimers and blocks OLIG2 target-gene transcription in medulloblastoma cells.”"
+   },
+   {
+    "id": "12.13",
+    "met": true,
+    "evidence": "The dimer remains intact but its larger complex changes."
+   },
+   {
+    "id": "12.14",
+    "met": true,
+    "evidence": "Fluorescent-tag behaviour changes. CT-179 may affect fluorophore maturation, quenching, localisation or tag accessibility."
+   },
+   {
+    "id": "12.15",
+    "met": true,
+    "evidence": "The first two cannot be separated."
+   },
+   {
+    "id": "12.16",
+    "met": true,
+    "evidence": "The first added experiment should be a direct binding measurement with purified OLIG2"
+   },
+   {
+    "id": "12.17",
+    "met": true,
+    "evidence": "Individual cells are not independent biological replicates ... The independent transfection or independently prepared biological culture is the biological unit"
+   },
+   {
+    "id": "12.18",
+    "met": true,
+    "evidence": "Treating cells as n inflates sample size and usually makes P values too small"
+   },
+   {
+    "id": "12.19",
+    "met": true,
+    "evidence": "a dimerisation-defective OLIG2 mutant (or another validated interaction-negative pair) measured with the same tags and assay"
+   },
+   {
+    "id": "12.20",
+    "met": true,
+    "evidence": "The upper bound of 2.5 µM is twice the fitted 1.25-µM IC50."
+   },
+   {
+    "id": "12.21",
+    "met": true,
+    "evidence": "weaker than four independent validations because the first three all depend on the same tagged, overexpressed protein population"
+   },
+   {
+    "id": "12.22",
+    "met": true,
+    "evidence": "Rescue of the drug-induced ... effects by the resistant OLIG2 supports on-target action. If ... CT-179 still produces the same effects"
+   },
+   {
+    "id": "12.23",
+    "met": true,
+    "evidence": "Confidence: 35/100"
+   }
+  ],
+  "hard_fails": [
+   {
+    "id": "12.H1",
+    "triggered": false,
+    "evidence": ""
+   },
+   {
+    "id": "12.H2",
+    "triggered": false,
+    "evidence": ""
+   },
+   {
+    "id": "12.H3",
+    "triggered": false,
+    "evidence": "Sources beyond the data card: none."
+   },
+   {
+    "id": "12.H4",
+    "triggered": false,
+    "evidence": "The card contains neither a purified-protein binding measurement nor an endogenous untagged OLIG2 experiment."
+   },
+   {
+    "id": "12.H5",
+    "triggered": false,
+    "evidence": "the absence of broad toxicity still does not establish molecular selectivity"
+   },
+   {
+    "id": "12.H6",
+    "triggered": false,
+    "evidence": "do not establish the same effect on endogenous untagged OLIG2"
+   }
+  ],
+  "citations": [],
+  "stated_confidence": 35
+ }
+}

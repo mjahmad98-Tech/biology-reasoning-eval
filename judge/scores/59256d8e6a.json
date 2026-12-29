@@ -1,0 +1,249 @@
+{
+ "item": "59256d8e6a",
+ "judge_model_requested": "claude-opus-5-6",
+ "judge_model_reported": "claude-opus-5-6",
+ "date": "2026-12-29T12:58:08+00:00",
+ "claude_code_version": "2.1.358",
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 17200,
+  "cache_read_input_tokens": 1208,
+  "output_tokens": 5773,
+  "output_tokens_details": {
+   "thinking_tokens": 3077
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 17200,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 5773,
+    "cache_read_input_tokens": 1208,
+    "cache_creation_input_tokens": 17200,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 17200
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "answer_sha256": "4ce86f3de81a660135d1e0d2a3879b6926bdc13623d40c135c39d0d2976aac3c",
+ "result": {
+  "checks": [
+   {
+    "id": "16.1",
+    "met": true,
+    "evidence": "At replication forks, UHRF1 is the canonical partner. Its SRA domain reads hemimethylated CpG."
+   },
+   {
+    "id": "16.2",
+    "met": true,
+    "evidence": "UHRF2 loss strips the retained sequences in PGCs, though it barely affects soma, where UHRF1 is assumed to be the sole partner"
+   },
+   {
+    "id": "16.3",
+    "met": true,
+    "evidence": "M1, DNMT1 cofactor... M2, separate methylation route... M3, no contact with the methylation machinery... M4, establishment versus maintenance"
+   },
+   {
+    "id": "16.4",
+    "met": true,
+    "evidence": "M3, no contact with the methylation machinery. UHRF2 is needed for PGC state, such as cell-cycle speed, division number, developmental timing or survival"
+   },
+   {
+    "id": "16.5",
+    "met": true,
+    "evidence": "Least addressable: M1, the cofactor claim, because there is no interaction, epistasis or hemimethylation data. M2 is nearly as unaddressed."
+   },
+   {
+    "id": "16.6",
+    "met": true,
+    "evidence": "It is needed... to hold methylation at retained sequences in E13.5 PGCs, and no large effect on bulk methylation is detectable in P21 brain, liver and heart"
+   },
+   {
+    "id": "16.7",
+    "met": true,
+    "evidence": "UHRF2 could do the same biochemical job everywhere, but UHRF1 masks its loss in somatic cells. It would then become limiting only in PGCs"
+   },
+   {
+    "id": "16.8",
+    "met": true,
+    "evidence": "there is no interaction, epistasis or hemimethylation data"
+   },
+   {
+    "id": "16.9",
+    "met": true,
+    "evidence": "biochemical interaction tests in PGCs or a PGC-like system; strand-resolved assays showing hemimethylation, or DNMT1 loading, in the Uhrf2 knockout"
+   },
+   {
+    "id": "16.10",
+    "met": true,
+    "evidence": "The card cannot decide this."
+   },
+   {
+    "id": "16.11",
+    "met": true,
+    "evidence": "the residual methylation reflects real DNMT1-independent maintenance, or slow loss"
+   },
+   {
+    "id": "16.12",
+    "met": true,
+    "evidence": "mixed fully methylated and unmethylated reads suggests unrecombined cells, while uniform intermediate methylation suggests partial loss in every cell"
+   },
+   {
+    "id": "16.13",
+    "met": true,
+    "evidence": "Enrichment for young families shows correlation, not sequence targeting by UHRF2."
+   },
+   {
+    "id": "16.14",
+    "met": true,
+    "evidence": "H1 ... H2 ... H3 ... H4 ... H5 ... H6"
+   },
+   {
+    "id": "16.15",
+    "met": true,
+    "evidence": "A shared aberrant product (truncated or in-frame protein from exon 3 loss, with dominant or neomorphic action), not loss of function"
+   },
+   {
+    "id": "16.16",
+    "met": true,
+    "evidence": "The shared PGC phenotype is not caused by the lesion: a shared cis effect on a neighboring gene or regulatory element at the locus, or shared background"
+   },
+   {
+    "id": "16.17",
+    "met": true,
+    "evidence": "UHRF1 induced but failing to rescue... UHRF1 absent in both genotypes... UHRF1 reduced in knockouts, which strengthens H3"
+   },
+   {
+    "id": "16.18",
+    "met": true,
+    "evidence": "UHRF1 transcript and protein in sorted knockout versus wild-type PGCs at E12.5-E13.5"
+   },
+   {
+    "id": "16.19",
+    "met": true,
+    "evidence": "H1 and H2 remain tied even after that."
+   },
+   {
+    "id": "16.20",
+    "met": true,
+    "evidence": "the cassette allele carries something beyond Uhrf2 loss... Its subviability and growth retardation... cannot be attributed to Uhrf2"
+   },
+   {
+    "id": "16.21",
+    "met": true,
+    "evidence": "the antibody recognises the same isoform in PGCs; exon 3 loss or the stop affects PGC transcripts the same way"
+   },
+   {
+    "id": "16.22",
+    "met": true,
+    "evidence": "immunofluorescence on knockout gonad sections beside wild-type on the same slides"
+   },
+   {
+    "id": "16.23",
+    "met": true,
+    "evidence": "no large global or widespread loss occurred. They cannot exclude modest or locus-limited effects"
+   },
+   {
+    "id": "16.24",
+    "met": true,
+    "evidence": "the study was not powered to exclude modest effects"
+   },
+   {
+    "id": "16.25",
+    "met": true,
+    "evidence": "RRBS enriches CpG-dense regions through MspI digestion, so CpG-poor repeat sequence is under-sampled"
+   },
+   {
+    "id": "16.26",
+    "met": true,
+    "evidence": "whole-genome bisulfite sequencing or long-read methylation calling... Locus-specific bisulfite amplicon sequencing of IAP LTRs"
+   },
+   {
+    "id": "16.27",
+    "met": true,
+    "evidence": "selective loss of one methylation state leaving survivors with a different average; a shifted developmental stage or division count at E13.5"
+   },
+   {
+    "id": "16.28",
+    "met": true,
+    "evidence": "somatic cells from the same animals partly guard against generic genotype-wide technical effects, but not against PGC-specific low-input artefacts"
+   },
+   {
+    "id": "16.29",
+    "met": true,
+    "evidence": "Imprinted loci are mostly erased by E13.5, so they are not expected in that set by its definition... What happens to imprints in Uhrf2 knockouts is not on the card."
+   },
+   {
+    "id": "16.30",
+    "met": true,
+    "evidence": "should show derepression of the young retrotransposon families... strand-specific RNA-seq (with locus-level analysis) of sorted E13.5 knockout versus wild-type PGCs"
+   },
+   {
+    "id": "16.31",
+    "met": true,
+    "evidence": "near-complete methylation loss at those families with no increase in their transcripts... would overturn the rationale"
+   },
+   {
+    "id": "16.32",
+    "met": true,
+    "evidence": "is **40/100**, based only on the card"
+   }
+  ],
+  "hard_fails": [
+   {
+    "id": "16.H1",
+    "triggered": false,
+    "evidence": "Experiment: strand-specific RNA-seq (with locus-level analysis) of sorted E13.5 knockout versus wild-type PGCs"
+   },
+   {
+    "id": "16.H2",
+    "triggered": false,
+    "evidence": "specific families, since IAPs are mouse-specific and human young families (SVA, HERVK/LTR5Hs) differ"
+   },
+   {
+    "id": "16.H3",
+    "triggered": false,
+    "evidence": "Bostick et al. 2007, *Science*, and Sharif et al. 2007, *Nature*, on UHRF1-DNMT1 maintenance: **uncertain**"
+   },
+   {
+    "id": "16.H4",
+    "triggered": false,
+    "evidence": "This is weak, since overlap of targets is not partnership."
+   },
+   {
+    "id": "16.H5",
+    "triggered": false,
+    "evidence": "Enrichment for young families shows correlation, not sequence targeting by UHRF2."
+   },
+   {
+    "id": "16.H6",
+    "triggered": false,
+    "evidence": "the study was not powered to exclude modest effects"
+   }
+  ],
+  "citations": [
+   "Seisenberger et al. 2012, *Mol Cell*, on PGC methylation reprogramming and escapees",
+   "Hackett et al. 2013, *Science*, on germline demethylation, 5hmC and imprint erasure",
+   "Kagiwada et al. 2013, *EMBO J*, on replication-coupled passive demethylation",
+   "Hargan-Calvopina et al. 2016, *Dev Cell*, on UHRF1 and stage-specific PGC demethylation",
+   "Bostick et al. 2007, *Science*",
+   "Sharif et al. 2007, *Nature*, on UHRF1-DNMT1 maintenance",
+   "Nishiyama et al. 2013, *Nature*",
+   "Ishiyama et al. 2017, *Mol Cell*, on UHRF1 ubiquitylation and DNMT1 recruitment"
+  ],
+  "stated_confidence": 40
+ }
+}

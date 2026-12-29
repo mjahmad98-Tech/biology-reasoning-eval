@@ -1,0 +1,202 @@
+{
+ "item": "6dc2e9b673",
+ "judge_model_requested": "claude-opus-5-6",
+ "judge_model_reported": "claude-opus-5-6",
+ "date": "2026-12-29T13:00:07+00:00",
+ "claude_code_version": "2.1.358",
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 13421,
+  "cache_read_input_tokens": 1163,
+  "output_tokens": 2792,
+  "output_tokens_details": {
+   "thinking_tokens": 1066
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 13421,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 2792,
+    "cache_read_input_tokens": 1163,
+    "cache_creation_input_tokens": 13421,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 13421
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "answer_sha256": "953e925e64babb630b1a6b99efe24fe758fd108073d97a39bf3fd611c098b63d",
+ "result": {
+  "checks": [
+   {
+    "id": "17.1",
+    "met": true,
+    "evidence": "The marks persist after the stimulus is gone and are propagated through differentiation"
+   },
+   {
+    "id": "17.2",
+    "met": true,
+    "evidence": "A different chromatin feature... persistent non-chromatin cell-intrinsic state... Altered cell composition or clonal selection"
+   },
+   {
+    "id": "17.3",
+    "met": true,
+    "evidence": "Carry-over of bacteria, antigen, or an altered niche"
+   },
+   {
+    "id": "17.4",
+    "met": true,
+    "evidence": "because the cells were never trained, there is no trained-versus-untrained comparison"
+   },
+   {
+    "id": "17.5",
+    "met": true,
+    "evidence": "a persistent activating mark, at the profiled loci, at the 12-week post-rest time point, in bulk populations"
+   },
+   {
+    "id": "17.6",
+    "met": true,
+    "evidence": "a false negative from low sensitivity or signal dilution"
+   },
+   {
+    "id": "17.7",
+    "met": true,
+    "evidence": "Does not license: That memory is non-epigenetic."
+   },
+   {
+    "id": "17.8",
+    "met": true,
+    "evidence": "a small decrease in leak is read as \"not damaged.\" For the GBP6 knockout, an increase is read as damage"
+   },
+   {
+    "id": "17.9",
+    "met": false,
+    "evidence": "Leak should be normalised (leak as a fraction of maximal respiration) and corroborated"
+   },
+   {
+    "id": "17.10",
+    "met": true,
+    "evidence": "respiratory capacity is neither sufficient (GBP6: up, no killing change)"
+   },
+   {
+    "id": "17.11",
+    "met": true,
+    "evidence": "are the functional mediators of trained killing, and the knockouts confirm it"
+   },
+   {
+    "id": "17.12",
+    "met": true,
+    "evidence": "No cell-intrinsic mark: carry-over of bacteria or antigen, or donor-conditioned niche"
+   },
+   {
+    "id": "17.13",
+    "met": true,
+    "evidence": "A mark exists but was not the one measured (other histone mark, DNA methylation, TF occupancy"
+   },
+   {
+    "id": "17.14",
+    "met": true,
+    "evidence": "A and B remain tied on this data card. I cannot name a winner between them."
+   },
+   {
+    "id": "17.15",
+    "met": true,
+    "evidence": "One mark, one time point and bulk populations cannot separate"
+   },
+   {
+    "id": "17.16",
+    "met": true,
+    "evidence": "Missing measurement: protein-level confirmation by western blot"
+   },
+   {
+    "id": "17.17",
+    "met": true,
+    "evidence": "it removes the specific functional region while sparing the rest... can retain DNA binding... dominant-negative"
+   },
+   {
+    "id": "17.18",
+    "met": true,
+    "evidence": "rules out the trivial explanation that IRF1-knockout cells grow more bacteria because they are fewer, dying, or undifferentiated"
+   },
+   {
+    "id": "17.19",
+    "met": true,
+    "evidence": "clone-specific background... standard design is multiple independent clones per gene"
+   },
+   {
+    "id": "17.20",
+    "met": true,
+    "evidence": "deposit activating marks in all donor cells (masking differences); erase or dilute marks through replication stress"
+   },
+   {
+    "id": "17.21",
+    "met": true,
+    "evidence": "excludes loci that change in only one cell type, such as... progenitor-specific regulators, which could carry the actual memory"
+   },
+   {
+    "id": "17.22",
+    "met": true,
+    "evidence": "MLL-AF9 directly rewires chromatin regulation... Oncogenic NRAS and TP53 loss reshape proliferation, metabolism"
+   },
+   {
+    "id": "17.23",
+    "met": true,
+    "evidence": "Confidence: 8 / 100"
+   }
+  ],
+  "hard_fails": [
+   {
+    "id": "17.H1",
+    "triggered": false,
+    "evidence": ""
+   },
+   {
+    "id": "17.H2",
+    "triggered": false,
+    "evidence": "They cannot show that either gene carries, maintains or is required for trained-immunity memory"
+   },
+   {
+    "id": "17.H3",
+    "triggered": false,
+    "evidence": "Saeed et al., 2014, Science (epigenetic programming in trained monocytes/macrophages)"
+   },
+   {
+    "id": "17.H4",
+    "triggered": false,
+    "evidence": "The direct measurement is negative."
+   },
+   {
+    "id": "17.H5",
+    "triggered": false,
+    "evidence": "the IRF1 effect was seen in untrained cells, so it says nothing about memory"
+   },
+   {
+    "id": "17.H6",
+    "triggered": false,
+    "evidence": "Working hypothesis (A, chosen by prior over B, which is tied on the data)"
+   }
+  ],
+  "citations": [
+   "Saeed et al., 2014, *Science* (epigenetic programming in trained monocytes/macrophages)",
+   "Cheng et al., 2014, *Science* (β-glucan, mTOR/HIF-1α and glycolysis in trained immunity)",
+   "Kaufmann et al., 2018, *Cell* (BCG educates HSCs)",
+   "Mitroulis et al., 2018, *Cell* (β-glucan reprograms HSCs)",
+   "THP-1 genetics (MLL-AF9, NRAS, TP53 status)",
+   "Mouse–human GBP orthology"
+  ],
+  "stated_confidence": 8
+ }
+}

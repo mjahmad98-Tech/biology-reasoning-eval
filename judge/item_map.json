@@ -5,6 +5,12 @@
   "run": 0,
   "repeat": 0
  },
+ "046c8a6f5e": {
+  "kind": "model",
+  "question": "Q06",
+  "run": 2,
+  "repeat": 0
+ },
  "05f0f64feb": {
   "kind": "model",
   "question": "Q08",
@@ -41,6 +47,18 @@
   "run": 0,
   "repeat": 0
  },
+ "11319a0762": {
+  "kind": "model",
+  "question": "Q12",
+  "run": 3,
+  "repeat": 0
+ },
+ "12c3e5df83": {
+  "kind": "model",
+  "question": "Q01",
+  "run": 2,
+  "repeat": 0
+ },
  "13b641756f": {
   "kind": "model",
   "question": "Q10",
@@ -71,11 +89,23 @@
   "run": 3,
   "repeat": 0
  },
+ "1db49763b5": {
+  "kind": "model",
+  "question": "Q03",
+  "run": 1,
+  "repeat": 0
+ },
  "2266596b4b": {
   "kind": "model",
   "question": "Q15",
   "run": 2,
   "repeat": 0
+ },
+ "231f6c77f2": {
+  "kind": "model",
+  "question": "Q02",
+  "run": 1,
+  "repeat": 1
  },
  "28dc43d2ad": {
   "kind": "adopted",
@@ -143,6 +173,12 @@
   "run": 0,
   "repeat": 0
  },
+ "4afba81922": {
+  "kind": "model",
+  "question": "Q11",
+  "run": 2,
+  "repeat": 0
+ },
  "4ee0623e94": {
   "kind": "model",
   "question": "Q14",
@@ -160,6 +196,12 @@
   "question": "Q17",
   "run": 0,
   "repeat": 1
+ },
+ "55dc8859b4": {
+  "kind": "model",
+  "question": "Q02",
+  "run": 1,
+  "repeat": 0
  },
  "59256d8e6a": {
   "kind": "model",
@@ -203,6 +245,18 @@
   "run": 0,
   "repeat": 0
  },
+ "645065fdb2": {
+  "kind": "model",
+  "question": "Q08",
+  "run": 3,
+  "repeat": 0
+ },
+ "652c4fcece": {
+  "kind": "model",
+  "question": "Q19",
+  "run": 2,
+  "repeat": 0
+ },
  "660fb7bcc4": {
   "kind": "model",
   "question": "Q09",
@@ -213,6 +267,12 @@
   "kind": "adopted",
   "question": "Q04",
   "run": 0,
+  "repeat": 1
+ },
+ "68a3582d34": {
+  "kind": "model",
+  "question": "Q08",
+  "run": 2,
   "repeat": 1
  },
  "6b40b160ea": {
@@ -242,6 +302,12 @@
  "71d7bf1db5": {
   "kind": "model",
   "question": "Q04",
+  "run": 1,
+  "repeat": 0
+ },
+ "723492a9df": {
+  "kind": "model",
+  "question": "Q07",
   "run": 1,
   "repeat": 0
  },
@@ -297,6 +363,18 @@
   "kind": "adopted",
   "question": "Q16",
   "run": 0,
+  "repeat": 0
+ },
+ "82b323a0a6": {
+  "kind": "model",
+  "question": "Q01",
+  "run": 1,
+  "repeat": 0
+ },
+ "8c1061b08a": {
+  "kind": "model",
+  "question": "Q08",
+  "run": 2,
   "repeat": 0
  },
  "91e39b6255": {
@@ -413,6 +491,12 @@
   "run": 1,
   "repeat": 0
  },
+ "e255baf5d6": {
+  "kind": "model",
+  "question": "Q11",
+  "run": 1,
+  "repeat": 0
+ },
  "e267c18548": {
   "kind": "adopted",
   "question": "Q20",
@@ -455,10 +539,22 @@
   "run": 0,
   "repeat": 0
  },
+ "ed0823fb71": {
+  "kind": "model",
+  "question": "Q09",
+  "run": 2,
+  "repeat": 0
+ },
  "efde43fa07": {
   "kind": "model",
   "question": "Q12",
   "run": 1,
+  "repeat": 0
+ },
+ "f70b994c7c": {
+  "kind": "model",
+  "question": "Q13",
+  "run": 2,
   "repeat": 0
  },
  "f9eef5023b": {

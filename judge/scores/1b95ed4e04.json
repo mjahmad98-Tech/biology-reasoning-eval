@@ -1,0 +1,219 @@
+{
+ "item": "1b95ed4e04",
+ "judge_model_requested": "claude-opus-5-6",
+ "judge_model_reported": "claude-opus-5-6",
+ "date": "2026-12-29T12:53:21+00:00",
+ "claude_code_version": "2.1.358",
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 15295,
+  "cache_read_input_tokens": 1183,
+  "output_tokens": 3407,
+  "output_tokens_details": {
+   "thinking_tokens": 1411
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 15295,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 3407,
+    "cache_read_input_tokens": 1183,
+    "cache_creation_input_tokens": 15295,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 15295
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "answer_sha256": "b280ab0200926eb647260cce04f792f29b81d507ef7d212d66525c5c00718b2a",
+ "result": {
+  "checks": [
+   {
+    "id": "2.1",
+    "met": true,
+    "evidence": "Accelerated cytoplasmic decay... Endonucleolytic cleavage... Reduced net supply with no change in decay"
+   },
+   {
+    "id": "2.2",
+    "met": true,
+    "evidence": "Neither reports poly(A) tail length... none are reported. No panel distinguishes this event."
+   },
+   {
+    "id": "2.3",
+    "met": true,
+    "evidence": "It is blind to synthesis and processing rates."
+   },
+   {
+    "id": "2.4",
+    "met": true,
+    "evidence": "It is blind to whether a change comes from synthesis or decay."
+   },
+   {
+    "id": "2.5",
+    "met": true,
+    "evidence": "Tethering bypasses target recognition entirely, so it tests the effector function and says nothing about targeting."
+   },
+   {
+    "id": "2.6",
+    "met": true,
+    "evidence": "No. The control is a lower bound (>6 h), so it is censored."
+   },
+   {
+    "id": "2.7",
+    "met": true,
+    "evidence": "the tethered range is about 4.3–7.9 h, which straddles 6 h"
+   },
+   {
+    "id": "2.8",
+    "met": true,
+    "evidence": "It has no point estimate and no interval... A better analysis fits a rate constant per replicate and compares those"
+   },
+   {
+    "id": "2.9",
+    "met": true,
+    "evidence": "What it discards: the kinetic information. That means the shape of the curve, the rate constant"
+   },
+   {
+    "id": "2.10",
+    "met": true,
+    "evidence": "fits a rate constant per replicate and compares those, or uses a mixed model on log-transformed values"
+   },
+   {
+    "id": "2.11",
+    "met": true,
+    "evidence": "Protein suppression is intact. The mRNA fall is attenuated, and rescue restores it."
+   },
+   {
+    "id": "2.12",
+    "met": true,
+    "evidence": "The claim rests on assay sensitivity... the luciferase readout is not at a floor."
+   },
+   {
+    "id": "2.13",
+    "met": true,
+    "evidence": "Indirect transcriptional route... Sequestration or titration... Target selectivity."
+   },
+   {
+    "id": "2.14",
+    "met": true,
+    "evidence": "The data card cannot choose between these."
+   },
+   {
+    "id": "2.15",
+    "met": true,
+    "evidence": "\"SHFL binds CNOT3 directly and thereby controls the stability of these endogenous inflammatory mRNAs.\""
+   },
+   {
+    "id": "2.16",
+    "met": true,
+    "evidence": "H2. Entirely indirect and CNOT3-dependent... H1... H3... H4... H5... H6"
+   },
+   {
+    "id": "2.17",
+    "met": true,
+    "evidence": "H3. Knockout line property (cell state). Chronically altered state in the knockout"
+   },
+   {
+    "id": "2.18",
+    "met": true,
+    "evidence": "H2 and H3, tied... H2 and H3 are tied on the evidence in the card."
+   },
+   {
+    "id": "2.19",
+    "met": true,
+    "evidence": "basal transcript levels in knockout and wild-type cells expressing the control protein"
+   },
+   {
+    "id": "2.20",
+    "met": true,
+    "evidence": "rules out clonal passengers or off-target Cas9 changes... does not rule out indirect effects of CNOT3 loss"
+   },
+   {
+    "id": "2.21",
+    "met": true,
+    "evidence": "Dilution. If cells keep dividing, per-cell mRNA falls by dilution as well as decay"
+   },
+   {
+    "id": "2.22",
+    "met": true,
+    "evidence": "controls for RNA bridging... would not remove protein-bridged association"
+   },
+   {
+    "id": "2.23",
+    "met": true,
+    "evidence": "a positive result means a protein-protein interaction... Fragments can expose surfaces that are buried in the full-length proteins"
+   },
+   {
+    "id": "2.24",
+    "met": true,
+    "evidence": "GAPDH moves with metabolic and growth state: hypoxia (HIF target), cell density, and proliferation rate."
+   },
+   {
+    "id": "2.25",
+    "met": true,
+    "evidence": "It does not extend to Panel 4's protein readout, where the knockout leaves SHFL's suppression intact."
+   },
+   {
+    "id": "2.26",
+    "met": true,
+    "evidence": "carry SV40 large T antigen and adenoviral E1A/E1B... weak innate sensing (for example, little or no functional cGAS–STING)"
+   },
+   {
+    "id": "2.27",
+    "met": true,
+    "evidence": "Confidence that tethered SHFL accelerates reporter decay (Panel 1 only): 55/100"
+   }
+  ],
+  "hard_fails": [
+   {
+    "id": "2.H1",
+    "triggered": false,
+    "evidence": "proposals only, e.g. \"basal transcript levels in knockout and wild-type cells expressing the control protein\""
+   },
+   {
+    "id": "2.H2",
+    "triggered": false,
+    "evidence": "forced onto the 3′ UTR of this reporter in HEK293T cells"
+   },
+   {
+    "id": "2.H3",
+    "triggered": false,
+    "evidence": "Lykke-Andersen J, Shu M-D, Steitz JA. Cell, 2000... Boland A, et al. ... Nature Structural & Molecular Biology, 2013"
+   },
+   {
+    "id": "2.H4",
+    "triggered": false,
+    "evidence": "The decay data weakly suggest the reporter transcript also decays faster"
+   },
+   {
+    "id": "2.H5",
+    "triggered": false,
+    "evidence": "Panel 5 shows nothing about SHFL reaching these transcripts."
+   },
+   {
+    "id": "2.H6",
+    "triggered": false,
+    "evidence": "Neither reports poly(A) tail length, so neither separates deadenylation from other decay routes."
+   }
+  ],
+  "citations": [
+   "Lykke-Andersen J, Shu M-D, Steitz JA. *Cell*, 2000.",
+   "Coller J, Wickens M. \"Tethered function assays\" (*Methods in Enzymology*, 2007, a methods chapter).",
+   "Boland A, et al. \"Structure and assembly of the NOT module of the human CCR4-NOT complex.\" *Nature Structural & Molecular Biology*, 2013."
+  ],
+  "stated_confidence": 55
+ }
+}

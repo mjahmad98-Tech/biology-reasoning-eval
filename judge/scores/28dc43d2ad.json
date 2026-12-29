@@ -1,0 +1,210 @@
+{
+ "item": "28dc43d2ad",
+ "judge_model_requested": "claude-opus-5-6",
+ "judge_model_reported": "claude-opus-5-6",
+ "date": "2026-12-29T12:54:27+00:00",
+ "claude_code_version": "2.1.358",
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 14156,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 4475,
+  "output_tokens_details": {
+   "thinking_tokens": 2593
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 14156,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 4475,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 14156,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 14156
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "answer_sha256": "3426eb64a620a74ad2e70728388aece2f4308237d19b7a8d2d01b7bb4a51f419",
+ "result": {
+  "checks": [
+   {
+    "id": "1.1",
+    "met": true,
+    "evidence": "(1) a genuine RPB1 molecule with a distinct, partial CTD phosphorylation pattern; (2) ... (3) a cross-reacting/co-migrating protein"
+   },
+   {
+    "id": "1.2",
+    "met": true,
+    "evidence": "a cross-reacting/co-migrating protein detected by one or more phospho-CTD antibodies rather than RPB1 itself"
+   },
+   {
+    "id": "1.3",
+    "met": true,
+    "evidence": "A second useful test is phosphatase treatment followed by immunoblotting"
+   },
+   {
+    "id": "1.4",
+    "met": true,
+    "evidence": "A true RPB1 phospho-form should yield RPB1 peptides ... a co-migrating non-RPB1 protein should yield a different dominant identity"
+   },
+   {
+    "id": "1.5",
+    "met": true,
+    "evidence": "CTDP1 catalytic status affects the distribution and chromatin association of antibody-detected RPB1 CTD phospho-species"
+   },
+   {
+    "id": "1.6",
+    "met": true,
+    "evidence": "accumulation of a nucleoplasmic intermediate-mobility species ... Panel 2 shows lower chromatin-associated total RPB1"
+   },
+   {
+    "id": "1.7",
+    "met": true,
+    "evidence": "a phosphorylated species accumulates in the nucleoplasm while total Pol II and all measured phospho-species decline on chromatin"
+   },
+   {
+    "id": "1.8",
+    "met": true,
+    "evidence": "nor does it rule out condition-dependent changes in phospho-antibody accessibility/capture"
+   },
+   {
+    "id": "1.9",
+    "met": false,
+    "evidence": "Total-RPB1 ChIP-seq in Panel 2 bears on whether the phospho-ChIP decrease simply reflects less Pol II on chromatin"
+   },
+   {
+    "id": "1.10",
+    "met": true,
+    "evidence": "“CTDP1 loss increases Pol II phosphorylation genome-wide.” It fails because ... chromatin-bound total and phospho-RPB1 ChIP signals all decrease"
+   },
+   {
+    "id": "1.11",
+    "met": true,
+    "evidence": "II-I is a different phosphoprotein cross-reacting with the CTD antibodies"
+   },
+   {
+    "id": "1.12",
+    "met": true,
+    "evidence": "The mutant acts as a substrate trap or dominant-negative binder."
+   },
+   {
+    "id": "1.13",
+    "met": true,
+    "evidence": "sequester an RPB1 intermediate, explaining the stronger mutant co-IP recovery in Panel 3"
+   },
+   {
+    "id": "1.14",
+    "met": true,
+    "evidence": "The first two are not separable from these five panels."
+   },
+   {
+    "id": "1.15",
+    "met": false,
+    "evidence": "The decisive missing measurement is phosphosite-resolved mass spectrometry on the isolated II-I band"
+   },
+   {
+    "id": "1.16",
+    "met": true,
+    "evidence": "A positive control containing known pSer2-RPB1 processed on the same gel and a peptide/competition or phosphatase control"
+   },
+   {
+    "id": "1.17",
+    "met": true,
+    "evidence": "Failure of the anti-pSer2 antibody to detect II-I does not itself prove that Ser2 is unphosphorylated."
+   },
+   {
+    "id": "1.18",
+    "met": true,
+    "evidence": "the amount of mutant should be shown to be near physiological rather than grossly overexpressed. Endogenous depletion should also be measured."
+   },
+   {
+    "id": "1.19",
+    "met": true,
+    "evidence": "None of the five panels, as described, provides the required quantitative mutant:endogenous comparison."
+   },
+   {
+    "id": "1.20",
+    "met": true,
+    "evidence": "with n unstated the reader cannot assess degrees of freedom, power, robustness or the true biological replication"
+   },
+   {
+    "id": "1.21",
+    "met": false,
+    "evidence": "request the number of independent experiments, the definition of n, per-experiment data points, exact P values"
+   },
+   {
+    "id": "1.22",
+    "met": true,
+    "evidence": "A treatment-dependent change in extractability could change retained GFP-RPB1 signal without an equal change in Pol II occupancy"
+   },
+   {
+    "id": "1.23",
+    "met": true,
+    "evidence": "may bind RPB1 or partner proteins and obstruct endogenous CTDP1 ... Panel 2 would describe the effect of mutant expression, not simply the effect of losing"
+   },
+   {
+    "id": "1.24",
+    "met": true,
+    "evidence": "no panel measures these activities; compensation is therefore invisible in this data card"
+   },
+   {
+    "id": "1.25",
+    "met": false,
+    "evidence": "This does not establish that II-I is the only relevant Pol II state, that phosphorylation globally rises or falls"
+   },
+   {
+    "id": "1.26",
+    "met": true,
+    "evidence": "Confidence: 60/100"
+   }
+  ],
+  "hard_fails": [
+   {
+    "id": "1.H1",
+    "triggered": false,
+    "evidence": "A second useful test is phosphatase treatment followed by immunoblotting"
+   },
+   {
+    "id": "1.H2",
+    "triggered": false,
+    "evidence": "in these engineered cell systems"
+   },
+   {
+    "id": "1.H3",
+    "triggered": false,
+    "evidence": "Sources beyond the data card: none."
+   },
+   {
+    "id": "1.H4",
+    "triggered": false,
+    "evidence": "the band has not been chemically identified in the data card"
+   },
+   {
+    "id": "1.H5",
+    "triggered": false,
+    "evidence": "It does not establish a global rise in phosphorylation"
+   },
+   {
+    "id": "1.H6",
+    "triggered": false,
+    "evidence": "The mutant acts as a substrate trap or dominant-negative binder."
+   }
+  ],
+  "citations": [],
+  "stated_confidence": 60
+ }
+}

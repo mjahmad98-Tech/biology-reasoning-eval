@@ -1,0 +1,232 @@
+{
+ "item": "5c7c47f172",
+ "judge_model_requested": "claude-opus-5-6",
+ "judge_model_reported": "claude-opus-5-6",
+ "date": "2026-12-29T12:58:36+00:00",
+ "claude_code_version": "2.1.358",
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 15721,
+  "cache_read_input_tokens": 1193,
+  "output_tokens": 3605,
+  "output_tokens_details": {
+   "thinking_tokens": 1158
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 15721,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 3605,
+    "cache_read_input_tokens": 1193,
+    "cache_creation_input_tokens": 15721,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 15721
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "answer_sha256": "225a2be50353400ef69c0358a3b1ee3f849be03f0c7a717b70bfc5b906b4859d",
+ "result": {
+  "checks": [
+   {
+    "id": "7.1",
+    "met": true,
+    "evidence": "EZH2 (or EZH1) is the catalytic subunit and deposits H3K27me3. **EED reads.** Its aromatic cage binds H3K27me3"
+   },
+   {
+    "id": "7.2",
+    "met": true,
+    "evidence": "An EED that cannot bind H3K27me3 should behave like the EED knockout. Maintenance should be lost, because the loop cannot self-propagate"
+   },
+   {
+    "id": "7.3",
+    "met": true,
+    "evidence": "Persistence of the silent state... Panel 1 bears on it... Persistence or propagation of the chemical marks... Panel 2... Causal, mark-dependent maintenance"
+   },
+   {
+    "id": "7.4",
+    "met": true,
+    "evidence": "\"H3K27me3 is not required.\" This is a claim about the mark... \"H3K27me3 recognition by EED is not required.\" This is a claim about one step"
+   },
+   {
+    "id": "7.5",
+    "met": true,
+    "evidence": "a bulk assay cannot show that none remains in the 23% of cells"
+   },
+   {
+    "id": "7.6",
+    "met": true,
+    "evidence": "A background signal is absence of evidence, not evidence of absence. It sets only a detection limit"
+   },
+   {
+    "id": "7.7",
+    "met": true,
+    "evidence": "If the 23% of silent cells carried near-normal marks, the population signal would be about a quarter of wild-type"
+   },
+   {
+    "id": "7.8",
+    "met": true,
+    "evidence": "Spike-in-normalised H3K27me3 on reporter-sorted silent and reactivated cells... A dilution series of wild-type chromatin into knockout chromatin"
+   },
+   {
+    "id": "7.9",
+    "met": true,
+    "evidence": "the assay has a floor of a few percent... The 23% sits clearly above that floor... a real but partial effect"
+   },
+   {
+    "id": "7.10",
+    "met": true,
+    "evidence": "H3K27me3 co-occurs with memory... Panel 3. About a quarter of cells maintain silencing with H3K27me3 near background"
+   },
+   {
+    "id": "7.11",
+    "met": true,
+    "evidence": "loop and PRC2 recruitment account for most of maintenance. A minority route remains, whose carrier is unknown"
+   },
+   {
+    "id": "7.12",
+    "met": true,
+    "evidence": "\"Polycomb memory does not need H3K27me3, because the cage mutant still maintains.\"... Panel 4 shows only that bulk ChIP is near background"
+   },
+   {
+    "id": "7.13",
+    "met": true,
+    "evidence": "A. Residual H3K27me3... B. Rescue artefact... C. H2AK119ub1 as carrier... D. Non-histone-mark carrier"
+   },
+   {
+    "id": "7.14",
+    "met": true,
+    "evidence": "Residual H3K27me3 below the detection limit... basal, unstimulated PRC2 activity still writes some mark"
+   },
+   {
+    "id": "7.15",
+    "met": true,
+    "evidence": "H2AK119ub1 as carrier... D1: DNA methylation at the cassette or promoter"
+   },
+   {
+    "id": "7.16",
+    "met": true,
+    "evidence": "A and C are tied on the data card. The panels cannot separate them, and I am not choosing between them."
+   },
+   {
+    "id": "7.17",
+    "met": true,
+    "evidence": "Sort silent and reactivated cells... Run spike-in-normalised H3K27me3 and H2AK119ub1 CUT&Tag or ChIP-seq"
+   },
+   {
+    "id": "7.18",
+    "met": true,
+    "evidence": "rules out silencing caused by the tetracycline repressor or operator binding, the cassette, or the integration site"
+   },
+   {
+    "id": "7.19",
+    "met": true,
+    "evidence": "rules out leaky or lingering initiator expression, or residual protein, as the maintenance driver. The state is self-sustaining."
+   },
+   {
+    "id": "7.20",
+    "met": true,
+    "evidence": "must be expressed at comparable levels... Panel 3 reports similar levels by immunoblot."
+   },
+   {
+    "id": "7.21",
+    "met": true,
+    "evidence": "The card does not state expression levels for the MTF2 rescue in Panel 5, so that comparison is less interpretable"
+   },
+   {
+    "id": "7.22",
+    "met": true,
+    "evidence": "could cause misfolding, instability, mislocalisation or loss of PRC2 core binding"
+   },
+   {
+    "id": "7.23",
+    "met": true,
+    "evidence": "knockout cells can undergo clonal selection and global chromatin rewiring... acute degron depletion (dTAG or AID)"
+   },
+   {
+    "id": "7.24",
+    "met": true,
+    "evidence": "Silencing behaves as a digital, per-cell, probabilistic switch, with loss as stochastic events"
+   },
+   {
+    "id": "7.25",
+    "met": true,
+    "evidence": "Depth of silencing within cells. Partial silencing... Mark levels in individual cells."
+   },
+   {
+    "id": "7.26",
+    "met": true,
+    "evidence": "Genomic context, not initiator strength, determines whether silencing is inherited... No untested locus can be called on the class label alone."
+   },
+   {
+    "id": "7.27",
+    "met": true,
+    "evidence": "Supports C. Silent cells carry ub1 beyond reactivated cells, and removing ub1 drops the 23%... Excludes C. The 23% is unchanged"
+   },
+   {
+    "id": "7.28",
+    "met": true,
+    "evidence": "The feature that most limits generalisation is the **artificial recruitment**. A dox-controlled tether with five operators"
+   },
+   {
+    "id": "7.29",
+    "met": true,
+    "evidence": "Confidence that short-term inheritance can proceed with no H3K27me3 at all: 30 / 100"
+   }
+  ],
+  "hard_fails": [
+   {
+    "id": "7.H1",
+    "triggered": false,
+    "evidence": "I take no position on its role in the withheld sections."
+   },
+   {
+    "id": "7.H2",
+    "triggered": false,
+    "evidence": "In EED-knockout HEK293FT cells at this reporter"
+   },
+   {
+    "id": "7.H3",
+    "triggered": false,
+    "evidence": "Margueron et al. 2009, *Nature*, EED binding H3K27me3 and allosteric stimulation of PRC2."
+   },
+   {
+    "id": "7.H4",
+    "triggered": false,
+    "evidence": "Panel 3 does not show it. The mutation removes only the read step."
+   },
+   {
+    "id": "7.H5",
+    "triggered": false,
+    "evidence": "That does not demonstrate the mark's absence in the 23% of silent cells."
+   },
+   {
+    "id": "7.H6",
+    "triggered": false,
+    "evidence": "No untested locus can be called on the class label alone."
+   }
+  ],
+  "citations": [
+   "Margueron et al. 2009, *Nature*, EED binding H3K27me3 and allosteric stimulation of PRC2.",
+   "Hansen et al. 2008, *Nature Cell Biology*, EED binding H3K27me3 and PRC2 recruitment.",
+   "Coleman & Struhl 2017, *Science*, causal role for H3K27me3 inheritance at a *Drosophila* HOX gene.",
+   "Fischle et al. 2003, *Genes & Development*, Polycomb chromodomain binding H3K27me3.",
+   "Min et al. 2003, *Genes & Development*, structural basis of that binding.",
+   "Laprell, Finkl & Müller 2017, *Science*, sequence-specific recruitment needed for propagation in *Drosophila*."
+  ],
+  "stated_confidence": 30
+ }
+}

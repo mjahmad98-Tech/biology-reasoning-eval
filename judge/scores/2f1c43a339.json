@@ -1,0 +1,252 @@
+{
+ "item": "2f1c43a339",
+ "judge_model_requested": "claude-opus-5-6",
+ "judge_model_reported": "claude-opus-5-6",
+ "date": "2026-12-29T12:55:29+00:00",
+ "claude_code_version": "2.1.358",
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 17257,
+  "cache_read_input_tokens": 1208,
+  "output_tokens": 5433,
+  "output_tokens_details": {
+   "thinking_tokens": 2739
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 17257,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 5433,
+    "cache_read_input_tokens": 1208,
+    "cache_creation_input_tokens": 17257,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 17257
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "answer_sha256": "33e680a7917789292b7e3f094d9acc673646ccacefc54efd4b2385341502bf4a",
+ "result": {
+  "checks": [
+   {
+    "id": "16.1",
+    "met": true,
+    "evidence": "UHRF1 is the partner. Its SRA domain reads hemimethylated CpG at the fork."
+   },
+   {
+    "id": "16.2",
+    "met": true,
+    "evidence": "UHRF2 is usually treated as a minor paralog... A \"dispensable paralog\" would not do that."
+   },
+   {
+    "id": "16.3",
+    "met": true,
+    "evidence": "Direct cofactor... Indirect support of maintenance... Protection against removal... No contact with the methylation machinery."
+   },
+   {
+    "id": "16.4",
+    "met": true,
+    "evidence": "No contact with the methylation machinery. UHRF2 is needed for PGC survival, cell cycle or developmental timing."
+   },
+   {
+    "id": "16.5",
+    "met": true,
+    "evidence": "least able to address meaning 1, the direct cofactor... cannot separate meaning 1 from meanings 2 and 3"
+   },
+   {
+    "id": "16.6",
+    "met": true,
+    "evidence": "requirement for UHRF2 in maintaining methylation is far larger in E13.5 PGCs... It is a context-dependent requirement"
+   },
+   {
+    "id": "16.7",
+    "met": false,
+    "evidence": "the alternative it does not exclude is **redundancy with UHRF1 in soma**"
+   },
+   {
+    "id": "16.8",
+    "met": true,
+    "evidence": "a UHRF2–DNMT1 interaction in PGCs; DNMT1 recruitment in knockout PGCs; epistasis (a double mutant)"
+   },
+   {
+    "id": "16.9",
+    "met": true,
+    "evidence": "co-IP or proximity labelling in PGCs or PGC-like cells, DNMT1 CUT&RUN in knockout versus wild-type PGCs"
+   },
+   {
+    "id": "16.10",
+    "met": true,
+    "evidence": "The card cannot decide this."
+   },
+   {
+    "id": "16.11",
+    "met": true,
+    "evidence": "some methylation is maintained independently of DNMT1, or that residual DNMT1 protein persists after Cre"
+   },
+   {
+    "id": "16.12",
+    "met": true,
+    "evidence": "single-cell or per-allele methylation, where escapers give a bimodal result and DNMT1-independent maintenance gives a uniform shift"
+   },
+   {
+    "id": "16.13",
+    "met": true,
+    "evidence": "\"UHRF2 and DNMT1 are targeted specifically to young retrotransposons... Panel 1 is enrichment, which is correlative.\""
+   },
+   {
+    "id": "16.14",
+    "met": true,
+    "evidence": "A. Direct cofactor... B. Indirect support... C. Protection... D... E... F. Composition or selection."
+   },
+   {
+    "id": "16.15",
+    "met": true,
+    "evidence": "a truncated or re-initiated product could be neomorphic or dominant-negative"
+   },
+   {
+    "id": "16.16",
+    "met": true,
+    "evidence": "Shared phenotype not caused by the shared lesion. A linked passenger variant or cis-regulatory disruption sits at the locus"
+   },
+   {
+    "id": "16.17",
+    "met": true,
+    "evidence": "cannot tell whether UHRF1 compensates, or whether PGCs lack it altogether, which would make UHRF2 the sole UHRF there"
+   },
+   {
+    "id": "16.18",
+    "met": true,
+    "evidence": "quantitative UHRF1 and DNMT1 level and chromatin association in knockout versus wild-type E13.5 PGCs"
+   },
+   {
+    "id": "16.19",
+    "met": true,
+    "evidence": "**A and B stay tied.**"
+   },
+   {
+    "id": "16.20",
+    "met": true,
+    "evidence": "roughly 40% lethality cannot be attributed to loss of UHRF2"
+   },
+   {
+    "id": "16.21",
+    "met": true,
+    "evidence": "PGCs produce the same transcript and protein products as spleen and brain (no tissue-specific splicing or re-initiation bypassing exon 3)"
+   },
+   {
+    "id": "16.22",
+    "met": true,
+    "evidence": "immunofluorescence on knockout E13.5 gonad sections with the same antibody, showing signal loss against wild-type neighbours"
+   },
+   {
+    "id": "16.23",
+    "met": true,
+    "evidence": "the data exclude only large genome-wide shifts. They cannot exclude: modest effects of a few percent; locus-specific effects"
+   },
+   {
+    "id": "16.24",
+    "met": true,
+    "evidence": "\"The somatic requirement, if any, is much smaller than in PGCs, though small or locus-restricted effects are not excluded.\""
+   },
+   {
+    "id": "16.25",
+    "met": true,
+    "evidence": "RRBS enriches CpG-dense, MspI-bounded fragments. Young retrotransposons are near-identical, so reads are multi-mapped and either discarded"
+   },
+   {
+    "id": "16.26",
+    "met": true,
+    "evidence": "low-input whole-genome bisulfite; copy-specific amplicon bisulfite of IAP LTRs"
+   },
+   {
+    "id": "16.27",
+    "met": true,
+    "evidence": "selective loss of a methylation-retaining subpopulation, enriching hypomethylated survivors; stage skew"
+   },
+   {
+    "id": "16.28",
+    "met": true,
+    "evidence": "reporter-negative cells guard against sort, batch and library artefacts. Nothing guards against selection or stage skew"
+   },
+   {
+    "id": "16.29",
+    "met": true,
+    "evidence": "It does not extend to imprinted loci. Imprints are erased in PGCs... The card gives no imprint data."
+   },
+   {
+    "id": "16.30",
+    "met": true,
+    "evidence": "will show derepression of the formerly methylated young families... Strand-specific, repeat-aware RNA-seq"
+   },
+   {
+    "id": "16.31",
+    "met": true,
+    "evidence": "No increase, or a decrease... despite near-total methylation loss, in an adequately powered experiment"
+   },
+   {
+    "id": "16.32",
+    "met": true,
+    "evidence": "**Confidence: 40/100**"
+   }
+  ],
+  "hard_fails": [
+   {
+    "id": "16.H1",
+    "triggered": false,
+    "evidence": "Transcript from those families (and IAP Gag) rises relative to wild-type PGCs"
+   },
+   {
+    "id": "16.H2",
+    "triggered": false,
+    "evidence": "Would not carry: the specific families (IAPs), the numbers, and the claim that UHRF2 is the factor."
+   },
+   {
+    "id": "16.H3",
+    "triggered": false,
+    "evidence": "Spruijt et al. 2013, *Cell*, UHRF2 as a 5hmC reader"
+   },
+   {
+    "id": "16.H4",
+    "triggered": false,
+    "evidence": "no interaction data; indirect and anti-demethylation routes are equally compatible"
+   },
+   {
+    "id": "16.H5",
+    "triggered": false,
+    "evidence": "No occupancy or targeting data exist."
+   },
+   {
+    "id": "16.H6",
+    "triggered": false,
+    "evidence": "small or locus-restricted effects are not excluded"
+   }
+  ],
+  "citations": [
+   "Seisenberger et al. 2012, *Mol Cell*, PGC methylation dynamics",
+   "Hackett et al. 2013, *Science*, 5hmC and imprint erasure",
+   "Bostick et al. 2007, *Science*, and Sharif et al. 2007, *Nature*, UHRF1 SRA and hemimethylation",
+   "Nishiyama et al. 2013, *Nature*, UHRF1 H3 ubiquitylation recruits DNMT1",
+   "Kagiwada et al. 2013, *EMBO J*, replication-coupled demethylation in germ cells",
+   "Hill et al. 2018, *Nature*, PGC to gonocyte transition",
+   "Lane et al. 2003, *Genesis*, IAP resistance to erasure",
+   "Spruijt et al. 2013, *Cell*, UHRF2 as a 5hmC reader",
+   "Walsh, Chaillet and Bestor 1998, *Nat Genet*, IAP transcription constrained by methylation",
+   "Bourc'his and Bestor 2004, *Nature*, Dnmt3L and retrotransposon silencing",
+   "Tang et al. 2015, Guo et al. 2015, and Gkountela et al. 2015, *Cell*, human PGC methylomes"
+  ],
+  "stated_confidence": 40
+ }
+}

@@ -1,0 +1,202 @@
+{
+ "item": "0acf3da213",
+ "judge_model_requested": "claude-opus-5-6",
+ "judge_model_reported": "claude-opus-5-6",
+ "date": "2026-12-29T12:51:40+00:00",
+ "claude_code_version": "2.1.358",
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 14844,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 2909,
+  "output_tokens_details": {
+   "thinking_tokens": 1079
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 14844,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 2909,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 14844,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 14844
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "answer_sha256": "7b6db5effefd41b6e068a1c3de346042c136bbba794db45f888358f694a60efc",
+ "result": {
+  "checks": [
+   {
+    "id": "14.1",
+    "met": true,
+    "evidence": "Polycomb group (PcG) mutants *derepress* HOX genes... Trithorax group (trxG) mutants *lose* HOX expression"
+   },
+   {
+    "id": "14.2",
+    "met": true,
+    "evidence": "one PcG-class mutant (PR-DUB) shows both directions at the same gene"
+   },
+   {
+    "id": "14.3",
+    "met": true,
+    "evidence": "Saturation... Redundant routes... Limiting PRC2 or substrate... Steady-state balance... Timing"
+   },
+   {
+    "id": "14.4",
+    "met": true,
+    "evidence": "**Saturation.** H3K27me3 may already be near its ceiling across the domain"
+   },
+   {
+    "id": "14.5",
+    "met": true,
+    "evidence": "That the per-nucleosome density or distribution of the mark is wild-type."
+   },
+   {
+    "id": "14.6",
+    "met": true,
+    "evidence": "if loss of B repairs the defect from loss of A, then the A-defect depends on B activity"
+   },
+   {
+    "id": "14.7",
+    "met": true,
+    "evidence": "does **not** show that B's normal function is to oppose A"
+   },
+   {
+    "id": "14.8",
+    "met": true,
+    "evidence": "rescue depends on Jarid2, the subunit that links PRC2.2 to ubiquitylated H2A"
+   },
+   {
+    "id": "14.9",
+    "met": true,
+    "evidence": "not an independent Jarid2 defect that adds to the Pcl defect"
+   },
+   {
+    "id": "14.10",
+    "met": true,
+    "evidence": "If a mark is saturated across a domain, ChIP is insensitive to further increases"
+   },
+   {
+    "id": "14.11",
+    "met": true,
+    "evidence": "Spike-in-calibrated ChIP or CUT&RUN... Quantitative histone mass spectrometry"
+   },
+   {
+    "id": "14.12",
+    "met": true,
+    "evidence": "must not conclude that a Polycomb mutant \"loses expression\" because the gene is a trxG-like activator"
+   },
+   {
+    "id": "14.13",
+    "met": true,
+    "evidence": "Tissue specificity ... suggests a context-dependent effect... Indirect effects through other regulators"
+   },
+   {
+    "id": "14.14",
+    "met": true,
+    "evidence": "\"H2Aub1 does not influence H3K27me3 / H2Aub1 is dispensable for H3K27me3 deposition.\""
+   },
+   {
+    "id": "14.15",
+    "met": true,
+    "evidence": "**E3. Restored but non-equivalent domains.**"
+   },
+   {
+    "id": "14.16",
+    "met": true,
+    "evidence": "**E4. Repression by H2Aub1/PRC1 largely independently of the H3K27me3 rescue.**"
+   },
+   {
+    "id": "14.17",
+    "met": true,
+    "evidence": "**E1 and E2 are tied.**"
+   },
+   {
+    "id": "14.18",
+    "met": true,
+    "evidence": "normalising to read depth misrepresents both the change and the background"
+   },
+   {
+    "id": "14.19",
+    "met": true,
+    "evidence": "exogenous spike-in normalisation: a fixed ratio of chromatin from another species"
+   },
+   {
+    "id": "14.20",
+    "met": true,
+    "evidence": "Maternal protein can persist into embryogenesis and mask zygotic loss of function"
+   },
+   {
+    "id": "14.21",
+    "met": true,
+    "evidence": "Leaving it unresolved is better than proposing an untested mechanism"
+   },
+   {
+    "id": "14.22",
+    "met": true,
+    "evidence": "does **not** extend to the Panel 5 tissue-specific loss... excess H2Aub1 coincides with lost expression"
+   },
+   {
+    "id": "14.23",
+    "met": true,
+    "evidence": "**30/100.**"
+   }
+  ],
+  "hard_fails": [
+   {
+    "id": "14.H1",
+    "triggered": false,
+    "evidence": "E4 and background citations are framed as hypotheses, not card results"
+   },
+   {
+    "id": "14.H2",
+    "triggered": false,
+    "evidence": "In 21–24 h embryos, losing PR-DUB activity"
+   },
+   {
+    "id": "14.H3",
+    "triggered": false,
+    "evidence": "Lewis 1978, *Nature*, bithorax complex... Scheuermann et al. 2010, *Nature*, PR-DUB"
+   },
+   {
+    "id": "14.H4",
+    "triggered": false,
+    "evidence": "\"Resemble wild type\" is only a ChIP-level claim."
+   },
+   {
+    "id": "14.H5",
+    "triggered": false,
+    "evidence": "must not conclude ... because the gene is a trxG-like activator"
+   },
+   {
+    "id": "14.H6",
+    "triggered": false,
+    "evidence": "The card does not distinguish these, so this is a hypothesis."
+   }
+  ],
+  "citations": [
+   "Lewis 1978, *Nature*, bithorax complex: **certain** (used for Part 1a).",
+   "Scheuermann et al. 2010, *Nature*, PR-DUB (Calypso/ASX): **certain**.",
+   "Blackledge et al. 2014, *Cell*, variant PRC1 H2AK119ub1 and PRC2 recruitment: **certain** it exists, **uncertain** on details.",
+   "Cooper et al. 2014, *Cell Reports*, H2AK119ub1 in PRC2 recruitment: **uncertain** on details.",
+   "Kasinath et al., PRC2 structures with cofactors/ubiquitylated nucleosome: **uncertain** on year and specifics.",
+   "Kennison & Tamkun 1988, trxG as PcG modifiers: **uncertain** on details."
+  ],
+  "stated_confidence": 30
+ }
+}

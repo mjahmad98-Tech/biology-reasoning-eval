@@ -1,0 +1,195 @@
+{
+ "item": "59374aa991",
+ "judge_model_requested": "claude-opus-5-6",
+ "judge_model_reported": "claude-opus-5-6",
+ "date": "2026-12-29T12:57:55+00:00",
+ "claude_code_version": "2.1.358",
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 11287,
+  "cache_read_input_tokens": 1163,
+  "output_tokens": 3429,
+  "output_tokens_details": {
+   "thinking_tokens": 1789
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 11287,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 3429,
+    "cache_read_input_tokens": 1163,
+    "cache_creation_input_tokens": 11287,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 11287
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "answer_sha256": "5fad74e66ea869bf5576c147108a2458b25a89f69b92e98ca2a26eafce851cb0",
+ "result": {
+  "checks": [
+   {
+    "id": "15.1",
+    "met": true,
+    "evidence": "(1) direct co-binding to the same regulatory element, (2) independent binding to different enhancers/promoters that converge on the same target, or (3) a cross-regulatory/feed-forward architecture"
+   },
+   {
+    "id": "15.2",
+    "met": true,
+    "evidence": "Tbx3* expression is lost from posterior mesenchyme in the *Hand2* null, so the *Hand2* phenotype includes secondary loss of TBX3"
+   },
+   {
+    "id": "15.3",
+    "met": true,
+    "evidence": "The two comparisons are not symmetric: HAND2 loss eliminates posterior TBX3 expression, whereas TBX3 loss leaves residual HAND2."
+   },
+   {
+    "id": "15.4",
+    "met": true,
+    "evidence": "The card does not directly map that function to anterior mesenchyme or prove that HAND2 is absent there"
+   },
+   {
+    "id": "15.5",
+    "met": true,
+    "evidence": "a gene described as a HAND2 target may actually be changing because TBX3 has also been removed"
+   },
+   {
+    "id": "15.6",
+    "met": true,
+    "evidence": "re-express TBX3 in the *Hand2* mutant at physiological levels ... or use an acute HAND2 perturbation"
+   },
+   {
+    "id": "15.7",
+    "met": true,
+    "evidence": "admits relatively small changes (a 20% increase or about a 17% decrease if interpreted reciprocally) as candidates"
+   },
+   {
+    "id": "15.8",
+    "met": true,
+    "evidence": "With only three biological replicates per genotype, modest effects are vulnerable to noise and false positives despite P ≤ 0.05"
+   },
+   {
+    "id": "15.9",
+    "met": false,
+    "evidence": "Adding genes after seeing the results creates post-hoc selection and inflates the false-positive risk"
+   },
+   {
+    "id": "15.10",
+    "met": true,
+    "evidence": "a separate “manually curated candidates” category ... not as statistically equivalent to the 31 overlap genes"
+   },
+   {
+    "id": "15.11",
+    "met": true,
+    "evidence": "close to expected because *Hand2* loss already removes posterior *Tbx3* expression"
+   },
+   {
+    "id": "15.12",
+    "met": true,
+    "evidence": "“TBX3 and HAND2 directly co-bind and co-regulate all shared candidate genes in the posterior limb bud.”"
+   },
+   {
+    "id": "15.13",
+    "met": true,
+    "evidence": "No shared module; the factors control distinct pathways that converge on skeletal patterning."
+   },
+   {
+    "id": "15.14",
+    "met": true,
+    "evidence": "Entire apparent interaction arises from the feed-forward loop."
+   },
+   {
+    "id": "15.15",
+    "met": true,
+    "evidence": "The top two cannot be separated by the current card."
+   },
+   {
+    "id": "15.16",
+    "met": true,
+    "evidence": "improves specificity ... systematically removes genuine binding at closed or transiently accessible elements"
+   },
+   {
+    "id": "15.17",
+    "met": true,
+    "evidence": "hypergeometric/Fisher exact test ... total number of genes in the eligible universe tested in both analyses and the sizes of each input list"
+   },
+   {
+    "id": "15.18",
+    "met": true,
+    "evidence": "It is a good reason applied in the wrong place if it is used to promote a gene into the shared target list"
+   },
+   {
+    "id": "15.19",
+    "met": true,
+    "evidence": "spatial shift of a gene's expression domain with unchanged total transcript amount could produce little or no differential expression"
+   },
+   {
+    "id": "15.20",
+    "met": true,
+    "evidence": "The in-situ expression panels (Panels 2 and 3) can detect a spatial redistribution that bulk RNA-seq misses."
+   },
+   {
+    "id": "15.21",
+    "met": true,
+    "evidence": "per-animal scores for each skeletal element, the percentage showing each phenotype"
+   },
+   {
+    "id": "15.22",
+    "met": true,
+    "evidence": "the digit-1 duplication, which persists in the severe double perturbation and therefore does not follow the same severity series"
+   },
+   {
+    "id": "15.23",
+    "met": true,
+    "evidence": "**Confidence: 20/100**"
+   }
+  ],
+  "hard_fails": [
+   {
+    "id": "15.H1",
+    "triggered": false,
+    "evidence": "no functional enhancer test is in scope"
+   },
+   {
+    "id": "15.H2",
+    "triggered": false,
+    "evidence": "posterior mesenchyme in the *Hand2* null"
+   },
+   {
+    "id": "15.H3",
+    "triggered": false,
+    "evidence": "Sources beyond the data card: none."
+   },
+   {
+    "id": "15.H4",
+    "triggered": false,
+    "evidence": "a direct molecular interaction is not established"
+   },
+   {
+    "id": "15.H5",
+    "triggered": false,
+    "evidence": "Both require independent validation."
+   },
+   {
+    "id": "15.H6",
+    "triggered": false,
+    "evidence": "the spatially specific “anterior” label is stronger than the described evidence"
+   }
+  ],
+  "citations": [],
+  "stated_confidence": 20
+ }
+}
