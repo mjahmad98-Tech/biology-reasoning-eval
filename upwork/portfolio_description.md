@@ -2,9 +2,9 @@
 
 **Title:** Biology reasoning evaluation (AI-assisted)
 
-**Description (482 characters):**
+**Description (545 characters):**
 
-I built a small test of how well an AI model reads biology data, offers alternative explanations and says what it cannot conclude. It has 20 six-part questions based on open-access papers, a rubric fixed in advance by SHA-256 hash, and 60 model answers scored by an AI judge. Counts, intervals and limits are in the report. The questions, rubric, code and judge scores were drafted by AI; I reviewed the answers and have not yet audited the judge scores. Single model, 20 questions.
+I built a small test of how well an AI model reads biology data, offers alternative explanations and says what it cannot conclude. It has 20 six-part questions based on open-access papers, a rubric fixed in advance by SHA-256 hash (18 keys were edited later and logged), and 60 model answers scored by an AI judge. I audited 60 of the judge's part-answers: 97.6% agreement on checks, but I flagged 3 hard fails the judge missed. AI drafted the questions, rubric, answers I adopted, and code. Single model, 20 questions; limits are in the report.
 
 **Skill tags (4):** Biology, Molecular Biology, AI Model Evaluation, Scientific Writing
 

@@ -1,0 +1,95 @@
+{
+ "n_rows": 60,
+ "n_checks_compared": 255,
+ "n_unclear_excluded": 0,
+ "cluster": "question (20 clusters, bootstrap resamples questions)",
+ "reps": 10000,
+ "seed": 20261229,
+ "point": {
+  "agree": 0.9764705882352941,
+  "kappa": 0.388,
+  "pabak": 0.9529411764705882,
+  "ac1": 0.9755297880847661
+ },
+ "ci95_cluster_bootstrap": {
+  "agree": [
+   0.96,
+   0.991632670850767
+  ],
+  "kappa": [
+   -0.017738359201770137,
+   0.791270931059261
+  ],
+  "pabak": [
+   0.9199999999999999,
+   0.9832653417015341
+  ],
+  "ac1": [
+   0.9580187561363713,
+   0.9913871584912531
+  ]
+ },
+ "bootstrap_reps_with_defined_kappa": 9999,
+ "confusion": {
+  "owner_met_judge_met": 247,
+  "owner_met_judge_not_met": 3,
+  "owner_not_met_judge_met": 3,
+  "owner_not_met_judge_not_met": 2
+ },
+ "owner_met_rate": 0.9803921568627451,
+ "judge_met_rate": 0.9803921568627451,
+ "check_disagreements": [
+  {
+   "audit_id": "A02",
+   "question": "Q17",
+   "check": "17.9",
+   "owner_met": true,
+   "judge_met": false
+  },
+  {
+   "audit_id": "A12",
+   "question": "Q02",
+   "check": "2.8",
+   "owner_met": false,
+   "judge_met": true
+  },
+  {
+   "audit_id": "A14",
+   "question": "Q16",
+   "check": "16.18",
+   "owner_met": false,
+   "judge_met": true
+  },
+  {
+   "audit_id": "A43",
+   "question": "Q09",
+   "check": "9.18",
+   "owner_met": true,
+   "judge_met": false
+  },
+  {
+   "audit_id": "A46",
+   "question": "Q06",
+   "check": "6.21",
+   "owner_met": false,
+   "judge_met": true
+  },
+  {
+   "audit_id": "A57",
+   "question": "Q11",
+   "check": "11.19",
+   "owner_met": true,
+   "judge_met": false
+  }
+ ],
+ "hard_fail": {
+  "items_compared": 360,
+  "owner_flagged": 3,
+  "judge_flagged_on_audited_items": 0,
+  "disagreements": 3,
+  "judge_zero_of_60_wilson95": [
+   0.0,
+   0.060171853034227174
+  ]
+ }
+}

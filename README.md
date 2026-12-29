@@ -4,9 +4,9 @@
 
 ## Summary
 
-1. 20 six-part questions, each built on a recent open-access paper and described in words (a "data card"), each with a rubric of binary checks that was sealed by SHA-256 hash before any model ran.
+1. 20 six-part questions, each built on a recent open-access paper and described in words (a "data card"), each with a rubric of binary checks that was sealed by SHA-256 hash before any model ran. **18 of the 20 keys were edited after sealing** (by Claude, against the paper text, before any judging); every edit and its new hash is logged in `key_changes.md`, and `results/key_edit_sensitivity.json` shows the headline score does not depend on them.
 2. One tested model (`claude-sonnet-5-6`, plain neutral system prompt) answered every question three times; one AI judge (`claude-opus-5-6`) scored the 60 answers against the rubric. Results are descriptive, with intervals, in [REPORT.md](REPORT.md).
-3. **The judge's scores have not been checked by the owner, so judge-versus-owner agreement is unknown and every score is unverified.** There is no between-setup comparison, and nothing here is a claim about NucleusAI or any prompt.
+3. **The headline score is 98% of rubric checks met (95% interval 97%-99%), as scored by the AI judge.** The owner audited 60 of the judge's part-answers (255 checks) and agreed with the judge on 97.6% of them (95% cluster-bootstrap interval 96.0%-99.2%). The owner states that this audit is entirely their own independent work, done without AI help and without opening the judge's values; that is the owner's statement, not something the repository can verify. Cohen's kappa is 0.39, below the plan's 0.4 line, so by the pre-specified rule the judge scores are labelled unreliable; kappa is unstable when about 98% of checks are met, and PABAK (0.95) and Gwet's AC1 (0.98) are near percent agreement. **The owner flagged 3 hard fails (A24 1.H4, A25 16.H4, A28 8.H2); the judge flagged 0 of 60.** These are not reconciled and neither side is ruled correct. There is no between-setup comparison, and nothing here is a claim about NucleusAI or any prompt.
 
 ## What the AI did and what the owner did
 
@@ -24,7 +24,8 @@ This is the plain account. Dates are from `git log`; the table is a summary and 
 | Reading each key against the adopted answers | AI model presented each comparison; the owner replied "keep key" for Q01-Q06 and set a standing "keep all keys" for the rest | `ac94567`...`6978b81` |
 | **Rulings on key disagreements, and 18 key edits before judging** | **Claude, against the paper text. Not reviewed by the owner.** | `558c101`, `key_changes.md` |
 | Setup A generation (60 answers) and judging | AI models through the Claude Code CLI | `runs/`, `judge/` |
-| Audit of the judge's scores | **the owner - not done.** Blank template only | `audit/judge_audit.csv` |
+| Audit of the judge's scores (60 part-answers, 255 checks) | **the owner.** The owner states it is entirely their own independent work, without AI help and without opening the judge's values. That is the owner's statement, not verified here. The file is kept unchanged | `audit/judge_audit_with_checks_completed.csv` (blank template: `audit/judge_audit_with_checks.csv`), comparison `audit/compute_agreement.py` |
+| Comparison of owner audit with the judge | AI model (script and write-up); numbers computed, not typed | `results/audit_agreement.json`, `results/audit_hard_fail_disagreements.md` |
 | Upwork portfolio text | AI-drafted file, **not posted** | `upwork/` |
 
 ### The AI-drafted, owner-adopted answers
@@ -37,7 +38,7 @@ The owner asked for the project to be finished without further questions, so dis
 
 ## Limitations
 
-Single tested model. The question writer, key writer, key rulings, tested model and judge are all Claude models, so shared blind spots would not show as disagreement. Only 20 questions, described in text rather than figures. The judge is unaudited and the CLI does not allow temperature 0, so only self-agreement is measured. No human baseline. Model versions change. Details are in [REPORT.md](REPORT.md).
+Single tested model. The question writer, key writer, key rulings, tested model and judge are all Claude models, so shared blind spots would not show as disagreement. Only 20 questions, described in text rather than figures. The judge was audited on a sample by one reviewer only (the owner), and kappa against that reviewer is below the plan's threshold; the owner's 3 hard-fail flags are unresolved. The CLI does not allow temperature 0, so only self-agreement is measured. The ceiling effect (about 98% of checks met) limits what the checks can discriminate. No human baseline. Model versions change. Details are in [REPORT.md](REPORT.md).
 
 ## Reproduce
 
@@ -65,7 +66,7 @@ python -m unittest discover tests
 
 ## What I would do next
 
-Fill in the 60-item audit (`audit/judge_audit.csv`) and report agreement and kappa; write the 20 blind human answers; try a second judge from a different model family; add figure-based questions; test a second tested model.
+Have a second reviewer settle the 3 hard-fail disagreements and audit a larger sample with more not-met checks; write the 20 blind human answers; try a second judge from a different model family; add figure-based questions; test a second tested model.
 
 ## Licence
 
