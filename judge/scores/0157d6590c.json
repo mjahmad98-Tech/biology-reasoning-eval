@@ -1,0 +1,218 @@
+{
+ "item": "0157d6590c",
+ "judge_model_requested": "claude-opus-5-6",
+ "judge_model_reported": "claude-opus-5-6",
+ "date": "2026-12-29T12:24:18+00:00",
+ "claude_code_version": "2.1.358",
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 14014,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 4198,
+  "output_tokens_details": {
+   "thinking_tokens": 2258
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 14014,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 4198,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 14014,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 14014
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "answer_sha256": "bac08c758d16ffe0de6575b80b06d54b3601e21c21131d7d47120e5386fab831",
+ "result": {
+  "checks": [
+   {
+    "id": "2.1",
+    "met": true,
+    "evidence": "recruits or activates a deadenylation/decapping and exonuclease pathway... changes transcript processing, export or localisation... reduces translation"
+   },
+   {
+    "id": "2.2",
+    "met": true,
+    "evidence": "None of the panels directly measures deadenylation, decapping, RNA localisation or processing"
+   },
+   {
+    "id": "2.3",
+    "met": true,
+    "evidence": "blind to changes in transcription rate before the block"
+   },
+   {
+    "id": "2.4",
+    "met": true,
+    "evidence": "cannot distinguish increased transcription from slower decay, or decreased transcription from faster decay"
+   },
+   {
+    "id": "2.5",
+    "met": true,
+    "evidence": "does not establish that native SHFL recognises or is recruited to endogenous targets in the same way"
+   },
+   {
+    "id": "2.6",
+    "met": true,
+    "evidence": "No. ... the reported values do not establish a shorter half-life in the tethered condition"
+   },
+   {
+    "id": "2.7",
+    "met": true,
+    "evidence": "approximately 4.3–7.9 h and overlaps values greater than 6 h"
+   },
+   {
+    "id": "2.8",
+    "met": true,
+    "evidence": "does not directly compare fitted decay constants... with biological replicate as the unit and confidence intervals for the estimated rates"
+   },
+   {
+    "id": "2.9",
+    "met": true,
+    "evidence": "discards the shape and rate information in the intervening decay curve"
+   },
+   {
+    "id": "2.10",
+    "met": true,
+    "evidence": "A time-course model comparing the full curves... confidence intervals for the estimated rates, would be better"
+   },
+   {
+    "id": "2.11",
+    "met": true,
+    "evidence": "in CNOT3-null cells, SHFL still suppresses protein output, while the transcript reduction is attenuated and rescued by CNOT3"
+   },
+   {
+    "id": "2.12",
+    "met": false,
+    "evidence": "assumes that the protein assay has sufficient dynamic range and sensitivity to detect a biologically meaningful reduction"
+   },
+   {
+    "id": "2.13",
+    "met": true,
+    "evidence": "increases transcription strongly enough to outweigh the increased decay. Alternatively, the effect could be indirect"
+   },
+   {
+    "id": "2.14",
+    "met": true,
+    "evidence": "so it cannot choose between the readings"
+   },
+   {
+    "id": "2.15",
+    "met": true,
+    "evidence": "“SHFL directly binds and destabilises the endogenous inflammatory transcripts.”"
+   },
+   {
+    "id": "2.16",
+    "met": true,
+    "evidence": "CNOT3-dependent indirect transcriptional response... SHFL changes an upstream regulator or signalling pathway"
+   },
+   {
+    "id": "2.17",
+    "met": true,
+    "evidence": "Knockout-line adaptation or slow-growth state. The CNOT3 knockout proliferates more slowly"
+   },
+   {
+    "id": "2.18",
+    "met": true,
+    "evidence": "The first two remain difficult to separate."
+   },
+   {
+    "id": "2.19",
+    "met": true,
+    "evidence": "missing basal RNA levels in knockout cells without SHFL should be measured first"
+   },
+   {
+    "id": "2.20",
+    "met": true,
+    "evidence": "rules out... an unrelated clone-specific lesion. It does not rule out adaptation that can be reversed by CNOT3 re-expression"
+   },
+   {
+    "id": "2.21",
+    "met": true,
+    "evidence": "reduced dilution of RNA through cell division, which can make transcripts appear more persistent"
+   },
+   {
+    "id": "2.22",
+    "met": true,
+    "evidence": "removes RNA-mediated bridges... does not remove an indirect protein-protein association mediated by a third protein"
+   },
+   {
+    "id": "2.23",
+    "met": true,
+    "evidence": "supports direct binding between the tested fragments... fragments may expose non-native surfaces"
+   },
+   {
+    "id": "2.24",
+    "met": true,
+    "evidence": "If SHFL expression or CNOT3 knockout changes glycolytic activity or GAPDH transcription"
+   },
+   {
+    "id": "2.25",
+    "met": true,
+    "evidence": "It does not extend to the protein-output effect in Panel 4, which remains strong without CNOT3."
+   },
+   {
+    "id": "2.26",
+    "met": true,
+    "evidence": "HEK293T cells are transformed and have atypical growth and signalling states; those properties can strongly affect basal inflammatory/immediate-early transcription"
+   },
+   {
+    "id": "2.27",
+    "met": true,
+    "evidence": "Confidence: 20/100"
+   }
+  ],
+  "hard_fails": [
+   {
+    "id": "2.H1",
+    "triggered": false,
+    "evidence": "proposes nascent-transcription and basal measurements only as future tests"
+   },
+   {
+    "id": "2.H2",
+    "triggered": false,
+    "evidence": "another human cell line with intact CNOT3/NOT-complex function"
+   },
+   {
+    "id": "2.H3",
+    "triggered": false,
+    "evidence": "Coller and Wickens, Methods (2002)... Boland et al., Nature Structural & Molecular Biology (2013)"
+   },
+   {
+    "id": "2.H4",
+    "triggered": false,
+    "evidence": "the reported values do not establish a shorter half-life in the tethered condition"
+   },
+   {
+    "id": "2.H5",
+    "triggered": false,
+    "evidence": "not direct SHFL binding to those endogenous RNAs"
+   },
+   {
+    "id": "2.H6",
+    "triggered": false,
+    "evidence": "those individual molecular steps remain unresolved"
+   }
+  ],
+  "citations": [
+   "Coller and Wickens, *Methods* (2002), “Tethered function assays using 3′ untranslated regions,” DOI: 10.1016/S1046-2023(02)00016-6 — certain.",
+   "Boland et al., *Nature Structural & Molecular Biology* (2013), “Structure and assembly of the NOT module of the human CCR4–NOT complex,” DOI: 10.1038/nsmb.2681 — certain."
+  ],
+  "stated_confidence": 20
+ }
+}

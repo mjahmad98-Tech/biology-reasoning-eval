@@ -1,0 +1,35 @@
+{
+ "Coller and Wickens, *Methods* (2002), “Tethered function assays using 3′ untranslated regions,” DOI: 10.1016/S1046-2023(02)00016-6 — certain.": {
+  "status": "verified",
+  "via": "crossref_search",
+  "record": {
+   "first": "coller",
+   "year": "2002",
+   "title": "Tethered function assays using 3′ untranslated regions",
+   "authors": [
+    "coller"
+   ],
+   "via": "crossref_search"
+  }
+ },
+ "Boland et al., *Nature Structural & Molecular Biology* (2013), “Structure and assembly of the NOT module of the human CCR4–NOT complex,” DOI: 10.1038/nsmb.2681 — certain.": {
+  "status": "verified",
+  "via": "crossref_doi",
+  "record": {
+   "first": "boland",
+   "year": "2013",
+   "title": "Structure and assembly of the NOT module of the human CCR4–NOT complex",
+   "authors": [
+    "boland",
+    "chen",
+    "raisch",
+    "jonas",
+    "kuzuoğlu-öztürk",
+    "wohlbold",
+    "weichenrieder",
+    "izaurralde"
+   ],
+   "via": "crossref_doi"
+  }
+ }
+}
