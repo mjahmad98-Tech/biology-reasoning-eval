@@ -160,7 +160,7 @@ def charts(qs, model, adopted, out, cs):
         if q in adopted: ax.scatter([adopted[q]["prop"]], [y], marker="D", facecolor="white", edgecolor=OKABE["verm"], s=36, zorder=3)
     lo, hi = out["score"]["ci95"]; m = out["score"]["mean_of_question_means"]
     ax.axvspan(lo, hi, color=OKABE["grey"], alpha=0.15); ax.axvline(m, color=OKABE["grey"], lw=1)
-    ax.set_yticks(range(len(qs))); ax.set_yticklabels(qs); ax.invert_yaxis(); ax.set_xlim(0.4, 1.0)
+    ax.set_yticks(range(len(qs))); ax.set_yticklabels(qs); ax.invert_yaxis(); ax.set_xlim(0.7, 1.02)
     ax.set_xlabel("Proportion of rubric checks met (judge scores, unaudited)")
     ax.set_title(f"Setup A, per question: dots = 3 runs; diamond = adopted-answer reference\nshaded = 95% bootstrap interval for the mean over questions ({lo:.2f}-{hi:.2f})", fontsize=10)
     fig.tight_layout(); fig.savefig(ROOT / "charts" / "per_question_scores.png", dpi=160); plt.close(fig)

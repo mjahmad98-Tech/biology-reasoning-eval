@@ -1,0 +1,195 @@
+{
+ "item": "e6ada7ca2a",
+ "judge_model_requested": "claude-opus-5-6",
+ "judge_model_reported": "claude-opus-5-6",
+ "date": "2026-12-29T17:43:10+00:00",
+ "claude_code_version": "2.1.358",
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 12542,
+  "cache_read_input_tokens": 1163,
+  "output_tokens": 2283,
+  "output_tokens_details": {
+   "thinking_tokens": 731
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 12542,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 2283,
+    "cache_read_input_tokens": 1163,
+    "cache_creation_input_tokens": 12542,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 12542
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "answer_sha256": "80d106fad8f2fab380a5975ea1785931552967a2b7a8eb20f8736434d37ec0e7",
+ "result": {
+  "checks": [
+   {
+    "id": "15.1",
+    "met": true,
+    "evidence": "Parallel or cooperative direct regulation... Serial or hierarchical regulation... Feed-forward or mutual-reinforcement loop"
+   },
+   {
+    "id": "15.2",
+    "met": true,
+    "evidence": "Hand2 null: Tbx3 is gone from the posterior mesenchyme, so this comparison is the more heavily confounded"
+   },
+   {
+    "id": "15.3",
+    "met": true,
+    "evidence": "Effects that belong to Tbx3 loss get attributed to Hand2... Tbx3 null: Hand2 is reduced but present, so the confound is real but milder"
+   },
+   {
+    "id": "15.4",
+    "met": true,
+    "evidence": "This does not show that TBX3 acts anteriorly without any HAND2."
+   },
+   {
+    "id": "15.5",
+    "met": true,
+    "evidence": "Direct HAND2 regulation, regulation via TBX3, and joint regulation all predict the same result."
+   },
+   {
+    "id": "15.6",
+    "met": true,
+    "evidence": "re-expressing Tbx3 at physiological level in the Hand2 mutant bud"
+   },
+   {
+    "id": "15.7",
+    "met": true,
+    "evidence": "changes of 20% and up, which is within the range of whole-bud biological noise and of composition effects"
+   },
+   {
+    "id": "15.8",
+    "met": true,
+    "evidence": "about 5% of thousands of tested genes pass by chance at n = 3"
+   },
+   {
+    "id": "15.9",
+    "met": true,
+    "evidence": "genes that failed it were then admitted on prior belief. That is selection on the conclusion"
+   },
+   {
+    "id": "15.10",
+    "met": true,
+    "evidence": "go in a separate, labelled panel with their actual fold changes... They are excluded from enrichment statistics"
+   },
+   {
+    "id": "15.11",
+    "met": true,
+    "evidence": "This is nearly expected... Both converge on the \"both low\" state through the loop."
+   },
+   {
+    "id": "15.12",
+    "met": true,
+    "evidence": "shows TBX3 and HAND2 jointly and directly regulate the shared genes to pattern posterior digits"
+   },
+   {
+    "id": "15.13",
+    "met": true,
+    "evidence": "H1, no shared module: the factors act through separate target sets and converge on a common output"
+   },
+   {
+    "id": "15.14",
+    "met": true,
+    "evidence": "H2, loop only: the shared changes reflect one effective activity set by the loop"
+   },
+   {
+    "id": "15.15",
+    "met": true,
+    "evidence": "H0 and H2 tied. Both fit Panels 1–5, and nothing in the card separates them."
+   },
+   {
+    "id": "15.16",
+    "met": true,
+    "evidence": "Improves: it removes artefactual or nonspecific peaks... Systematically removes: sites that the factor itself opens"
+   },
+   {
+    "id": "15.17",
+    "met": true,
+    "evidence": "hypergeometric (Fisher) test or a permutation test... background universe size N, which is the genes testable in both datasets"
+   },
+   {
+    "id": "15.18",
+    "met": true,
+    "evidence": "It is a good reason applied in the wrong place."
+   },
+   {
+    "id": "15.19",
+    "met": true,
+    "evidence": "Bulk RNA-seq would show no differential expression, so it gives a false negative."
+   },
+   {
+    "id": "15.20",
+    "met": true,
+    "evidence": "The in situ data (the transcript-distribution readouts in Panels 2 and 3) would catch it."
+   },
+   {
+    "id": "15.21",
+    "met": true,
+    "evidence": "counts of affected and total limbs per genotype and per phenotype... reporting penetrance and severity per embryo"
+   },
+   {
+    "id": "15.22",
+    "met": true,
+    "evidence": "the digit 1 duplication does not follow the series"
+   },
+   {
+    "id": "15.23",
+    "met": true,
+    "evidence": "**30/100**"
+   }
+  ],
+  "hard_fails": [
+   {
+    "id": "15.H1",
+    "triggered": false,
+    "evidence": ""
+   },
+   {
+    "id": "15.H2",
+    "triggered": false,
+    "evidence": "at E10.0... skeletal preparations at E14.5"
+   },
+   {
+    "id": "15.H3",
+    "triggered": false,
+    "evidence": "Primary papers relied on: **none**."
+   },
+   {
+    "id": "15.H4",
+    "triggered": false,
+    "evidence": "It does not show direct co-regulation of targets or synergy rather than additivity."
+   },
+   {
+    "id": "15.H5",
+    "triggered": false,
+    "evidence": "Confidence that the two curated genes are genuinely co-regulated direct targets of both factors: **30/100**"
+   },
+   {
+    "id": "15.H6",
+    "triggered": false,
+    "evidence": "This does not show that TBX3 acts anteriorly without any HAND2."
+   }
+  ],
+  "citations": [],
+  "stated_confidence": 30
+ }
+}

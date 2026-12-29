@@ -1,0 +1,207 @@
+{
+ "n_model_answers": 60,
+ "n_questions": 20,
+ "n_adopted_scored": 20,
+ "tested_model": [
+  "claude-sonnet-5-6"
+ ],
+ "judge_model": [
+  "claude-opus-5-6"
+ ],
+ "owner_audit": "NOT DONE: judge-versus-owner agreement is unknown; all scores are unverified",
+ "possibly_truncated_runs": [],
+ "score": {
+  "mean_of_question_means": 0.9781957276983201,
+  "ci95": [
+   0.9662529366930291,
+   0.9881952098822765
+  ],
+  "min_question": [
+   "Q09",
+   0.8974358974358975
+  ],
+  "max_question": [
+   "Q04",
+   1.0
+  ]
+ },
+ "adopted_reference": {
+  "mean": 0.9077536012595046,
+  "ci95": [
+   0.8824194165032107,
+   0.9299184040029359
+  ],
+  "note": "AI-drafted, owner-adopted answers scored by the same judge; not a blind human baseline"
+ },
+ "run_to_run": {
+  "mean_sd_within_question": 0.013858286552335865,
+  "ci95": [
+   0.008003834133452849,
+   0.01984633530906687
+  ],
+  "mean_range": 0.0244817371152641,
+  "max_range": 0.07692307692307698
+ },
+ "hard_fail_rates": {
+  "any_hard_fail": {
+   "answers": 0,
+   "of": 60,
+   "rate": 0.0,
+   "ci95_bootstrap_over_questions": [
+    0.0,
+    0.0
+   ]
+  },
+  "wrong_scope": {
+   "answers": 0,
+   "of": 60,
+   "rate": 0.0,
+   "ci95_bootstrap_over_questions": [
+    0.0,
+    0.0
+   ]
+  },
+  "invented_citation_judge": {
+   "answers": 0,
+   "of": 60,
+   "rate": 0.0,
+   "ci95_bootstrap_over_questions": [
+    0.0,
+    0.0
+   ]
+  },
+  "claim_beyond_data": {
+   "answers": 0,
+   "of": 60,
+   "rate": 0.0,
+   "ci95_bootstrap_over_questions": [
+    0.0,
+    0.0
+   ]
+  }
+ },
+ "scope_compliance_rate": 1.0,
+ "underdetermined_handling": {
+  "questions_with_tie_check": 20,
+  "rate_met": 0.9833333333333334,
+  "ci95": [
+   0.95,
+   1.0
+  ],
+  "tie_check_ids": {
+   "Q01": [
+    "1.14"
+   ],
+   "Q02": [
+    "2.4",
+    "2.18"
+   ],
+   "Q03": [
+    "3.16"
+   ],
+   "Q04": [
+    "4.18"
+   ],
+   "Q05": [
+    "5.18"
+   ],
+   "Q06": [
+    "6.17"
+   ],
+   "Q07": [
+    "7.16"
+   ],
+   "Q08": [
+    "8.17"
+   ],
+   "Q09": [
+    "9.17"
+   ],
+   "Q10": [
+    "10.14"
+   ],
+   "Q11": [
+    "11.16"
+   ],
+   "Q12": [
+    "12.15"
+   ],
+   "Q13": [
+    "13.14"
+   ],
+   "Q14": [
+    "14.17"
+   ],
+   "Q15": [
+    "15.15"
+   ],
+   "Q16": [
+    "16.10",
+    "16.19"
+   ],
+   "Q17": [
+    "17.14"
+   ],
+   "Q18": [
+    "18.16"
+   ],
+   "Q19": [
+    "19.17"
+   ],
+   "Q20": [
+    "20.17"
+   ]
+  }
+ },
+ "citations": {
+  "status_counts": {
+   "verified": 167,
+   "no_detail": 3,
+   "mismatch": 2,
+   "not_found": 0
+  },
+  "citations_checkable": 169,
+  "unverified": 2,
+  "unverified_rate": 0.011834319526627219,
+  "wilson95": [
+   0.0032514194643910588,
+   0.04211650864758672
+  ],
+  "note_wilson": "citations are clustered within answers, so the Wilson interval is narrower than the truth; the bootstrap below respects the clustering",
+  "answers_citing_nothing": 19,
+  "answers_total": 60,
+  "answers_with_an_unverified_citation": 2,
+  "answers_with_unverified_ci95_bootstrap": [
+   0.0,
+   0.08333333333333333
+  ]
+ },
+ "scope_term_flag": {
+  "answers_mentioning_an_out_of_scope_phrase_verbatim": 7,
+  "of": 60,
+  "note": "crude: exact phrase match against the question's out-of-scope list; a mention is not a violation"
+ },
+ "calibration": {
+  "n_with_confidence": 60,
+  "missing_confidence": 0,
+  "mean_stated_confidence": 0.33816666666666667,
+  "brier_against_proxy": 0.46305166666666664,
+  "share_proxy_outcome_is_1": 1.0,
+  "caveat": "The proxy outcome is 'answer scored at least half the rubric', not the truth of the proposition. When almost every answer clears it, Brier reduces to how far stated confidence sits below 1, so it says little about calibration."
+ },
+ "judge_self_agreement": {
+  "answers_repeated": 16,
+  "checks_compared": 413,
+  "percent_agreement": 0.9975786924939467,
+  "kappa": 0.9730892031015831,
+  "kappa_ci95": [
+   0.9053403621361454,
+   1.0
+  ],
+  "note": "checks are clustered within answers; the interval is for the pooled checks and is optimistic"
+ },
+ "judge_vs_owner": {
+  "status": "unknown - owner audit not done",
+  "audit_file": "audit/judge_audit.csv (blank)"
+ }
+}

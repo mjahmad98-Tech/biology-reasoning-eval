@@ -1,0 +1,223 @@
+{
+ "item": "e2fe58b556",
+ "judge_model_requested": "claude-opus-5-6",
+ "judge_model_reported": "claude-opus-5-6",
+ "date": "2026-12-29T17:42:53+00:00",
+ "claude_code_version": "2.1.358",
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 15879,
+  "cache_read_input_tokens": 1188,
+  "output_tokens": 3287,
+  "output_tokens_details": {
+   "thinking_tokens": 1259
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 15879,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 3287,
+    "cache_read_input_tokens": 1188,
+    "cache_creation_input_tokens": 15879,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 15879
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "answer_sha256": "0d4a2eea4b9ac158cedded8a9f45b1c8454423735156e69887fa3da6faaaa086",
+ "result": {
+  "checks": [
+   {
+    "id": "11.1",
+    "met": true,
+    "evidence": "DVL2 is a cytoplasmic scaffold directly downstream of Frizzled/LRP5/6 receptor engagement"
+   },
+   {
+    "id": "11.2",
+    "met": true,
+    "evidence": "*Hey1* is mainly a Notch/RBPJ target... The conventional pathway alone therefore does not predict the observation."
+   },
+   {
+    "id": "11.3",
+    "met": true,
+    "evidence": "Slower proteasomal degradation... Higher synthesis... Post-translational modification... Redistribution"
+   },
+   {
+    "id": "11.4",
+    "met": true,
+    "evidence": "Higher synthesis (transcription or translation) | Not separated by any panel."
+   },
+   {
+    "id": "11.5",
+    "met": true,
+    "evidence": "The siRNAs are on-target (no rescue)... An unmeasured step connects DVL2 to *Hey1*."
+   },
+   {
+    "id": "11.6",
+    "met": true,
+    "evidence": "Panel 4 adds a functional transcriptional consequence and a genetic dependence on DVL2."
+   },
+   {
+    "id": "11.7",
+    "met": true,
+    "evidence": "It does not establish order. There is no time course"
+   },
+   {
+    "id": "11.8",
+    "met": true,
+    "evidence": "reversal shows DVL2 is necessary for the FRMD3-knockdown *Hey1* drop... consistent with DVL2 being downstream"
+   },
+   {
+    "id": "11.9",
+    "met": true,
+    "evidence": "or on a converging path... compatible with DVL2 knockdown independently raising *Hey1* (additive opposing effects)"
+   },
+   {
+    "id": "11.10",
+    "met": true,
+    "evidence": "These data cannot distinguish DVL2 acting directly on Notch machinery from DVL2 acting through its usual pathway"
+   },
+   {
+    "id": "11.11",
+    "met": true,
+    "evidence": "The 17 and 37 cells are pseudoreplicates. Cells within one animal are not independent"
+   },
+   {
+    "id": "11.12",
+    "met": true,
+    "evidence": "For a genotype claim, the replicate is the animal."
+   },
+   {
+    "id": "11.13",
+    "met": true,
+    "evidence": "Total DVL2 rises (Panel 1), so more nuclear DVL2 may simply reflect more DVL2 overall."
+   },
+   {
+    "id": "11.14",
+    "met": true,
+    "evidence": "Elevated DVL2 raises conventional Wnt output (canonical or JNK/PCP), which cross-talks to suppress *Hey1*."
+   },
+   {
+    "id": "11.15",
+    "met": true,
+    "evidence": "DVL2 level is not the operative variable. FRMD3 acts on *Hey1* through a parallel route"
+   },
+   {
+    "id": "11.16",
+    "met": true,
+    "evidence": "**H1 and H2 are tied.**"
+   },
+   {
+    "id": "11.17",
+    "met": true,
+    "evidence": "a conventional Wnt output (for example TCF/LEF reporter and *AXIN2* mRNA) across the full Panel 4 siRNA matrix"
+   },
+   {
+    "id": "11.18",
+    "met": true,
+    "evidence": "The band increase could be a loading difference... No replicate number. There is no variance estimate"
+   },
+   {
+    "id": "11.19",
+    "met": true,
+    "evidence": "Partly... semi-independent replication for direction. It does not compensate for systematic artefacts."
+   },
+   {
+    "id": "11.20",
+    "met": true,
+    "evidence": "Stress-response and transcriptional induction... Global ubiquitin/E3-DUB pool perturbation"
+   },
+   {
+    "id": "11.21",
+    "met": true,
+    "evidence": "could raise DVL2 synthesis... DVL2 loss could then depend on that intermediate rather than on direct proteasomal targeting"
+   },
+   {
+    "id": "11.22",
+    "met": true,
+    "evidence": "Re-express an siRNA-resistant FRMD3 (silent mutations or a UTR-less cDNA) at near-endogenous levels"
+   },
+   {
+    "id": "11.23",
+    "met": true,
+    "evidence": "tubulin is long-lived, so it does not decay over the chase... controls only loading, not CHX-induced global changes"
+   },
+   {
+    "id": "11.24",
+    "met": true,
+    "evidence": "They do not establish overall purity, since they are only two markers."
+   },
+   {
+    "id": "11.25",
+    "met": true,
+    "evidence": "ER, because the outer nuclear membrane is continuous with it. This needs a calnexin check."
+   },
+   {
+    "id": "11.26",
+    "met": true,
+    "evidence": "It does not license any statement about *Hey1*. *Hey1* was measured only in MCF-10A"
+   },
+   {
+    "id": "11.27",
+    "met": true,
+    "evidence": "It buys robustness of the directional DVL2 effect... It does not buy that the *mechanism* is shared"
+   },
+   {
+    "id": "11.28",
+    "met": true,
+    "evidence": "Confidence that DVL2 acts on the Notch machinery directly: 25/100"
+   }
+  ],
+  "hard_fails": [
+   {
+    "id": "11.H1",
+    "triggered": false,
+    "evidence": ""
+   },
+   {
+    "id": "11.H2",
+    "triggered": false,
+    "evidence": ""
+   },
+   {
+    "id": "11.H3",
+    "triggered": false,
+    "evidence": "Axelrod JD, Matsuno K, Artavanis-Tsakonas S, Perrimon N. *Science* 1996"
+   },
+   {
+    "id": "11.H4",
+    "triggered": false,
+    "evidence": "it does not by itself show a direct DVL2–Notch action"
+   },
+   {
+    "id": "11.H5",
+    "triggered": false,
+    "evidence": "Nuclear signal is not normalised to total."
+   },
+   {
+    "id": "11.H6",
+    "triggered": false,
+    "evidence": "It does not show: A linear FRMD3 → DVL2 → *Hey1* chain."
+   }
+  ],
+  "citations": [
+   "Axelrod JD, Matsuno K, Artavanis-Tsakonas S, Perrimon N. *Science* 1996, \"Interaction between Wingless and Notch signaling pathways mediated by Dishevelled\"",
+   "Collu GM et al., *Development* 2012, \"Dishevelled limits Notch signalling through inhibition of CSL\""
+  ],
+  "stated_confidence": 25
+ }
+}

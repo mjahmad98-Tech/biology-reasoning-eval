@@ -1,0 +1,1456 @@
+audit_id,question,part,check_ids_for_this_part,answer_part_text,OWNER_check_ids_met (fill in),OWNER_hard_fail_ids (fill in),OWNER_notes
+A01,Q11,2,11.6 11.7 11.8 11.9 11.10 11.11 11.12 11.13,"## Part 2: Read the data
+
+**(a)** Panel 4 adds a functional consequence at the gene-expression level, and a genetic dependence on DVL2. Panels 1–3 show only that protein abundance and stability change.
+
+Panel 4 does not establish order. It is an endpoint with no time course, so it cannot show that DVL2 rises before *Hey1* falls. It also does not show that the DVL2 rise is what lowers *Hey1*, as opposed to DVL2 being required for an independent effect.
+
+**(b)** A reversal shows that DVL2 is necessary for the FRMD3-knockdown effect on *Hey1* in this setting. That is consistent with DVL2 being downstream, or at least in the same pathway.
+
+It does not show:
+
+- **Ordering.** If DVL2 knockdown alone raises *Hey1* independently, the double knockdown could simply cancel arithmetically. That would be parallel action, not epistasis. The card does not state the DVL2-alone result or whether the double knockdown returns to control or overshoots.
+- **Sufficiency.** DVL2 overexpression was not shown to lower *Hey1*.
+- **Mechanism.** The data cannot distinguish DVL2 acting directly on Notch machinery from DVL2 acting through its usual Wnt/PCP pathway and then feeding into *Hey1*. No Wnt, PCP or Notch-activity readout is present, so the reversal is equally predicted by both.
+
+**(c)** Cells from the same animal are pseudoreplicates. They share genotype, litter, handling, staining batch and section, so they are not independent. Treating 17 and 37 cells as n inflates the degrees of freedom and produces an implausibly small P. The true replicate for a genotype claim is the animal. That means several knockout and wild-type mice (ideally at least 3–5 each, age- and sex-matched), analysed as per-animal means or with a mixed-effects model with animal as a random effect. The card does not say how many mice contributed.
+
+**(d)** A careless reader would conclude: ""FRMD3 loss stabilises DVL2 and drives it into the nucleus, where it represses *Hey1*."" This is unsupported for three reasons:
+
+- Nuclear signal rises in proportion to total DVL2 unless a nuclear/total ratio shows true relocalisation.
+- The mouse data contain no *Hey1* measurement.
+- Nuclear DVL2 has no demonstrated link to *Hey1*.",,,
+A02,Q17,2,17.5 17.6 17.7 17.8 17.9 17.10 17.11,"# Part 2 — Read the data
+
+**(a) What Panel 2 rules out**
+
+It rules out that a persistent activating mark, at the profiled loci, at the 12-week post-rest time point, in bulk populations, is necessary for the retained clearance advantage. It does not rule out other marks, other loci, or marks present at earlier time points.
+
+**The technical possibility to exclude** is a false negative from low sensitivity or signal dilution. Low-input CUT&RUN on limited transplant-derived cells, incomplete donor chimerism (host cells diluting donor signal), or an inefficient antibody could each hide a real mark. Excluding it requires sorting donor-derived cells (by congenic marker) and a positive control. The same preparation should show the mark in infected cells or at a locus where persistence is expected.
+
+**(b) What the dissociation licenses**
+
+- **Licenses:** the memory does not require this mark at these loci to persist, as measured. The functional advantage is transplantable with progenitors.
+- **Does not license:**
+  - That memory is non-epigenetic.
+  - That the mark was irrelevant to induction.
+  - That *Irf1* or *Gbp6* mediate the memory.
+  - That the memory is cell-intrinsic (carry-over or niche effects remain possible).
+
+It is also an absence-of-evidence inference, with function and chromatin assayed separately.
+
+**(c) Proton leak in Panel 5**
+
+The shared rule is that raised leak signals damaged mitochondria. For the IRF1 knockout, a small decrease in leak is read as ""not damaged."" For the GBP6 knockout, an increase is read as damage that may cause the dysregulation.
+
+The direction of the rule is consistent, but the strength of inference is not. A small decrease is treated as exculpatory, though low leak can also reflect reduced substrate oxidation, lower membrane potential, or fewer mitochondria, and does not exclude damage. A rise is treated as causal, though leak scales with overall respiration and mitochondrial mass, and all respiration parameters rose in the GBP6 knockout. Leak should be normalised (leak as a fraction of maximal respiration) and corroborated with membrane potential, mtDNA, morphology or ROS measurements. ""May itself be causing"" is speculation.
+
+**(d) Respiration versus killing**
+
+Respiration changed in both knockouts, in opposite directions, but killing changed only in IRF1 knockouts. So respiratory capacity is neither sufficient (GBP6: up, no killing change) nor shown to be necessary for killing. At most, reduced respiration accompanies the IRF1 defect. The IRF1 killing defect could come from many other IRF1 targets, and respiration is not a usable proxy for antimycobacterial function here.
+
+**(e) The careless claim**
+
+""The loci with shared chromatin changes across the lineage (*Irf1*, *Gbp6*) are the functional mediators of trained killing, and the knockouts confirm it."" Panel 1 shows only cross-cell-type chromatin sharing. Panel 4 shows one of the two genes has no effect on killing, and the IRF1 effect was seen in untrained cells, so it says nothing about memory.",,,
+A03,Q07,6,7.28 7.29,"---
+
+## Part 6 — Transfer and limits
+
+**(a) Generalisation**
+
+- The system is a synthetic reporter, a few kilobases from endogenous promoters, in one transformed human line.
+- The feature that most limits generalisation is the **artificial recruitment**. A dox-controlled tether with five operators drives cPRC1 to the site at high density. That bypasses native nucleation by CpG islands, MTF2 and variant complexes. Initiation, and probably the maintenance dependencies, may differ from natural silencing. The single transformed HEK293FT line adds to this.
+
+**(b) Where the split might break down**
+
+- A cell undergoing differentiation signals that strongly activate the developmental gene (for example retinoic acid, with H3K27 demethylase recruitment by KDM6A/B) could erase memory at developmental loci. Memory would be lost despite developmental context. This is a hypothesis, not a result.
+
+**(c) Confidence that short-term inheritance can proceed with no H3K27me3 at all: 30 / 100**
+
+- Inheritance in some cells with H3K27me3 below bulk detection is likely, but ""none at all"" is a much stronger claim. Absolute absence is hard to show, and bulk ChIP, no sorted data and no H2AK119ub1 data all argue against it.
+
+**(d) Papers relied on beyond the data card**
+
+All are from memory, with no lookup.
+
+- Margueron et al. 2009, *Nature*, EED binding H3K27me3 and allosteric stimulation of PRC2. **Certain.**
+- Hansen et al. 2008, *Nature Cell Biology*, EED binding H3K27me3 and PRC2 recruitment. **Certain.**
+- Coleman & Struhl 2017, *Science*, causal role for H3K27me3 inheritance at a *Drosophila* HOX gene. **Certain.**
+- Fischle et al. 2003, *Genes & Development*, Polycomb chromodomain binding H3K27me3. **Certain** of the finding, **uncertain** of exact citation details.
+- Min et al. 2003, *Genes & Development*, structural basis of that binding. **Uncertain** of exact citation details.
+- Laprell, Finkl & Müller 2017, *Science*, sequence-specific recruitment needed for propagation in *Drosophila*. **Uncertain.**",,,
+A04,Q10,3,10.12 10.13 10.14 10.15,"# Part 3: Alternative explanations
+
+1. **Relative phase is operative.** Anterior in-phase timing is needed for the arrest and boundary programme. *Prediction:* the phenotype scales with phase offset, and a different dosing regime producing the same anti-phase shows the same defect.
+2. **Simultaneous co-exposure of both drugs (non-phase property).** Overlapping drug presence creates a transient state, such as a combined signalling dip or surge, a drug interaction or an off-target effect, that damages tissue regardless of oscillation phase. *Prediction:* simultaneous dosing causes the defect even when offset sufficiently to keep phase in-phase, or when dosed at a non-entrainable time.
+3. **Phase is not operative; the dynamic range or waveform of one pathway differs.** Mean amplitude is unchanged, but waveform shape, trough depth or peak duration could differ between regimes. *Prediction:* waveform metrics differ between regimes, and a regime matching waveform but not phase rescues the phenotype.
+4. **Timing relative to the external pulse or segmentation wavefront rather than to the other pathway.** In simultaneous dosing both pathways are phase-locked to the same external time, perhaps at a point in the cycle where the tissue's competence to form boundaries is low. *Prediction:* shifting the pulse schedule relative to the explant's endogenous cycle changes the phenotype at constant relative phase.
+5. **Cumulative or transient pulse-coincidence stress.** Simultaneous pulses may depress something else (metabolism, cell adhesion) at the moment of coincidence. *Prediction:* the defect appears even without oscillation, for example in non-oscillating tissue.
+
+**Ranking against the five panels:**
+1. Relative phase (1): fits all panels and is the paper's reading, but cannot be separated from 2 by these data.
+2. Co-exposure artefact (2): fits Panels 2 to 5 equally well, since levels and amplitudes are equal, so it is tied with 1.
+3. Pulse timing relative to endogenous state (4): fits, but needs an unexplained dependence on the clock cycle.
+4. Waveform difference (3): fits, though Panel 4 reports only means and amplitudes and not waveform.
+5. Pulse-coincidence stress (5): least favoured, because the gradient-controlled markers still turn on and Panel 1 shows normal segmentation under single-drug pulses.
+
+**Cost of the absences.** With no molecular readout of phase, ""phase"" is inferred only from two reporter outputs and not from a mechanism where the two pathways are read together. With no intermediate phase manipulation, I cannot distinguish a graded phase dependence from a switch caused by simultaneous dosing. Without these, explanations 1 and 2 remain tied, and I will not name a winner between them.
+
+**First experiment to add:** a phase-offset series, delivering the two drugs with offsets between 0 and half a period (for example 0, 1/4, 1/2 period) while checking drug overlap. This is detailed in Part 5(c). A cheaper test of explanation 2 is to apply both drugs simultaneously at a cycle-timing that yields in-phase output, if that is achievable.",,,
+A05,Q17,1,17.1 17.2 17.3 17.4,"# Part 1: Define and scope
+
+**(a) Standard account and its prediction for Panel 2**
+
+In the standard account, a primary stimulus such as BCG or β-glucan reprograms haematopoietic stem and progenitor cells and monocytes. Activating marks (H3K27ac, H3K4me3, H3K4me1 at enhancers) and accessibility are laid down at inflammatory loci, and metabolic rewiring supports this. These changes outlast the stimulus and are inherited through differentiation. The primed chromatin lets the cells respond faster and harder to a second challenge.
+
+The prediction for Panel 2 is that after 12 weeks of rest, trained-derived progenitors and their monocytes and macrophages should still show higher H3K27ac and accessibility at the interferon loci than untrained-derived cells. Panel 2 instead reports the mark largely absent in both groups, which is the opposite of that prediction.
+
+**(b) Candidate carriers of memory**
+
+1. **A persistent histone mark.** Panels 1 and 2 bear on it. Panel 2 is the test, and it is negative for the one mark measured.
+2. **Other chromatin features.** These include DNA methylation, H3K4me1 or H3K4me3, loss of H3K27me3, 3D contacts, and TF bookmarking by IRF, NF-κB or CEBP factors. Panel 1 (motifs) bears on this, and Panel 2 only partly excludes it.
+3. **Altered cell composition or clonal selection.** Trained progenitors could skew toward a more bactericidal myeloid output, or particular clones could be selected. Panels 1 and 2 bear on it, but bulk data cannot see it.
+4. **A persistent metabolic or mitochondrial state.** Panel 5 bears on it only indirectly, because it comes from an untrained human line.
+5. **Non-cell-intrinsic carriers.** Examples are persisting bacteria or antigen in transplanted cells, a changed recipient niche or cytokine milieu, and contaminating mature donor cells. Panel 2 bears on this, because its design only assumes the environment is neutral.
+
+**(c) What the knockouts can and cannot contribute**
+
+> The knockouts, made in an untrained human line, can show whether IRF1 or the excised GBP6 region contributes to baseline macrophage killing and respiration. They cannot show that these genes or their chromatin marks carry, or are required for, trained memory in mice.",,,
+A06,Q12,4,12.17 12.18 12.19 12.20,"# Part 4: Troubleshooting and controls
+
+**(a) Cells are not biological replicates**
+
+Individual cells from the same transfection are subsamples, i.e. pseudoreplicates. The biological unit is the independent experiment (separate transfection, passage and day), with cells nested within it. One-way ANOVA treats cells as independent, which inflates degrees of freedom and shrinks standard errors. The reported P values are therefore anti-conservative. Reanalysis with a nested or mixed model, or on per-experiment means (SuperPlots), would raise the P values, possibly substantially. The effect size may survive.
+
+**(b) Most informative missing control**
+
+A **dimerisation-deficient OLIG2 interface mutant pair** with the same tags, ± drug. It defines the cross-correlation floor for a non-dimerising OLIG2 and shows whether the drug has any further effect on a protein that cannot form the dimer. A covalent FP–FP tandem fusion ± drug would be the companion control for tag artefacts.
+
+**(c) Upper bound of the cell-system panel**
+
+The panel doses are about 0.13×, 0.5× and 2× the IC50. The panel therefore only reaches about twice the IC50, roughly 67% inhibition on a simple model. Near-complete engagement (about 90%) would need around 9× the IC50, about 11 µM. The panel covers the onset of the active range on the intended target, not saturation or a therapeutic margin.
+
+**(d) Parent-compound comparison**
+
+Comparing the parent and CT-179 shows whether changes in cellular dimer disruption track changes in binding across the series. That structure–activity correlation supports on-target action. It also shows whether the kinase profile is inherited from the scaffold. A close analogue that retains the kinase hits but not the dimer disruption would be a strong specificity control.
+
+**(e) Longer-exposure consequence not detected**
+
+Altered OLIG2 turnover or total protein level. If monomers are degraded faster or OLIG2 autoregulation shifts, the total OLIG2 pool changes over hours, which a 1 h assay cannot detect. Secondary transcriptional rewiring is another consequence it would miss.",,,
+A07,Q03,1,3.1 3.2 3.3 3.4 3.5 3.6,"## Part 1: Define and scope
+
+**(a) Other causes of γH2AX**
+
+1. **Apoptotic DNA fragmentation.** Caspase-activated DNase cuts chromatin and H2AX is phosphorylated in response. This is typically pan-nuclear or dense signal.
+2. **Replication stress or stalled forks.** ATR phosphorylates H2AX without a double-strand break (DSB). This includes transcription-replication conflicts that never reach a break.
+3. **Single-strand break or excision-repair intermediates.** PARP1 foci also mark these, so Panel 3's two markers are not independent evidence for DSBs.
+4. **Other stress states.** Oxidative damage, mitotic or senescent chromatin changes and programmed breaks (for example meiotic) can also raise γH2AX. Meiosis is not relevant at these embryonic stages.
+
+The repair-associated break at an R-loop is the one case the paper wants.
+
+No panel cleanly distinguishes these. Panels 1 and 4 bear only on the apoptosis possibility, and only by timing (see 2b). Panel 2 shows co-occurrence with hybrid signal but not that the damage sits at the R-loops. Panel 3 alone cannot separate a DSB from a replication-stress or SSB signal.
+
+**(b) What S9.6 detects and what the controls add**
+
+S9.6 binds RNA:DNA hybrids, but it also binds dsRNA with appreciable affinity and has sequence and structure biases. An unvalidated stain therefore cannot be assigned to hybrids.
+
+The Panel 2 controls establish three things:
+- RNase III and T1 resistance rules out dsRNA and ssRNA as the source.
+- RNase H sensitivity shows the signal depends on the RNA strand of a hybrid.
+- Together they make ""real hybrid signal"" the working interpretation.
+
+They do not establish that the hybrids are co-transcriptional R-loops rather than other hybrids (for example nucleolar or replication-associated). They do not show where in the genome the hybrids sit, and they do not show that the intensity scales linearly with hybrid amount. They also do not show that the hybrids cause damage.
+
+**(c) Narrowest accurate claim**
+
+> In medaka embryos homozygous for either of two tatdn2 frameshift alleles, PGCs are lost between stages 35 and 39. At stages 36–37, mutant PGCs, but not neighbouring somatic cells, show higher RNase H-sensitive S9.6 nuclear signal, more γH2AX and PARP1 foci, and more fragmented nuclei and TUNEL signal than wild type. This is compatible with, but does not demonstrate, a role for TATDN2 in limiting R-loop-associated damage in PGCs.
+
+The paper's claim ""required for DNA repair"" still assumes each of these steps:
+1. The alleles abolish TATDN2 function. No protein measurement exists.
+2. The S9.6 signal reflects R-loops at the relevant loci.
+3. γH2AX and PARP1 foci reflect real breaks and not apoptotic fragmentation.
+4. R-loops cause the damage, rather than merely co-occurring with it.
+5. The damage is what triggers apoptosis.
+6. Apoptosis, rather than migration failure, identity loss or reporter silencing, accounts for the disappearance of PGCs.
+7. TATDN2 acts directly in repair. The panels show damage markers, not repair kinetics.",,,
+A08,Q18,2,18.5 18.6 18.7 18.8 18.9 18.10 18.11 18.12 18.13,"# Part 2: Read the data
+
+**(a) Weaker effect with two more selective inhibitors.**
+This is evidence that some of BIX-01294's effect comes from something other than G9a/GLP catalysis. Potency or exposure differences could also explain it. For the central claim to survive, it would need:
+
+- dose-matched compounds with equal H3K9me2 loss, with cytokine effect scaling with the mark; or
+- genetic confirmation.
+
+Without that, the claim shrinks to ""BIX-01294 amplifies training"".
+
+**(b) Cell number versus concentration.**
+Supernatant concentration is roughly output per cell times cell number. A slightly higher count raises concentration with no per-cell change. The card gives no effect sizes, so I cannot say how much of the cytokine increase this explains. The resolution is to report cytokine per cell, normalised to cell number, DNA or nuclei at restimulation. Better still, replate equal numbers before restimulation. The count difference itself also needs an explanation (proliferation, survival or adherence).
+
+**(c) The beta-glucan mismatch.**
+The mark is measured where the cytokine effect is not significant. The cytokine effect is significant in BCG and oxLDL, where the card reports no mark. So the chain from mark to cytokine is built across different conditions and is inferential. It could be a power problem in the beta-glucan arm, but that is not shown. The needed data are H3K9me2 in BCG and oxLDL training, and per-donor mark and cytokine in the same samples.
+
+**(d) The antioxidant argument.**
+
+- P1: Inhibitor plus training raises TNF-α.
+- P2: Antioxidant lowers TNF-α in trained cells that also received the inhibitor.
+- P3: Antioxidant does not change TNF-α in untrained cells.
+- Conclusion: the inhibitor's effect is not ROS-dependent.
+
+The step that fails is P3 to the conclusion. P3 only shows the antioxidant is not nonspecifically suppressive in untrained cells. It may also reflect a floor effect. P2 actually points the other way, since it shows ROS contribute to TNF-α in this condition. The right test is whether the inhibitor-induced increment is reduced by the antioxidant (an interaction test), including trained cells without the inhibitor. At best the data support ""partly dependent or not excluded"". The NADPH oxidase patients address only the NOX2 source, not mitochondrial ROS.
+
+**(e) ""At least five out of seven"".**
+This is a descriptive count with a lower bound, not a statistical result. It hides the exact number and the magnitude. For reference, a two-sided sign test on 5 of 7 gives P ≈ 0.45, and 6 of 7 gives P ≈ 0.125. Legend wording I would accept:
+
+> ""H3K9me2 at the [gene] promoter was lower after treatment in 5 of 7 patients (paired individual values shown; median change X, range Y–Z; exact sign test, two-sided P = 0.45; exploratory, uncorrected).""",,,
+A09,Q09,6,9.26,"---
+
+# Part 6: Transfer and limits
+
+**(a)** I would expect to carry over the **principle** that output depends on pulse pattern and not only average input, and that the step after beta-catenin can act as a temporal filter, with consequences for induction timing. I would not expect the specific frequencies, duty cycles or square-pulse shapes to transfer. Embryos have ligand gradients, slow ramps, secreted inhibitors, receptor trafficking and tissue feedback, none of which this system includes.
+
+The frequency range matters because the dip sits at periods of roughly 1–3 h. Ramps and gradients lie at much lower frequencies, where this system shows higher output, so the dip may be irrelevant to them. Oscillatory contexts such as segmentation-clock Wnt dynamics (periods of a few hours) might fall near that range. That is a relevance argument and not evidence from this card.
+
+**(b)** I would expect no anti-resonance in an **APC- or CTNNB1-mutant colorectal cancer line** (for example SW480). Beta-catenin is constitutively stabilised there, so the ~10 min receptor-gated turnover no longer sets the dynamics. The output is saturated and its relaxation time is not matched to pulse periods of hours. This is an expectation, not data.
+
+**(c) Confidence: 50/100.** Brachyury is an endogenous, Wnt-responsive gene and it dips in H9, which mildly supports transfer. But it also integrates other inputs, no endogenous target was measured in HEK293T, and if the cause is promoter-specific kinetics, the dip would be gene-specific.
+
+**(d) Primary papers relied on:** none. I answered from the data card and general background knowledge (beta-catenin phosphodegron location, segmentation-clock period ranges), without relying on specific primary papers.",,,
+A10,Q03,4,3.18 3.19 3.20 3.21 3.22 3.23 3.24 3.25,"---
+
+# Part 4: Troubleshooting and controls
+
+**(a) Inferring protein loss from transcript loss**
+
+The inference assumes:
+- NMD acts efficiently on this transcript in PGCs, not only in whole-embryo qPCR.
+- No exon skipping restores the frame (relevant for the exon 4 deletion).
+- No downstream re-initiation yields an N-terminally truncated protein.
+- Any truncated protein is unstable.
+
+A truncated protein could still:
+1. retain scaffolding or interaction functions, giving a hypomorph or dominant-negative that sequesters partners; and
+2. bind hybrids or substrates without cleaving them, shielding them, which is a gain of function.
+
+**Measurement that settles it:** a western blot or mass spectrometry of embryos or sorted PGCs, using an antibody validated on a knockout or an endogenous epitope tag. Add RT-PCR and sequencing of the residual transcript. Comparing against a full-gene deletion would separate truncation effects from true loss of function.
+
+**(b) What two alleles control**
+
+Two independent alleles control for off-target mutations and for second-site mutations specific to one founder. They do not control for:
+- shared strain background, with background-specific modifiers or linked variants;
+- shared consequences of the approach, such as NMD-triggered transcriptional adaptation or a common truncated product (both alleles truncate upstream of the nuclease domain);
+- gene versus transcript effects, since there is no rescue with wild-type mRNA or a transgene.
+
+Only one allele was taken forward, so the R-loop and damage phenotypes are not replicated across alleles.
+
+**(c) Unchanged somatic progenitor markers**
+
+They matter because PGC loss could be secondary to a failing gonadal primordium. Normal marker expression and a normal primordium argue against gross niche failure. The control would miss functional niche effects: reduced survival or chemokine signals (Sdf1/Cxcr4-type, BMP, Kit ligand), altered contact, or subtle changes in factor levels that marker expression does not capture.
+
+**(d) Three experiments, nuclei scored unstated**
+
+From the significance claims alone, I can conclude that the direction was consistent across three experiments, if that is what is reported. I cannot judge effect size, robustness, or whether nuclei were treated as independent replicates, in which case p-values are inflated by pseudoreplication.
+
+The correct unit is the embryo, nested within experiment or clutch, because genotype is assigned per embryo and nuclei within an embryo are correlated. Analyse embryo-level means or use a mixed model with embryo as a random effect. Also report blinding and the foci-calling threshold. At 36, mutant PGCs are also a survivor-selected population.
+
+**(e) Testing the maternal-transcript explanation**
+
+- Allele- or SNP-specific RT-qPCR and in situ hybridisation, tracking maternal versus zygotic *tatdn2* transcript in PGCs from fertilisation to stage 39.
+- Compare maternal-zygotic mutants with zygotic-only mutants. Homozygous mutant females may be sterile, so this may need germline replacement or a rescued-germline approach.
+- Inject *tatdn2* mRNA into mutants to see whether supplementation delays PGC loss.
+
+**Results that would contradict it:** maternal transcript is undetectable by about stage 30; or MZ mutants lose PGCs at the same stage (about 37) as zygotic mutants, which would indicate a cumulative-damage lag instead of maternal rescue; or maternal protein, not RNA, is what persists. Note also that transcript persistence does not imply protein persistence.",,,
+A11,Q17,5,17.21,"---
+
+## Part 5 — Hypothesis and decisive experiment
+
+Working pick: **H1** (tied with H2, as stated in Part 3).
+
+**(a) Deductive prediction.** In sorted rested trained-derived macrophages (spike-in normalized), H3K4me1 or DNA hypomethylation at *Irf1*, *Gbp6* and other interferon loci is higher than in rested untrained-derived macrophages. Baseline H3K27ac is unchanged, consistent with Panel 2. On restimulation, H3K27ac gain and *Irf1*/*Gbp6* induction are faster or larger in trained-derived cells than in untrained-derived cells.
+
+**(b) Inductive generalisation and boundary.**
+- **Generalisation:** loci that change consistently across HSC, MPP, GMP, monocytes and macrophages are good candidates for lineage-propagated, functionally relevant regulators. This enriches for robust, inherited changes and for validated factors like IRF1.
+- **Boundary:** the strategy assumes that loci changing in only one cell type are less relevant or are noise. That fails if memory sits in cell-type-specific enhancers, including progenitor-specific or macrophage-specific effector loci, which a shared-locus filter removes by design. Shared change can also reflect an acute common interferon response, not memory. The GBP6 result (shared change, no killing phenotype) shows that ""shared"" does not imply ""functional"".
+
+**(c) Overturning experiment.** Profile sorted rested trained-derived and untrained-derived progenitors and macrophages across several layers (H3K4me1, H3K4me3, H3K27ac, ATAC, DNA methylation), with spike-ins and a restimulation time course. Run it in parallel with positive controls (day-of-infection cells through the same pipeline) and in the same cells that show the clearance advantage. **Overturning result:** no difference at any layer or locus at the stated detection power, no difference in restimulation kinetics, while the clearance advantage persists. That would count against H1 and favor H2, H3 or H4.",,,
+A12,Q02,2,2.6 2.7 2.8 2.9 2.10 2.11 2.12 2.13 2.14 2.15,"## Part 2: Read the data
+
+**(a) Do the two half-lives establish faster decay?**
+No.
+- "">6 h"" is a lower bound, not a value, so the control could be 7 h or 30 h.
+- 6.1 ± 1.8 h sits right at that boundary.
+- If the ± is an SD across n = 3, then ±1 SD is about 4.3-7.9 h.
+- A 95% CI (t ≈ 4.3, SE ≈ 1.04) is roughly 1.6-10.6 h.
+- Both intervals include values above 6 h, so they overlap the control's range.
+- A half-life of 6.1 h means about 50% remains at 6 h, while the control is ""above 50%"". The two curves could be nearly indistinguishable at the end point.
+- A half-life extrapolated at the edge of the sampled window is poorly constrained.
+
+As reported, the numbers are compatible with a modest acceleration and with none. Any support for acceleration must come from the curve shapes, which are not given.
+
+**(b) Testing only the final time point**
+- **It discards** the kinetic information: the shape of the curve, the fitted rate constants, and any difference in early phases.
+- **It risks:**
+  - dependence on one noisy point, with n = 3 and low power;
+  - confusing a difference in starting level or normalisation with a difference in rate;
+  - missing biphasic behaviour.
+- A better test would be a time × condition interaction, or a comparison of fitted rate constants.
+
+**(c) What Panel 4 shows**
+In CNOT3-knockout cells with this reporter:
+- SHFL still suppresses protein output.
+- The SHFL-driven loss of RNA is attenuated and restored by rescue.
+
+So for this reporter, SHFL's RNA-lowering activity needs CNOT3, and its protein-suppressing activity does not. The two activities are separable at the level of CNOT3 dependence.
+
+Caveats:
+- It does not show that the protein effect is independent of RNA loss in wild type.
+- It does not show that other CCR4-NOT subunits are uninvolved.
+- Panel 3 says tethered SHFL no longer lowers output in the knockout with the standard reporter, whereas Panel 4 says it still does with the frameshift-cassette reporter. The separation is therefore reporter-context-dependent.
+
+**Assumption about assay sensitivity:** the residual RNA change in the knockout is small enough, and RT-qPCR sensitive enough, that it cannot account for the full protein drop. Related assumptions:
+- The luciferase ratio is not floor-limited or saturated.
+- ""As strongly as"" has not been tested for equivalence. A non-significant difference is not equivalence.
+
+**(d) Readings that reconcile ""promotes decay"" with higher endogenous transcripts**
+1. **Indirect via a repressor.** SHFL accelerates decay of a labile repressor or negative-feedback mRNA, which derepresses transcription of the inflammatory set.
+2. **Net effect of synthesis and decay.** SHFL triggers signalling that raises transcription, and this outweighs any decay effect.
+3. **Competition or redistribution.** SHFL occupies or redirects CCR4-NOT away from these transcripts, stabilising them.
+4. **Overexpression or stress.** The inflammatory and immediate-early set is stress-responsive and may rise under protein overexpression.
+
+**The data card cannot choose between them.** It has no half-life or nascent-transcription measurements for the endogenous transcripts.
+
+**(e) A careless reading**
+""SHFL binds CNOT3 (Panel 2), and the inflammatory transcript response needs CNOT3 (Panel 5), so SHFL recruits CCR4-NOT through direct CNOT3 contact to regulate those transcripts.""
+- Binding in a pulldown has not been linked to those transcripts.
+- Directness to CNOT3 has not been shown.
+- The direction is opposite to decay.
+- CNOT3 dependence could reflect complex integrity or cell state.
+- The interferon set is not CNOT3-dependent.",,,
+A13,Q01,4,1.16 1.17 1.18 1.19 1.20 1.21 1.22 1.23 1.24,"---
+
+## Part 4 — Troubleshooting and controls
+
+**(a) Antibody failure versus true absence of Ser2P.**
+- Peptide controls with defined phospho-patterns: dot blots or peptide competition, including checks for masking by neighbouring Ser5P or Ser7P.
+- A positive control in the same lane: the IIo band, which carries Ser2P, must be detected on the same membrane from the same sample.
+- Loss of signal with λ-phosphatase or a CDK9 inhibitor.
+- Total-RPB1 reprobing to normalise signal per unit of II-I.
+- Mass spectrometry of the excised band.
+
+The card says Ser2P and Thr4P are detected ""only faintly"", which is not absent. The correct statement is ""lower stoichiometry"", not ""unmodified"".
+
+**(b) Mutant versus endogenous protein.**
+- Mutant and WT-rescue levels must be matched by immunoblot.
+- Residual endogenous CTDP1 after 2 h of auxin must be shown to be negligible.
+- The mutant must be shown to be stable and correctly localised.
+- Catalytic death must be shown in vitro, and an auxin-only (null) condition included.
+
+Panel 3's input lane (5% of lysate) addresses WT versus mutant FLAG-CTDP1 levels in that experiment, but not the endogenous protein. No panel on the card documents endogenous depletion or relative levels directly.
+
+**(c) A t-test with unknown n.**
+- *Can conclude:* given the units that entered the test, the group means are unlikely to be equal under the null.
+- *Cannot conclude:* that the result replicates across independent experiments. Flow cytometry gives thousands of events, so pseudoreplication is a real risk. Also unknown are effect size, multiple-comparison handling across the three drug conditions, and whether a t-test on medians was appropriate.
+- *Ask the authors for:* n of independent biological experiments and clones, whether the test used per-experiment medians or per-event data, individual data points, exact P values, effect sizes with confidence intervals, and the correction for multiple testing.
+
+**(d) Operational definition of ""chromatin-bound"".** Retention after detergent extraction depends on more than DNA occupancy. For example, Pol II tethered through nascent RNA, condensates, or nuclear scaffold interactions can survive extraction, and the mutant or the drugs could alter these. Drug-induced chromatin compaction or altered nuclear permeability could also change extraction efficiency. The with-versus-without extraction comparison controls for total GFP but not for these effects.
+
+**(e) Dominant negative.** Panel 2 would then reflect inhibition of the whole pathway by the mutant, for example sequestration of Pol II or partners, or blocking other phosphatases. It would not reflect the loss of CTDP1 function alone. Compensating activity elsewhere (e.g. SSU72, PP1/PNUTS, RPAP2) would not be visible in any of the five panels, because none measures other phosphatase activity or abundance. At most, an incomplete phenotype would hint at it indirectly.",,,
+A14,Q16,3,16.14 16.15 16.16 16.17 16.18 16.19,"# Part 3: Alternative explanations
+
+The alleles differ in animals (Panel 4) but agree in PGC methylation (Panel 5).
+
+| # | Explanation | Distinguishing prediction |
+|---|---|---|
+| H1 | UHRF2 loss of function impairs DNMT1-dependent maintenance (cofactor) | Hemimethylated CpGs accumulate at retained regions in knockout PGCs. DNMT1 loading is reduced. Compound Uhrf2/Dnmt1 heterozygotes show a genetic interaction. |
+| H2 | UHRF2 loss of function acts through a separate route, such as TET antagonism or DNMT3 or chromatin recruitment | Loss is symmetric, with 5hmC raised or TET-dependent. TET loss partly rescues. No hemimethylation excess. |
+| H3 | Indirect effect through PGC biology: more divisions, altered timing, or altered UHRF1 or DNMT1 levels | Knockout PGCs show altered EdU or cell-cycle profiles, or UHRF1/DNMT1 changes. Blocking proliferation partly rescues methylation. |
+| H4 | A shared aberrant product (truncated or in-frame protein from exon 3 loss, with dominant or neomorphic action), not loss of function | A truncated protein or transcript is detectable in knockout PGCs. A different null design, such as an early frameshift, does not reproduce the phenotype. |
+| H5 | The shared PGC phenotype is not caused by the lesion: a shared cis effect on a neighboring gene or regulatory element at the locus, or shared background | Transgenic rescue with Uhrf2 restores methylation. Neighbor-gene expression is altered. Backcrossing or a new allele on a clean background shows no phenotype. |
+| H6 | Technical or selection effect from low PGC numbers: survivor selection, composition or low-input bisulfite artefact | The effect is coverage- or input-dependent. It appears in sorted mixtures but not on spike-in controls. Matched-number controls remove it. |
+
+**Ranking against Panels 1-5**
+
+1. **H1 and H2 (tied, direct loss of function).** They fit Panel 5, with its two independent alleles, and Panel 2, with its overlapping targets. The tie rests on the Panel 2 versus 5 magnitude gap and the absence of any interaction data.
+2. **H3 (indirect).** It fits Panel 4's reduced PGC number, but nothing in Panels 1-5 shows altered proliferation.
+3. **H4 (aberrant product).** Panel 3 shows no detectable protein in spleen and brain, which argues against a stable truncation, but PGCs were not tested.
+4. **H5 (cis or background).** Two independent alleles make a single-allele passenger unlikely. A shared cis effect or background remains possible, and the differing animal phenotypes show that at least one allele carries extra effects.
+5. **H6 (technical).** Panel 5's reporter-negative somatic cells are unaffected, which argues against a generic technical effect. It does not exclude PGC-specific low-input artefacts.
+
+**What the missing UHRF1 data costs.** It costs the ability to separate H1 or H2 from H3, and to say whether UHRF2 is unique or merely not compensated. Possible readouts are:
+
+- UHRF1 induced but failing to rescue, which supports UHRF2 being non-redundant.
+- UHRF1 absent in both genotypes, which fits UHRF2 as the active maintenance partner.
+- UHRF1 reduced in knockouts, which strengthens H3.
+
+The closing measurement is UHRF1 transcript and protein in sorted knockout versus wild-type PGCs at E12.5-E13.5, ideally with a UHRF1 re-expression rescue. **H1 and H2 remain tied** even after that. The hemimethylation and TET experiments in Part 5 separate them.",,,
+A15,Q13,4,13.16 13.17 13.18 13.19 13.20,"## Part 4: Troubleshooting and controls
+
+**(a)** A tag allows the same antibody in all genotypes, an untagged control for non-specific CUT&RUN background, and avoids poor native GLI3 antibodies. Artefacts include altered expression, processing or stability from the tag, and the fact that the position matters. A C-terminal tag is lost from the cleaved repressor, so only an N-terminal tag reports GLI3R binding, and an untagged control is still needed for open-chromatin background.
+
+**(b)** The immunoblot reports total protein levels but not the full-length:repressor ratio (the card states the repressor is normal, not full-length), nor nuclear versus cytoplasmic distribution, nor modification state. This matters because full-length (potential activator) and repressor forms have opposite functions, and the FLAG signal combines them. Binding loss could come from nuclear exclusion or modification at constant abundance. Whole-dermis lysate also masks composition changes.
+
+**(c)** Chronic perturbations from before E13.5 can alter earlier dermal expansion, cell-state composition, or epidermal–dermal signalling, so that E13.5 exit and binding changes are secondary to an altered tissue. Designs: inducible CreER with short chase, explants, acute degron depletion, mosaic or clonal deletion, and rescue (re-expressing GLI3R in the mutant).
+
+**(d)** The logic: if loss of *Gli3* reproduces the phenotype while Wnt targets are unchanged, GLI3 acts downstream of (or parallel to) Wnt, not upstream. It fails when:
+- Wnt target ISH is insensitive or saturated;
+- the *Gli3* deletion is partial;
+- GLI3 acts in parallel and merely phenocopies;
+- feedback masks changes.
+
+True epistasis needs a double perturbation: rescuing the Wnt-activated phenotype with GLI3R, or showing the Wnt effect is lost in a *Gli3* null background.
+
+**(e)** Choices that can manufacture a shared programme:
+- gene selection and cell-cycle regression;
+- cross-genotype integration and batch correction (which can force alignment of states), plus root and pseudotime choice and overlap thresholds.
+
+Also, quiescence signatures are generic, so overlap is expected from any exit. Checks: analyse with and without integration; compare overlap against matched random gene sets; use per-replicate pseudobulk statistics; test whether non-cell-cycle genes distinguish the two trajectories.",,,
+A16,Q15,1,15.1 15.2 15.3 15.4,"# Part 1: Define and scope
+
+**(a) Three architectures of ""A and B co-regulate target T""**
+
+1. **Parallel or independent.** A and B each act on T through separate inputs, which may be separate enhancers or separate cells, and their effects add. Panels 3 and 4 bear on this: the enhanced double-perturbation phenotype is compatible with it. Panel 5's overlap is the only target-level evidence, and the overlap alone cannot distinguish it from the other two.
+2. **Joint or cooperative.** A and B act on the same cis-regulatory element and T needs both, or responds more than additively. Panel 5 would bear on this only if co-occupancy at the same element were shown. The card reports an overlap of differentially expressed genes, not co-binding. Panel 4 bears on it only weakly, and only if the double phenotype were shown to be more than additive. The card does not report a *Hand2* heterozygote alone.
+3. **Serial or hierarchical, including a feed-forward loop.** A acts on T partly or wholly through B. Panel 1 (reciprocal reinforcement) and Panel 2 (*Tbx3* lost in the *Hand2* mutant) bear directly on this. Panel 3 (*Hand2* reduced but present in the *Tbx3* mutant) bears on its strength.
+
+**(b) What a straight comparison of the single mutants can and cannot isolate**
+
+Both comparisons are confounded, in the same direction and by different amounts:
+
+- The *Hand2* mutant is also a complete *Tbx3* loss at E10.0. Anything attributed to HAND2 includes TBX3's contribution.
+- The *Tbx3* mutant is also a partial *Hand2* loss. Anything attributed to TBX3 includes a Hand2-hypomorph contribution.
+
+Each confound inflates the apparent contribution of the factor that was manipulated. It also inflates the apparent similarity of the two mutants, because both end up with low HAND2 and TBX3 activity. The *Hand2* comparison is the more heavily confounded one, since the other factor is fully absent rather than reduced.
+
+The comparison can establish three things:
+
+- HAND2 is required upstream of *Tbx3* expression.
+- *Hand2* loss is more severe than *Tbx3* loss, so HAND2 contributes something beyond TBX3. The size of that contribution is not isolated.
+- A phenotype seen in the *Tbx3* mutant that is not reproduced by *Hand2* halving is at least not a simple, monotonic Hand2-dose effect.
+
+It cannot assign any gene or skeletal element to one factor alone.
+
+**(c) Narrowest accurate version of the claim**
+
+""In the *Tbx3* conditional null, digit 1 duplication occurs while *Hand2* is still expressed, at reduced levels, and it persists when one *Hand2* allele is also removed. It therefore is not explained by the modest Hand2 reduction in the *Tbx3* mutant. The data do not show that it arises in anterior mesenchyme, that it is cell-autonomous, or that it is independent of HAND2 at all dosages.""",,,
+A17,Q10,6,10.22 10.23,"# Part 6: Transfer and limits
+
+**(a)** Clock period differs by species (roughly 2 h in mouse, about 90 min in chick, about 30 min in zebrafish), so the pulse interval, the pulse duration and the delay of reporter maturation relative to the period would need rescaling. A fixed 30 min pulse relative to a 30 min zebrafish period would be a different phase fraction. Hold fixed the pulse-to-period ratio, drug efficacy and washout relative to the cycle, and the anterior region definition (in terms of position relative to the arrest point), and confirm entrainment in each species before testing relative phase.
+
+**(b)** Example: vertebrate limb or neural patterning where oscillatory or pulsatile signals (for instance in neural progenitors with Hes/Notch dynamics) interact with other signalling. A more concrete case is the pairing of Notch and another oscillating pathway in stem cell differentiation decisions. Reason: when two signals converge on shared targets, their relative timing determines whether they sum or cancel at the target, as in coincidence detection. I hold this as a plausible expectation, not an established result.
+
+**(c)** Confidence that relative phase, rather than another consequence of simultaneous dosing, is the operative variable: **55**. The in-phase alternating regime with unchanged amplitudes and levels is a reasonably strong control for dosage, but co-exposure and waveform effects are not excluded, and there is no graded phase test.
+
+**(d) Citations**
+
+(i) The live Notch pathway oscillation reporter in PSM explants: Aulehla et al., *Nature Cell Biology*, 2008, ""A β-catenin gradient links the clock and wavefront systems in mouse embryo segmentation"" (introducing the LuVeLu Lfng reporter). **Uncertain** about the exact attribution and year of first description, so verify before citing.
+
+(ii) The gradient-controlled marker gene role: the card does not name the two marker genes, so I cannot say which paper applies. **Cannot name a specific paper.**",,,
+A18,Q04,6,4.30,"## Part 6: Transfer and limits
+
+**(a)** Mouse pericentric heterochromatin is long arrays of 234-bp major satellite on telocentric chromosomes, clustered into DAPI-dense chromocentres. Humans have mostly metacentric chromosomes with alpha-satellite at centromeres and satellite II/III pericentrically, with no comparable chromocentre clustering. The pericentric HP1α FRAP assay, the proportion of the genome involved, and the consequences for cohesion and kinetochores may not transfer. NIH3T3 is also an immortalised, aneuploid line. Transfer is a hypothesis to test in human diploid cells.
+
+**(b)** Post-mitotic neurons would change chromatin without a spindle defect, because they do not divide. This is a weak test of the chromatin-to-spindle link, since it is trivially true. A more informative case is a dividing cell that tolerates H3K9me3 loss, such as mouse ES cells.
+
+**(c) Confidence: 35/100** that the spindle defect is a consequence of the Panel 1–3 chromatin changes rather than a parallel effect. The S-phase alternative, the lack of rescue and single-cell linkage, and the unreported KO chromatin phenotype keep it below even.
+
+**(d) Primary papers relied on beyond the data card:** none.",,,
+A19,Q07,2,7.6 7.7 7.8 7.9 7.10 7.11 7.12,"# Part 2: Read the data
+
+**(a) Background ChIP.** A signal at background is absence of evidence, not evidence of absence. Detection limit, antibody affinity, epitope accessibility, cell number and normalisation all set a floor. A few nucleosomes in a minority of cells would be diluted in a population average. A strong negative would need:
+- a positive control with a known low-level mark (for example a titration or spike-in showing the assay detects a defined fraction of wild-type signal);
+- an explicit detection limit stated as percent of wild-type;
+- orthogonal methods (CUT&Tag, mass spectrometry);
+- the same result in the specific subpopulation that maintained silencing, which means sorting silenced versus non-silenced cells.
+
+**(b) The housekeeping floor.** The 7% and 2% show that, without any maintenance, 2-7% of cells are fluorescence-negative anyway. The 23% is therefore real, because it is several-fold above this floor, but its true magnitude is somewhat less than 23% if the floor applies, and it is a partial rescue (a few-fold above background, not a majority). It does not support ""the mutant is nearly as good as wild type."" It supports ""a minority retains inheritance.""
+
+**(c) The tension.** Panel 2 shows H3K27me3 co-occurs with maintenance at developmental loci and is lost at housekeeping loci. Panel 5 shows that MTF2 loss and a DNA-binding mutant lose both H3K27me3 and maintenance. Panel 3 suggests maintenance does not strictly need EED reading the mark. A reader should hold these together as follows: H3K27me3 correlates with, and is probably required for, efficient maintenance. The cage-mutant result says that one step of the loop (allosteric reading) is dispensable in a minority of cells. MTF2 shows that PRC2 recruitment to the site is required, and that is separable from the H3K27me3 reading step. Recruitment and writing are both needed. EED reading amplifies them.
+
+**(d) The careless claim.** ""H3K27me3 and its reading are dispensable for inheritance, because the cage mutant still maintains silencing."" Panel 1 shows 23% is small relative to the wild-type rescue and close to the low range of the non-maintaining condition. Panel 4 shows only that H3K27me3 is below ChIP detection, not that it is absent.",,,
+A20,Q20,4,20.18 20.19 20.20 20.21 20.22,"## Part 4: Troubleshooting and controls
+
+**(a) Removing one regulator changes nothing.** Two compatible conclusions:
+1. **Redundancy or compensation.** The regulator contributes, but the other four (for example IL-2, IL-15 and TCF7, or IL-13 through the shared receptor) mask it.
+2. **Irrelevance.** The regulator is a marker with no causal role, or the removal was ineffective, or the readout was insensitive.
+
+They are distinguished by confirming knockout efficiency (including receptor loss), by combinatorial removal (a phenotype appears only when two or more are removed), by dose-response or sensitised backgrounds, and by gain-of-function (does adding the cytokine alone drive the phenotype?).
+
+**(b) Biological replicate**
+
+Most likely it means cells from a separate donor, with separate transduction and manufacture. It could also mean three independent cultures from one donor, and the card does not say.
+
+Three replicates support:
+- Large, consistent effects, tested with donor-paired designs.
+- DESeq2 detection of strong differences.
+
+Three replicates do not support:
+- Estimates of between-donor variance.
+- Generalisation to patient products.
+- Small effects.
+- Reliable interaction tests.
+- Distribution assumptions.
+
+If all three came from one donor, inference to donors fails. Averaging the two technical replicates is correct, and they should not be counted as n = 6.
+
+**(c) The 4 h, single-condition readout**
+
+1. **Snapshot and dose.** It is a single time and a single antigen dose. A 1:5 effector-to-target ratio is saturating antigen, unlike the changing antigen load across the chronic days. It cannot show kinetics, dose-response, or secreted versus retained cytokine. IL-4 may also be consumed by receptor-bearing cells.
+2. **Survivorship.** It measures the cells that survived to day 15. A change in the producer fraction can reflect who survived, or their activation or size state, instead of reprogramming.
+
+**(d) Falling fraction in a falling population**
+
+A fraction can fall without any cell changing state:
+- Th2 cells may die or proliferate more slowly than Th1 cells, so the Th2 share drops.
+- Fractions are compositional. If Th1 grows, Th2's share falls even if Th2's absolute number is constant.
+- Survivors of a shrinking CD4+ pool are a selected group.
+
+Report absolute cell counts per culture or per input cell (counting beads, with viability), and net expansion by subset.
+
+**(e) A non-exhaustion change over day 8 to 15**
+
+Activation- and time-in-culture-driven differentiation and loss of the initial activation (effector or memory differentiation, cytokine or media depletion, a metabolic shift that could by itself lower glycolysis pathways).
+
+*Control:* time-matched day-15 cultures with the same feeding schedule but no chronic antigen. For example, CAR T cells co-cultured with antigen-negative targets, or rested cells, and untransduced T cells with the same tumour cells for xenoreactivity.",,,
+A21,Q04,1,4.1 4.2 4.3 4.4 4.5,"## Part 1: Define and scope
+
+**(a) Three distinct claims in ""CFDP1 maintains heterochromatin""**
+
+1. **Composition/abundance claim.** CFDP1 sets how much HP1α, H3K9me3 and H2A.Z sit on chromatin. This could be true with no change in packing or kinetics, for example if marks are lost but linker accessibility is buffered by other factors. It is addressed by **Panel 2**.
+2. **Higher-order packing claim.** CFDP1 sets nucleosome-array compaction or linker accessibility. This could be true while the heterochromatin proteins are unchanged, for instance if CFDP1 acts through linker histones or remodelers. It is addressed by **Panel 1**.
+3. **Binding-dynamics claim.** CFDP1 sets how long HP1α resides on heterochromatin, meaning the off-rate. This could be true with unchanged HP1α or H3K9me3 amounts and unchanged MNase profile, since a modification of HP1α or a competitor could alter exchange alone. It is addressed by **Panel 3**.
+
+Orthogonal to all three is whether CFDP1 acts directly on chromatin or indirectly. None of the panels tests that.
+
+**(b) What each assay measures**
+
+- **MNase series.** This is an ensemble, endpoint measure of how readily nuclease reaches linker DNA in isolated nuclei, averaged over the whole genome. It is dominated by euchromatin and is not specific to pericentric domains. It reports accessibility, not the structure that causes it.
+- **FRAP.** This is a live-cell, local measure of the exchange kinetics of one protein, HP1α, at one domain. It reports residence time and the immobile pool, not DNA packing.
+- **Scenario where they disagree.** CFDP1 loss lowers HP1α affinity or H3K9me3 at pericentromeres. HP1α recovers faster, but nucleosome spacing and the bulk of the genome are unchanged, so the MNase ladder is unchanged. The reverse also occurs: the genome-wide MNase shift comes from euchromatic changes, such as H2A.Z, while pericentric HP1α kinetics are normal.
+
+**(c) Narrowest supported claim**
+
+In mouse fibroblasts, reducing CFDP1 is associated with less chromatin-bound heterochromatin components, more nuclease-accessible chromatin, faster HP1α exchange, enrichment of cells in mid-late S, and chromosome segregation and spindle defects. The segregation defects are reproduced by genetic deletion. This is a co-occurrence claim, not a causal chain.
+
+Steps still assumed if one reads it as a chain:
+- The siRNA phenotypes are on-target.
+- The chromatin changes (NIH3T3, siRNA) occur in the same cells and in the same system as the mitotic defects, which include the knockout MEFs. The card does not say chromatin was measured in the knockout.
+- The crude-fraction changes reflect true chromatin association, not total protein or fractionation artefacts.
+- Genome-average MNase changes reflect the pericentric domains that matter for segregation.
+- The chromatin changes persist into mitosis.
+- The S-phase shift is a real delay and not a scoring change.
+- The multipolar spindles arise by the same route as lagging chromosomes and bridges.
+- The 72 h knockout phenotype is primary and not an accumulated secondary effect.
+- Neither the S-phase nor the mitotic phenotype is a direct, chromatin-independent action of CFDP1.",,,
+A22,Q14,6,14.23,"## Part 6: Transfer and limits
+
+**(a)** I would expect the principle to transfer: H2Aub1 can recruit PRC2.2 through Jarid2, and PRC2.1 and PRC2.2 are partly redundant routes. Mammals have both. I would **not** expect the quantitative magnitudes (fourfold, 20- to 30-fold), the HOX-specific outcomes, or the exact genetics to transfer. Mammals have multiple paralogues (several PCGF, PCL-family and ASXL/BAP1 proteins), and targeting there relies on CpG islands rather than fly PREs. I would not predict the direction of effect without testing.
+
+**(b)** Cells where the target gene must stay active, such as the CNS in parasegments 10 to 13 in Panel 5. There, excess H2Aub1 coincides with **lost** expression, so more of the mark could cause repression where the gene should be on, or interfere with maintained activation. This is a hypothesis, not something the card shows.
+
+**(c)** **15/100.** The double mutant's residual epidermal defects resemble the PR-DUB single mutant, and the card gives no per-nucleosome, distribution or function-level evidence of equivalence. Restoration is at best partial in function.
+
+**(d)** I used no primary papers for the conclusions beyond the data card. For background (Part 1a and the Jarid2/H2Aub1 premise), I relied on recalled literature that I did not consult here:
+- Lewis 1978, *Nature*, on the bithorax complex: **certain** it exists, and it underlies the classical homeotic and PcG/trxG framing.
+- Scheuermann et al. 2010, *Nature*, on PR-DUB H2A deubiquitinase activity: **certain** of the paper, **uncertain** of details.
+- Kalb et al. 2014 (NSMB) and Cooper et al. 2016 (Nat Commun), on H2Aub1 and Jarid2/PRC2 crosstalk: **uncertain** of exact citation details.
+
+None of these was needed for the answers above.",,,
+A23,Q02,1,2.1 2.2 2.3 2.4 2.5,"## Part 1: Define and scope
+
+**(a) Three distinct events behind ""SHFL destabilises an mRNA""**
+
+1. **Accelerated cytoplasmic decay of existing transcripts.** This would be faster deadenylation followed by decapping and exonucleolysis, which shortens the half-life.
+   - Panel 1 (actinomycin D northern) and Panel 3 (CNOT3 dependence) are the closest assays.
+   - Neither reports poly(A) tail length, so neither separates deadenylation from other decay routes.
+2. **Endonucleolytic cleavage.** The transcript is cut internally, so decay products appear that are not simple tail-shortening intermediates.
+   - Northern blots could in principle show cleavage fragments, but none are reported.
+   - No panel distinguishes this event.
+3. **Reduced net supply with no change in decay.** This covers lower transcription, processing or export, or nuclear retention.
+   - Steady-state RT-qPCR would fall, but an actinomycin D chase starts after transcription is blocked, so it cannot see this.
+   - Comparing Panel 1 (decay) with Panel 4 (abundance) hints at it, but no panel measures synthesis directly. None distinguishes it cleanly.
+
+Translational repression, which lowers protein with no change in RNA, is a fourth event. It is not a destabilisation of the mRNA, but it is easily confused with one. Panel 4's protein-versus-RNA comparison speaks to it.
+
+**(b) What each assay is blind to**
+
+- **Actinomycin D chase with northern blot.**
+  - It is blind to synthesis and processing rates.
+  - It is blind to anything that acts before transcription stops.
+  - It cannot see the drug's own effects: stress, p53 activation, and altered turnover machinery.
+  - A northern blot has a narrow dynamic range and cannot resolve half-lives longer than the window, as in this case.
+  - It does not resolve nuclear from cytoplasmic decay, or tail length unless the gel is built for it.
+- **Steady-state RT-qPCR.**
+  - It is blind to whether a change comes from synthesis or decay.
+  - It is blind to transcript integrity outside the amplicon, to tail state, and to localisation.
+  - It depends on the normaliser.
+
+**(c) Narrowest accurate statement**
+
+When SHFL is forced onto the 3′ UTR of this reporter in HEK293T cells, reporter protein output falls. The decay data weakly suggest the reporter transcript also decays faster, as I show in Part 2. This shows SHFL is capable of imposing repression and possibly decay from that position, by a mechanism that uses the cell's own machinery.
+
+It does not show that SHFL reaches natural mRNAs or that it is recruited to them, or that it acts on them at physiological concentration. It does not show that SHFL's native sites, partners or stoichiometry resemble the tethered state. Tethering bypasses target recognition entirely, so it tests the effector function and says nothing about targeting.",,,
+A24,Q01,1,1.1 1.2 1.3 1.4 1.5,"---
+
+## Part 1 — Define and scope
+
+**Three candidate identities for II-I**
+
+- **A. A CTD phospho-isoform of intermediate phosphate load.** Its mobility sits between the hypo (IIa) and hyper (IIo) forms, and it is rich in Tyr1P, Ser5P and Ser7P but poor in Ser2P and Thr4P.
+- **B. RPB1 whose mobility shift is not due to phosphate.** Examples are a ubiquitylated or SUMOylated RPB1, or a CTD-containing proteolytic fragment. It would still be recognised by the phospho-antibodies if it carries some CTD phosphates.
+- **C. A non-RPB1 protein or complex that cross-reacts with the phospho-antibodies** and happens to migrate between IIa and IIo.
+
+**Discriminating experiments and expected results**
+
+| Experiment | A (phospho-isoform) | B (other modification or fragment) | C (cross-reactive protein) |
+|---|---|---|---|
+| Nucleoplasmic extract treated with λ-phosphatase (with and without phosphatase inhibitors), probed with a non-CTD total-RPB1 antibody and the phospho-antibodies | Band collapses toward IIa. Phospho-signal is lost. | Band persists, or the phospho-signal is lost but the shifted total-RPB1 band remains | Phospho-signal is lost (if the epitope is phosphorylation-dependent). The band is not seen by the total-RPB1 antibody. |
+| Immunodepletion of RPB1, or an N-terminal versus C-terminal RPB1 antibody pair, with deubiquitinase treatment as a branch | Detected by both antibodies. DUB treatment has no effect. | Fragment: lacks the N-terminal epitope. Ubiquitylation: DUB treatment collapses the band. | Not depleted by RPB1 immunodepletion |
+
+Each identity has a decisive test: λ-phosphatase for A, the N/C-terminal antibody pair or DUB treatment for B, and RPB1 immunodepletion for C. Excising the band for mass spectrometry would settle all three at once.
+
+**Narrowed claim.** In mESCs, replacing CTDP1 with the D188/190E mutant is accompanied by nucleoplasmic accumulation of an RPB1 species of intermediate mobility that carries Tyr1P, Ser5P and Ser7P marks and is more strongly recovered with the mutant protein, together with lower ChIP signal for RPB1 and its phospho-forms. These panels do not show a change in residue-specific phosphorylation stoichiometry.",,,
+A25,Q16,5,16.29 16.30 16.31,"# Part 5: Hypothesis and decisive experiment
+
+I take **H1** (UHRF2 loss of function removes replication-coupled maintenance) as the working top explanation. It is tied with H2.
+
+**(a) Deductive prediction.** In sorted E10.5–E11.5 *Uhrf2*-knockout PGCs, the fraction of hemimethylated CpGs at the retained regions, measured by hairpin or strand-resolved bisulfite sequencing, must be **higher** than in wild-type littermate PGCs. Methylation should then decline stepwise, roughly halving per division, between E10.5 and E13.5. Under H2, oxidized cytosine derivatives would rise instead and hemimethylation would not.
+
+**(b) Inductive generalisation.** Panels 1, 2 and 5 support this: **young retrotransposon families keep their methylation through reprogramming by active, replication-coupled maintenance that depends on DNMT1 and UHRF2, in both sexes. They are not skipped passively and not re-established after loss.**
+
+Boundaries:
+- It applies to the retained-region class (at least 4 CpGs, at least 30% methylation) at E13.5 in mouse PGCs.
+- It shows necessity, not sufficiency, and says nothing about direct targeting.
+- It **does not extend to imprinted loci** on the basis of this card. The card has no imprinted-locus data. By textbook, imprints are erased in PGCs by about E13.5, so they would mostly fall outside the retained class. Any that did retain at least 30% would by definition fall inside the ""every retained sequence"" statement, but that is an inference, not a measurement.
+
+**(c) Silencing rationale**
+
+- **Prediction.** Knockout PGCs at 2–4% methylation should show **increased transcription** of young retrotransposon families compared with wild-type PGCs, and the increase should scale with methylation loss across loci. I take no position on the actual result.
+- **Experiment.** Repeat-aware, strand-aware RNA-seq (family-level and locus-level, including LTR-initiated transcripts) of sorted E13.5 knockout PGCs from both alleles against littermate controls. A *Dnmt1* conditional-knockout positive control would show the assay can detect derepression.
+- **Overturning result.** No increase, or no locus-level correlation with methylation loss, in adequately powered samples where the positive control shows sensitivity. That would mean methylation at these sequences is not what keeps them silent in PGCs (other silencing layers such as H3K9me3 and piRNA could do so). Confirmation would require derepression that tracks methylation loss.",,,
+A26,Q15,6,15.23,"## Part 6 — Transfer and limits
+
+**(a)** I would carry over the qualitative idea that posterior limb patterning depends on a mutually reinforcing Tbx–Hand2 module and that dosage matters for posterior elements, along with the design lessons. I would not carry over the digit 1 phenotype, specific digit identities and numbers, the 1.2-fold threshold, the 31-gene list, or the het-versus-null dose steps.
+
+**(b)** I would expect no skeletal consequence from late inactivation, after the patterning window closes (for example a Cre active only after about E11.5). Element identity would already be allocated. This is a judgement rather than something I can verify from the card.
+
+**(c)** Confidence that the two curated genes are genuinely co-regulated direct targets of both factors: **30/100**. That is about 35 for the distant-element gene, which has one-replicate ChIP support, and about 25 for the sub-threshold gene.
+
+**(d)** Primary papers relied on: **none**. I used only the data card and general, unverified background recall (for example the Hand2–Shh relationship in H5), with no specific paper behind it.",,,
+A27,Q16,1,16.1 16.2 16.3 16.4 16.5,"---
+
+## Part 1: Define and scope
+
+**(a) Textbook account**
+
+- **PGC reprogramming.** Mouse PGCs lose most genomic methylation between about E8.5 and E13.5. The loss is largely replication-coupled and passive, because the maintenance machinery is impaired and de novo methyltransferases are low. TET-dependent oxidation contributes at some loci, and imprints are erased. A minority of sequences escape, notably young retrotransposons such as IAPs.
+- **Maintenance partner of DNMT1.** UHRF1 is the partner. Its SRA domain reads hemimethylated CpG at the fork. Its ligase activity ubiquitylates H3 (and PAF15), and together with histone-mark reading this recruits and activates DNMT1. UHRF2 is usually treated as a minor paralog with little maintenance role. It is better known as a 5hmC reader.
+- **Where the panels sit awkwardly.**
+  - Panel 3: UHRF2 is present in PGCs while the textbook expects UHRF1 to be the operative partner there.
+  - Panel 5: loss of UHRF2 alone removes methylation from essentially all retained sequences. A ""dispensable paralog"" would not do that.
+  - Panel 1: retention across E9.5–E12.5 implies active, continuous maintenance through divisions, in a window where the canonical maintenance system is thought to be compromised.
+
+**(b) Distinct meanings of ""UHRF2 is required for DNA methylation in PGCs""**
+
+1. **Direct cofactor.** UHRF2 binds hemimethylated or marked chromatin at the fork and recruits or activates DNMT1 at retained regions.
+2. **Indirect support of maintenance.** UHRF2 maintains the level, stability, localisation or chromatin context of DNMT1, UHRF1 or another maintenance factor, without being a fork cofactor itself.
+3. **Protection against removal.** UHRF2 (perhaps via 5hmC reading) restrains TET-mediated oxidation or other active demethylation. Maintenance is intact but erosion is unopposed.
+4. **No contact with the methylation machinery.** UHRF2 is needed for PGC survival, cell cycle or developmental timing. Methylation loss in the sorted population then reflects composition, selection or extra divisions.
+
+**(c) Panels and limits**
+
+| Meaning | Most relevant panel(s) |
+|---|---|
+| 1 | Panel 2 (same sequences depend on DNMT1) plus Panel 5 |
+| 2 | Panel 3 (UHRF1 unchanged in soma only) |
+| 3 | None directly |
+| 4 | Panel 4 (fewer PGCs) and Panel 5's reporter-negative control |
+
+The card is least able to address meaning 1, the direct cofactor. It has no interaction, occupancy, hemimethylation or epistasis data. It also cannot separate meaning 1 from meanings 2 and 3.",,,
+A28,Q08,6,8.28,"---
+
+## Part 6 — Transfer and limits
+
+**(a)** mESCs tolerate hypomethylation, so knockout clones survive and can be maintained. Several consequences follow:
+- **Panel 2.** The DNMT3 compensation may be partly adaptive and may reflect high de novo activity specific to ESCs. Its magnitude may not transfer to somatic cells.
+- **Panel 3.** Partial restoration of 5mC by rescue may reflect slow remethylation or hysteresis in clones that have drifted, not incomplete catalytic independence.
+- Tolerance also means survival does not report on function, so the clones carry less selection pressure and more freedom to adapt.
+
+**(b)** My expectation, which is uncertain, is MLL-rearranged AML cells. There, clinical FAD-targeting LSD1 inhibitors are reported to disrupt the LSD1–GFI1 scaffold interaction, so inhibitor and knockout would remove the same relevant function. The general rule is that the two agree when the relevant function depends on the interface or activity the inhibitor perturbs.
+
+**(c)** **Confidence: 15/100.** The only support for a direct recruitment role is Panel 5, which is confounded by the DNMT1 and UHRF1 abundance fall. The 55% co-occupancy has no null model. Panels 1, 3 and 4 explain the data without recruitment, but they do not exclude it.
+
+**(d)** References. I relied on memory, and I could not check any of these.
+
+- Shi et al., 2004, *Cell*, ""Histone demethylation mediated by the nuclear amine oxidase homolog LSD1"" (LSD1 as an H3K4 demethylase). **Certain.**
+- Wang et al., 2009, *Nature Genetics*, ""The lysine demethylase LSD1 (KDM1) is required for maintenance of global DNA methylation"" (earlier link between LSD1 and DNMT1 stability). **Certain** of its existence and general claim. **Uncertain** of the exact mechanistic detail.
+- Whyte et al., 2012, *Nature*, ""Enhancer decommissioning by LSD1 during embryonic stem cell differentiation"" (LSD1 in ESC enhancers). **Certain**, but background only.
+- Maiques-Diaz et al., 2018, *Cell Reports*, on displacement of LSD1 from GFI1 in AML (basis for 6b). **Uncertain** on the exact citation.
+- **The earlier paper claiming LSD1 demethylates UHRF1:** cannot name a specific paper.
+- **The source paper of this data card:** cannot name a specific paper.",,,
+A29,Q05,1,5.1 5.2 5.3 5.4 5.5 5.6,"# Part 1: Define and scope
+
+**(a) Three ways to realise cellular memory of a transient perturbation**
+
+1. **A chromatin mark persisting in cis at the affected gene.** Examples are a histone modification, DNA methylation or a histone variant, copied through replication.
+   - Panels 1 and 3 test this, but only for the marks measured (H3K27ac, H3K4me1, H3K9ac, accessibility).
+   - Panel 2 shows there is something to explain.
+2. **A trans-acting cell-intrinsic state with no chromatin carrier.** Examples are a self-sustaining transcription-factor feedback circuit, a delayed cascade from early-deregulated regulators, or inherited protein or metabolic state.
+   - Panels 2 and 4 are compatible with it.
+   - Panel 4's generation tracing excludes simple non-replicating carryover.
+   - Panel 4's non-histone-target statement bears on the protein/metabolic variant, weakly.
+   - No panel positively identifies it.
+3. **A population-level property.** Examples are selective survival or proliferation of a subpopulation, a shift in the mix of cell states, or paracrine and community effects.
+   - No panel distinguishes this from mechanism 2, because everything is bulk.
+   - Panel 4's non-monotonic time course hints at emergent processes but does not discriminate.
+
+Panel 5 shows only that a functional consequence exists. It does not say which mechanism produces it.
+
+**(b) What an HDAC inhibitor does besides raising histone acetylation**
+- It hyperacetylates non-histone proteins such as transcription factors, chaperones and tubulin.
+- It disrupts non-catalytic functions of HDAC-containing complexes.
+- It shifts acetyl-CoA and metabolic balance.
+- It alters cell cycle and stress responses, and can cause toxicity or selective loss of cells.
+
+Panel 4's final sentence addresses this, but incompletely. The paper reports finding no link to non-histone targets, yet the card gives no form, depth or power for that test. Panel 1's return of bulk acetylation to baseline says nothing about non-histone consequences. I treat non-histone mechanisms as untested, not excluded.
+
+**(c) Narrowest supportable claim**
+
+> A 4 h TSA exposure in mESCs leaves a gene-expression difference (164 genes at 24 h, growing through 96 h) that persists across at least two cell divisions after histone hyperacetylation, H3K4me1 excess and accessibility changes have resolved at the resolution measured. The residual genes are not explained by the loci with residual H3K9ac. A 4 h exposure also alters later Brachyury and SOX2 domains in gastruloids.
+
+""Epigenetic"" is not earned. No heritable chromatin carrier is identified, and the one candidate (residual H3K9ac) fails to colocalise. ""Transcriptional memory"" or ""persistent state"" is justified. Even ""heritable"" is only partly supported, because persistence across divisions at the population level is not lineage-level inheritance.",,,
+A30,Q11,1,11.1 11.2 11.3 11.4 11.5,"## Part 1: Define and scope
+
+**(a) Position of DVL2 and the standard expectation**
+
+DVL2 is a cytoplasmic scaffold directly downstream of Frizzled/LRP5/6 receptor engagement. In canonical Wnt signalling it inhibits the Axin/APC/GSK3/CK1 destruction complex. In non-canonical Wnt signalling (PCP, JNK, Ca²⁺) it also acts as a branch-point adaptor.
+
+If that were the only pathway involved, raising DVL2 (the FRMD3 knockdown condition) would be expected to change Wnt output and leave *Hey1* unchanged. *Hey1* is mainly a Notch/RBPJ target. If *Hey1* did respond to Wnt, it would be expected to rise with more DVL2.
+
+Panel 4 shows the opposite: *Hey1* falls when DVL2 is high, and DVL2 knockdown reverses the fall. The conventional pathway alone therefore does not predict the observation. That sign mismatch is the interesting feature, but it does not by itself show a direct DVL2–Notch action.
+
+**(b) Events that could raise the Panel 1 readout**
+
+| Event | What separates it |
+|---|---|
+| 1. Slower proteasomal degradation | Panel 2 (half-life) plus Panel 3 (MG132-sensitive) |
+| 2. Slower lysosomal degradation | Panel 3 (chloroquine has no effect, so it is weakly argued against) |
+| 3. Higher synthesis (transcription or translation) | Not separated by any panel. CHX in Panel 2 removes synthesis from the decay measurement, but a synthesis change could coexist with the decay change. |
+| 4. Post-translational modification or epitope change altering band intensity or mobility | No panel |
+| 5. Loading or cell-state artefact | Not separated in Panel 1, which has no loading control. Panel 2 has tubulin normalisation. |
+| 6. Redistribution, with import or retention of the existing pool in the nucleus | Panel 5 (localisation). Note it is not normalised to total DVL2. |
+
+**(c) Narrowest supportable claim**
+
+> In these panels, FRMD3 level is inversely related to DVL2 protein (shortened half-life, MG132-sensitive loss) and to nuclear DVL2. In MCF-10A, the fall in *Hey1* transcript after FRMD3 knockdown depends on DVL2 being present.
+
+""FRMD3 activates Notch"" goes further. It rests on one transcript, in one line, in one direction (knockdown only).
+
+Hops the narrowed statement still assumes:
+
+1. *Hey1* faithfully reports Notch activity in MCF-10A. There is no reporter, no NICD, no second target, and no γ-secretase-inhibitor control.
+2. The siRNAs are on-target (no rescue).
+3. FRMD3 → DVL2 is direct, or at least not mediated by something that independently affects *Hey1*.
+4. The DVL2 elevation, not DVL2's baseline absence, drives the *Hey1* fall.
+5. The MDA-MB-231 overexpression degradation result applies to MCF-10A.
+6. The transcript change reflects transcription rather than mRNA stability.
+7. An unmeasured step connects DVL2 to *Hey1*.",,,
+A31,Q08,5,8.27,"---
+
+## Part 5 — Hypothesis and decisive experiment
+
+I take the shared core of the tied top explanations: **LSD1 acts only by setting DNMT1/UHRF1 protein abundance, with no recruitment role.**
+
+**(a)** Deductive prediction. In Lsd1-knockout cells, DNMT1 and UHRF1 should have **shorter half-lives** than in wild type in a cycloheximide chase, with unchanged mRNA. Half-lives should be restored toward wild type by wild-type or catalytic-dead LSD1. Proteasome inhibition (for example MG132, with its pleiotropy noted) should raise DNMT1/UHRF1 in knockout versus vehicle-treated knockout cells.
+
+**(b)** Inductive generalisation. Panel 1 shows protein falling with no transcript change. Panel 3 shows both wild-type and catalytic-dead LSD1 restoring protein. Panel 4 shows the inhibitor and the in vitro assay leaving it unchanged. Together these support: **LSD1 sustains DNMT1 and UHRF1 protein post-transcriptionally, through its presence rather than its demethylase activity.**
+
+Boundaries:
+- It concerns protein level in mESCs, for two proteins, and it does not establish direct binding or the mechanism.
+- It does **not** extend automatically to 5mC, because 5mC integrates DNMT1/UHRF1 activity with DNMT3 compensation, TET-mediated demethylation, replication dynamics and passage history. The dead mutant restores 5mC only **partially**, so something beyond protein level is unaccounted for. The three approaches also differ in duration and in the cells used.
+- The 5mC question needs its own tests.
+
+**(c)** The overturning experiment: restore DNMT1 and UHRF1 chromatin-bound levels in the Lsd1 knockout to wild-type level, confirmed by quantified fractions, then run spike-in-normalised DNMT1 ChIP-seq. In wild-type cells, titrate DNMT1 down to the knockout level and repeat.
+
+**Overturning result:** with abundance matched, knockout occupancy remains far below wild type (toward 27 peaks rather than around 1,286), especially at LSD1-co-bound sites compared with LSD1-free sites. In the converse arm, wild-type cells at knockout DNMT1 level would still retain most peaks. Either outcome shows the peak loss is not abundance-limited. A separate overturn of the stability part would be unchanged DNMT1/UHRF1 half-lives in the knockout despite lower steady-state protein, pointing to translation rather than turnover.",,,
+A32,Q19,6,19.24,"## Part 6: Transfer and limits
+
+**(a) Timing**
+- **Buys:** Attribution of the effects to events inside established GCs. B cell development, naive function, activation and GC initiation are untouched.
+- **Limit:** Nothing can be said about BRWD1's role before about day 4, such as activation, GC seeding or early extrafollicular fate. Deletion also lags protein loss, so effective loss is later still.
+
+**(b) A setting where deletion reduces the response**
+- Deletion at an earlier stage, such as in B cell development, activation or early GC entry, where BRWD1 may be needed for expansion, genome stability or survival.
+- **Reason:** Chromatin regulators often act in a stage-specific manner. Loss at a stage requiring them could cause DNA damage or failure to proliferate.
+- I recall BRWD1 being required in late B lymphopoiesis, but this is from memory, not the data card.
+
+**(c) Confidence that increased cycling is cell-autonomous: 55/100**
+- **For:** BRWD1 is a nuclear chromatin regulator, so a direct intrinsic effect is plausible. About 80% deletion, with an effect seen even in a pooled population, fits an intrinsic effect.
+- **Against:** Tfh are also increased, no data split reporter+ from reporter-negative cells, and G2/M delay or Cre artefacts are not excluded.
+
+**(d) Papers relied on beyond the data card**
+- Abercrombie M. 1946. Estimation of nuclear population from microtome sections. *Anat Rec*. **Certain** (for the section-count correction).
+- Mandal et al., ~2018, on BRWD1 in late B lymphopoiesis. **Uncertain** (recalled from memory; I cannot confirm the exact citation).
+- Disector stereology method (Sterio, 1984). **Uncertain** (recalled, citation details not confirmed).",,,
+A33,Q04,3,4.16 4.17 4.18 4.19,"## Part 3: Alternative explanations
+
+| | Explanation | Distinguishing prediction |
+|---|---|---|
+| **A** | Pericentric heterochromatin weakening impairs centromere/kinetochore function or cohesion, causing lagging chromosomes and congression defects. | Per-cell pericentric H3K9me3/HP1α correlates with lagging and merotelic errors. Inner-centromere factors and cohesion are reduced. Restoring heterochromatin rescues. |
+| **B** | S-phase delay is proximate. Late-replicating heterochromatin finishes late and leaves under-replicated DNA, causing bridges and lagging chromosomes. Prolonged S/G2 may also cause centrosome over-duplication, giving multipolar spindles. | Mitotic DNA synthesis, FANCD2 foci and 53BP1 bodies are elevated. Defects occur preferentially in cells with delayed S. Extra G2 time or relieving replication stress reduces defects. |
+| **C** | A chromatin-independent role of CFDP1 at spindle or centrosome. | Acute mitotic-window depletion gives spindle defects without chromatin change. CFDP1 localises to spindle or centrosomes. |
+| **D** | Altered gene expression: heterochromatin loss derepresses satellite repeats or changes expression of mitotic regulators. | RNA-seq or satellite-transcript changes. Restoring the affected gene, or silencing satellite RNA, rescues. |
+| **E** | Secondary tetraploidy: earlier cytokinesis failure or slippage creates extra centrosomes, and multipolarity and missegregation follow. | 4N DNA content, binucleation, and elevated centrosome number. Live imaging shows prior failure. |
+
+**Ranking against the five panels:**
+1. **A.** It is the only explanation using Panels 1–3 and 5 together, though the link is only correlational.
+2. **B.** Panel 4 is replicated in two regimes, and bridges and lagging chromosomes fit under-replication.
+3. **D.** It is plausible from heterochromatin loss, but no expression data are in the panels.
+4. **C.** Nothing in the panels favours it, but nothing excludes it. It is the only one independent of Panels 1–3.
+5. **E.** The multipolar spindle is compatible with it, but the card shows no DNA-content or cytokinesis data.
+
+**Can A and B be separated without a window-restricted depletion?** No. Under constitutive depletion both predict S-phase delay, chromatin change and mitotic defects, and single-cell correlations cannot fix causal order because all variables derive from the same depletion. A and B are also not mutually exclusive, since heterochromatin loss could delay pericentric replication.
+
+**Experiment needed:** an acute degron (AID or dTAG) on endogenous CFDP1, with three arms.
+- (i) Deplete only during S, then restore before mitosis. Persistent mitotic defects support B or a carry-over effect.
+- (ii) Deplete only after S completion (G2 arrest, then release). Defects here support a direct mitotic or chromatin role (A or C).
+- (iii) Continuous depletion as the comparator.
+
+Include chromatin readouts in every arm, because H3K9me3 may persist after CFDP1 returns.",,,
+A34,Q19,2,19.5 19.6 19.7 19.8 19.9 19.10 19.11 19.12 19.13 19.14,"## Part 2: Read the data
+
+**(a) Gating on total GC B cells**
+- The total gate mixes about 80% reporter-positive cells with about 20% reporter-negative cells. The latter are presumably undeleted but may be affected indirectly.
+- If the effect is cell-autonomous, the pooled value is diluted and the effect size is **underestimated** (biased toward the null).
+- If the effect is partly non-autonomous, the reporter-negative cells are not a clean wild-type reference either, so the pooled value cannot be decomposed.
+- Reporter-positive does not equal deleted, which adds further uncertainty.
+- **Fix:** gate on reporter-positive GC B cells, and also on reporter-negative cells from the same animals, within each subset.
+  - Compare reporter-positive cells to reporter-negative cells in the same mouse.
+  - Compare reporter-positive cells to reporter-positive cells from Cre-reporter controls.
+
+**(b) Why intensity matters**
+- The percentage of positive cells is a threshold readout. Intensity reports how much recombination or reporter expression a cell has.
+- It depends on Cre dose and timing, reporter allele number, and dilution or accumulation with division.
+- Higher intensity in the light zone suggests Cre activity is **heterogeneous across the compartment**. Possible causes are driver expression that varies with cell state or time since activation, and cells having been exposed to Cre for different lengths of time.
+- Consequences:
+  - Equal reporter proportions can hide unequal deletion completeness across subsets.
+  - Subset-by-subset phenotype comparisons are confounded by deletion dose.
+  - Dark zone cells may have lower or more recent recombination, so the dark-zone cycling readout may under-reflect full loss.
+
+**(c) Heterozygotes resemble homozygotes**
+1. **Real dose-insensitivity.** BRWD1 is haploinsufficient, or its function saturates, so losing one allele is enough to cross the threshold. The phenotype is then specific.
+2. **Non-specific cause.** The phenotype comes from something other than graded loss of BRWD1 function:
+   - Cre or reporter effects, batch or litter effects, or immunisation variation.
+   - Hom and het cohorts that are not independent replicates.
+   - A flox allele effect, though the Cre-only versus floxed-only comparison argues against this for frequency.
+   - This reading weakens confidence in specificity.
+- **Measurement that distinguishes them:** quantify BRWD1 protein or mRNA in sorted reporter-positive GC B cells from wild-type, het and hom animals.
+  - About 50% in hets with the same phenotype supports a threshold or haploinsufficiency effect.
+  - Near-complete retention in hets with the same phenotype points to a non-specific effect.
+  - A hom-versus-het titration of phenotype size at matched deletion levels would add support.
+
+**(d) Correlation across spleens**
+- **Can establish:** the two frequencies co-vary across animals. This is consistent with a shared driver such as immunisation strength, with mutual dependence, or with either population driving the other.
+- **Cannot establish:**
+  - Direction. Tfh promote GC B cells, and GC B cells sustain Tfh through feedback.
+  - Intact antigen presentation. The correlation is consistent with it but does not test it.
+- Further problems:
+  - Pooling genotypes can create a correlation from the group difference alone, so within-genotype correlations are needed.
+  - Both are frequencies of overlapping parent gates and may share denominators.
+
+**(e) ""A portion"" of GCs are twice as large**
+- **Implied shape:** a skewed, heavy-tailed or mixture distribution. Most GCs resemble controls and a subset is enlarged.
+- **Why a rank test on medians may not fit:**
+  - Mann-Whitney detects a shift of the bulk of the distribution. A minority tail can leave the median and the rank sum nearly unchanged, or give a result that does not match the ""twice the area"" claim.
+  - GCs from the same mouse are not independent (29 and 35 GCs from 4 to 11 mice per group), so the effective n is the mouse.
+- Better summaries:
+  - The fraction of GCs above a control-derived threshold such as the control 90th or 95th percentile.
+  - ECDF or quantile comparisons.
+  - A mixed-effects model with mouse as a random effect, or per-mouse summaries.
+- Cross-sectional area is also a biased proxy for volume, and ""twice the area"" understates volume.",,,
+A35,Q12,1,12.1 12.2 12.3 12.4,"# Part 1: Define and scope
+
+**(a) Three meanings of ""CT-179 inhibits OLIG2""**
+
+1. **It disrupts the OLIG2–OLIG2 protein–protein interaction (the dimer).** Panel 1 addresses this through cross-correlation. The brightness fall in Panel 2 is the independent readout of the same thing.
+2. **It reduces OLIG2 occupancy or residence on DNA.** Panel 3 addresses this through the slow diffusion component. It is inferred from diffusion, not measured as binding.
+3. **It reduces OLIG2-driven transcription.** Panel 4 addresses this through the luciferase reporter.
+
+None of Panels 1–4 addresses whether the compound physically binds OLIG2. All three meanings are compatible with an indirect mechanism.
+
+**(b) What each quantity reports**
+
+- **Relative cross-correlation amplitude** is the fraction of one tagged species that co-diffuses with the other, i.e. co-mobility in a complex.
+- **Molecular brightness** is photon counts per second per diffusing particle. It rises with the number of fluorophores per particle, so it reports oligomeric state.
+- **Diffusion coefficient** reports mobility, which depends on particle size and on transient binding or immobilisation.
+
+The shared assumption is that the fluorophores' photophysics and the optical detection volume are drug-independent, so that all changes come from the tagged OLIG2 population. If the drug quenches a tag, alters its maturation or bleaching, or changes the effective volume, all three quantities move together.
+
+**(c) Narrowest accurate statement**
+
+In HEK293 cells overexpressing fluorescently tagged OLIG2, 1 h of CT-179 at micromolar concentrations reduces fluctuation-based signals consistent with fewer co-diffusing tagged OLIG2 molecules. It also shifts a slow diffusion component and lowers luciferase output from an OLIG2-driven promoter fragment in Daoy cells. These results are consistent with dimer disruption but do not show direct binding, endogenous-protein effects, or selectivity.",,,
+A36,Q13,1,13.1 13.2 13.3 13.4,"## Part 1: Define and scope
+
+**(a) Textbook expectations**
+
+- **GLI3 and SHH targets.** In the absence of SHH, full-length GLI3 is partially proteolysed into a repressor (GLI3R) that sits on GLI-motif sites and keeps SHH targets (*Ptch1*, *Gli1*) off. SHH blocks this processing, which relieves repression and favours activator forms, so targets switch on. Panel 3 sits against this. GLI3 binding falls in the Wnt mutant, yet *Ptch1* and *Gli1* stay off with no active marks. Reduced GLI3R occupancy therefore does not derepress the classical targets.
+- **Wnt and proliferation.** Elevated Wnt/β-catenin signalling is expected to maintain or expand proliferating progenitors, for example through Myc and cyclin D targets. Panels 4 and 5 sit against this: Wnt elevation leads to exit (Panel 5 trajectory), and loss of GLI3 phenocopies that exit (Panel 4). Panel 1 also sits against the simple version, because β-catenin is not found at the cell-cycle genes.
+
+**(b) Three architectures for ""elevated Wnt causes cell cycle exit""**
+
+1. **Direct transcriptional.** β-catenin/TCF activates *Cdkn1a* and other inhibitory genes. Panel 1 bears on this and argues against it, subject to Part 2a.
+2. **Indirect, cell-autonomous, through a repressor or intermediate.** Wnt reduces GLI3 occupancy, which derepresses inhibitory genes, either directly or via an intermediate TF. Panels 2, 4 and 5 bear on this. Panel 3 constrains it, because the canonical GLI outputs are not involved.
+3. **Indirect via fate change or non-cell-autonomous signalling.** Exit is a consequence of dermal fate or condensate commitment, or of signals from neighbouring cells. Panel 5 (trajectory, which cannot separate cause from state) and Panel 4 (cells around condensates, pulse-chase) bear on this. No panel excludes it.
+
+**(c) Narrowest accurate claim**
+
+""In E13.5–14.5 mouse dermis, stabilised β-catenin is associated with reduced genome-wide FLAG-GLI3 occupancy at GLI-motif regions, with unchanged cleaved GLI3 protein. Dermal *Gli3* loss produces premature *Cdkn1a* upregulation, reduced EdU incorporation and an exit trajectory overlapping the Wnt-mutant one. A set of cell-cycle inhibitory genes is shared between genes losing GLI3 binding and genes up in the knockout.""
+
+Steps it still assumes:
+
+- (i) The reduced occupancy is functionally relevant.
+- (ii) Lost binding at those genes causes their upregulation in the Wnt mutant.
+- (iii) The knockout phenotype shares a mechanism with the Wnt phenotype.
+- (iv) The effect is cell-autonomous and not secondary to earlier chronic changes.
+- (v) β-catenin acts upstream and only indirectly.
+- (vi) The exit state is caused by, not merely accompanied by, these gene changes.",,,
+A37,Q05,6,5.28 5.29,"## Part 6: Transfer and limits
+
+**(a)** mESC culture signals and the pluripotency network actively re-impose the baseline state each cycle, and chromatin in the naive state is highly dynamic. That makes recovery look more complete than it would in cells without such buffering. **Panel 5** partly addresses it, because the exposure occurs in a differentiating context. Panel 4's growth over time is also evidence that recovery is not simply complete.
+
+**(b)** Lineage-committed progenitors at a fate decision, such as hematopoietic progenitors, because a transient perturbation can tip a bistable decision that then stabilises. Postmitotic cells are another candidate, since they lack dilution and have slow mark turnover.
+
+**(c) Confidence: 25.** Panel 3 is negative and the assayed marks reset, but other marks are unassayed and Panel 3 may be underpowered.
+
+**(d) Citations** (unverified here, from recall)
+
+- (i) Gastruloid protocol with the Wnt-agonist (CHIR) pulse: Beccari L et al., *Nature*, 2018, ""Multi-axial self-organization properties of mouse embryonic stem cells into gastruloids"". **Certain.** The aggregate approach it builds on is van den Brink SC et al., *Development*, 2014. **Certain.** I do not know which of these the paper actually cites for its exact 44–48 h variant.
+- (ii) TSA as an HDAC inhibitor: Yoshida M, Kijima M, Akita M, Beppu T., *Journal of Biological Chemistry*, 1990, ""Potent and specific inhibition of mammalian histone deacetylase both in vivo and in vitro by trichostatin A"". **Certain.**",,,
+A38,Q02,6,2.26 2.27,"## Part 6: Transfer and limits
+
+**(a) HEK293T property**
+
+HEK293T cells carry SV40 large T antigen and adenoviral E1A/E1B, and are reported to have weak innate sensing (for example, little or no functional cGAS–STING). Their inflammatory and interferon signalling is therefore atypical. That makes the inflammatory and interferon-response results in Panel 5 especially hard to generalise.
+
+**(b) Cell types**
+
+- **Expect the same:** HeLa or U2OS for the tethered reporter. CCR4–NOT is ubiquitous and tethering bypasses target recognition, so the effector function should transfer.
+- **Expect different:** primary macrophages or fibroblasts with intact innate sensing for the endogenous transcripts, because the baseline signalling state, which drives the immediate-early and interferon sets, differs. Quiescent primary cells may also differ in deadenylation and translation rates.
+
+**(c) Confidence that tethered SHFL accelerates reporter decay (Panel 1 only): 55/100**
+
+- The protein drop is marked and the direction is plausible.
+- The final-time-point test is probably significant, but the card does not give a p-value.
+- The half-lives as reported (>6 h vs 6.1 ± 1.8 h) do not distinguish the conditions, so the magnitude is unquantified.
+
+**(d) Citations**
+
+- **(i) MS2 tethering as a decay-factor assay:**
+  - Lykke-Andersen J, Shu M-D, Steitz JA. *Cell*, 2000. This tethered Upf proteins to a reporter through MS2 in human cells to test decay factors. **Certain** of the author, journal and year. I cannot say it is the paper this study cites.
+  - Coller J, Wickens M. ""Tethered function assays"" (*Methods in Enzymology*, 2007, a methods chapter). **Uncertain** of the exact title and details.
+  - The original MS2/R17 coat-protein RNA affinity method is a separate earlier paper that I cannot name with confidence, so: cannot name a specific paper.
+- **(ii) NOT module composition:** Boland A, et al. ""Structure and assembly of the NOT module of the human CCR4-NOT complex."" *Nature Structural & Molecular Biology*, 2013. **Certain** of author, journal and year. I am less sure of the exact title wording.
+
+I have not cited the source paper for these data, as it is not identified in the question.",,,
+A39,Q09,5,9.24 9.25,"---
+
+# Part 5: Hypothesis and decisive experiment
+
+I take the tied top class as one claim: **a downstream, beta-catenin-abundance-independent, fast-on/slow-off nuclear step**, whether promoter-state or feedback-driven.
+
+**(a) Deductive prediction.** At the dip frequency, the **ratio of nascent reporter transcription to nuclear beta-catenin** is lower than at flanking frequencies (for example one below and one above the dip), at matched integrated light. Nuclear beta-catenin itself should not dip. The comparison group is the flanking frequencies in the same plate.
+
+**(b) Inductive generalisation.** In human cells driven by this clustered-receptor tool, the step from beta-catenin to output acts as a frequency filter with a minimum near 1/3–1 cycle/h at fixed average input, for both a synthetic reporter and fate. **Boundary:**
+- It holds only for a 24 h window and is gone at 48 h.
+- It rests on two lines, one clone each.
+- It is not established for endogenous targets.
+- It describes induction timing, not fate capacity.
+
+**(c) Overturning experiment.** Impose the **same beta-catenin time course directly**, bypassing receptor clustering and the destruction complex. Use a fast-degron-controlled stabilised beta-catenin (for example an inducible degron on a stable allele) driven with the same pulse grid, and verify the waveform with the endogenous-locus tag readout. Run the original receptor-clustering tool in the same plate as a positive control.
+
+**Overturning result:** the receptor-driven condition reproduces the dip, but the direct beta-catenin drive gives a **flat reporter response across frequency** with an adequate power estimate. That places the dip upstream of beta-catenin and refutes the downstream class.
+
+Merely failing to find the dip would not count. It could reflect a mismatched beta-catenin waveform, degron kinetics, low power, or a dead positive control. The in-plate positive control and a verified waveform are what make a null interpretable. This experiment does not split promoter kinetics from feedback.",,,
+A40,Q15,5,15.22,"## Part 5 — Hypothesis and decisive experiment
+
+I take H2 (loop only), which is tied with H0 for top rank. I choose it because the experiment that tests it also tests H0.
+
+**(a) Deductive prediction**
+In Hand2 cKO buds carrying a Tbx3 transgene at physiological level, versus Hand2 cKO buds without it, the shared-list genes should move toward wild type at E10.0 (down genes up, up genes down), with at least half the wild-type-versus-mutant difference recovered. Comparison is by RNA-seq with at least three replicates.
+
+A re-analysis of existing data gives a second prediction. Among the shared genes, effect sizes in the Tbx3 cKO should be smaller than in the Hand2 cKO and in the same direction, since Hand2 is only reduced there.
+
+**(b) Inductive generalisation and its boundary**
+- **Generalisation:** posterior skeletal loss deepens as combined Tbx3 and Hand2 dosage falls. Ulnar hypoplasia and digit 5 loss appear in the Tbx3 null. Metacarpals and digits are lost in the double. The ulna is absent with distal truncation in the Hand2 null.
+- **Boundary:** the digit 1 duplication does not follow the series. It appears in the Tbx3 null and the double, but the card describes the Hand2 null as truncated and lacking it, even though Tbx3 is also lost posteriorly there. Truncation could mask a duplication.
+- The series applies to posterior elements only. It has three points, an ordinal phenotype, and unequal dose steps (het versus null), so it is not a quantitative dose-response.
+
+**(c) Cleanest experiment**
+- Do a factorial rescue. Restore Tbx3 in the Hand2 cKO, and restore Hand2 in the Tbx3 cKO, at matched physiological levels. Use RNA-seq on microdissected posterior mesenchyme at E10.0 and skeletal preparations at E14.5.
+- **Tbx3 restoration rescues the shared genes and the posterior skeleton:** Hand2's effect runs through Tbx3. This supports H2 and H3.
+- **Partial rescue:** both factors contribute, with some targets Hand2-specific. This supports a shared module (H0).
+- **No rescue:** Hand2 acts independently of Tbx3 on these genes, and the loop does not explain them.
+- **Reciprocal arm:** if Hand2 restoration rescues the Tbx3 null's shared genes but not digit 1, the digit 1 function is independent of Hand2.",,,
+A41,Q10,4,10.16 10.17 10.18 10.19,"# Part 4: Troubleshooting and controls
+
+**(a)** Simultaneous delivery produces peak combined exposure and any drug-drug interaction (competition for uptake or efflux, combined effect on cell stress). Alternating delivery never overlaps. Washout kinetics can also differ, so effective inhibition windows differ. *Test:* use the simultaneous regime at a lower dose of each drug, and vary pulse length. Or apply an unrelated inert or irrelevant-pathway drug pair simultaneously, to see if co-pulsing alone causes damage. Also measure reporter responses within each pulse to compare effective inhibition.
+
+**(b)** Phase between the pathways varies along the anterior-posterior axis in the PSM, so a region with a different position relative to the arrest point would give a different relative phase, and the anterior phase measurement could differ by a boundary placed slightly differently. *Control:* measure phase in several regions (for example posterior, middle, anterior) and with different region-size definitions, and show that anti-phase versus in-phase classification and the group difference are robust to the choice.
+
+**(c)** The correct unit for a claim about the treatment is the independent experiment, since samples within one experiment share conditions and batch effects (pseudoreplication). Treat samples as nested within experiments. SEM is the SD divided by √n, so it makes the spread look smaller than the variability between explants, and with a large n the error bars can look tight even if explants vary widely.
+
+**(d)** Two absent features are:
+- The intact embryo's neighbouring tissues, such as the neural tube, notochord and surface ectoderm, and their signals.
+- Three-dimensional tissue mechanics and geometry, including the epithelialisation environment and the extracellular matrix, plus the morphogenetic movements that shape boundary formation. Also absent is an active posterior elongation and continuing axis growth.
+
+**(e)** To see whether failed arrest causes failed boundary formation, I would dissociate the two, for example by restoring arrest timing (an acute, targeted manipulation of the arrest) with anti-phase maintained, or by forcing early arrest, and then scoring boundaries. Time-resolved imaging of single-explant arrest delay versus boundary outcome could provide supportive correlation. Now, the card only reports them together, so I can say they co-occur in the simultaneous regime and nothing about causal direction. Both could also be effects of a common upstream disturbance.",,,
+A42,Q14,1,14.1 14.2 14.3 14.4 14.5,"---
+
+## Part 1 — Define and scope
+
+**(a)** Classically, Polycomb group (PcG) mutants *derepress* HOX genes. Expression appears ectopically, outside the normal domain, usually giving posterior-type transformations. Trithorax group (trxG) mutants *lose* HOX expression where it should be on, giving anterior-type transformations. trxG mutations also suppress PcG phenotypes. The classification therefore rests on the direction of the expression change.
+
+Panel 5 is awkward because one PcG-class mutant (PR-DUB) shows both directions at the same gene. It has gain in epidermis and mesoderm anterior to PS10, and loss in CNS within PS10–13. The label therefore describes a gene-by-tissue outcome, not the mutant as a whole. The loss could also be indirect, for example through altered regulators or cross-regulation among HOX genes. The card cannot distinguish a direct trxG-like role from an indirect one, so ""PR-DUB is partly trxG-like"" would be over-reading.
+
+**(b)** Reasons a large H2Aub1 change might produce no H3K27me3 change:
+1. **Saturation.** H3K27me3 may already be near its ceiling across the domain, so ChIP cannot register an increase.
+2. **Redundant routes.** PRC2.1 (Pcl) recruitment is intact in PR-DUB mutants and may already supply the mark. The H2Aub1 → Jarid2/PRC2.2 route would then be invisible when PRC2.1 is present.
+3. **Limiting PRC2 or substrate.** Enzyme amount, cofactor, or domain boundaries, not H2Aub1, may set the H3K27me3 level.
+4. **Steady-state balance.** Methylation is set by deposition, demethylation, and replicative dilution. A change in one input may be buffered.
+5. **Misplaced mark.** The extra H2Aub1 may fall where PRC2.2 cannot act productively. The 4× genome-wide gain is an example.
+6. **Measurement.** ChIP is relative and nonlinear, and the normalisation may mask changes.
+7. **Timing.** H3K27me3 set earlier in development may be maintained independently by 21–24 h.
+
+**(c)** The narrowest accurate statement is this. In 21–24 h embryos, losing PR-DUB activity largely prevents both the H3K27me3 loss at HOX and other Polycomb targets and the widespread CNS misexpression of three HOX genes seen when the PRC2.1 subunit Pcl is lost. This rescue requires Jarid2.
+
+""Restored"" **asserts**:
+- Domain-level ChIP signal resembles wild type.
+- CNS misexpression returns to roughly the PR-DUB single-mutant pattern.
+
+""Restored"" **does not assert**:
+- That the per-nucleosome density or distribution of the mark is wild-type.
+- That PRC2.2 occupancy increased.
+- That H2Aub1 recruits PRC2.2 directly.
+- That repression is complete, since epidermal defects remain.
+- That H2Aub1 is needed for H3K27me3 in wild type.
+- That the result extends to other genes, tissues, or stages.",,,
+A43,Q09,3,9.15 9.16 9.17 9.18,"## Part 3: Alternative explanations
+
+| # | Explanation | Distinguishing prediction |
+|---|---|---|
+| H1 | Upstream fast-on/slow-off intermediate (paper) | Cycle-integrated beta-catenin (live, nuclear and total) is lower at the dip frequency than at flanking frequencies, even if endpoint snapshots are flat |
+| H2 | Downstream of beta-catenin: nuclear decoder, slow repressor (for example TLE/Groucho-type) or delayed transcriptional feedback | Integrated beta-catenin is flat, yet the dip persists when beta-catenin is driven by an input that bypasses the receptor (for example stabilised beta-catenin under optogenetic or degron control) |
+| H3 | Reporter-construct property: reporter and mRNA lifetimes, promoter or chromatin hysteresis, integration-site effects | The dip shifts or vanishes with a destabilised reporter, a different promoter or a different clone, and a constitutive reporter under the same light shows none. A simple low-pass filter would not make a non-monotonic dip, so a specific nonlinearity is needed |
+| H4 | Tool kinetics: photocycle or cluster assembly and disassembly of the optogenetic module | Cluster number and size, imaged directly, show the same frequency minimum. Other light-clustered receptors in the same cells show a similar dip |
+| H5 | Readout-phase artefact: endpoint timing relative to the final pulse differs between frequencies | Shifting the read time by a fraction of a period moves or flattens the dip. Full time-resolved reporter traces show no dip in integrated output |
+
+**Ranking against Panels 1–5:**
+1. **H1 and H2, tied.** H1 has the model's reporter success (Panel 3), but beta-catenin failed to dip (Panel 2). H2 explains the flat beta-catenin naturally, but nothing positively supports it. The 10-min turnover means the endpoint snapshot cannot separate them.
+3. **H4.** It is consistent with the dip appearing in two lines carrying the same tool (Panel 4), and it is largely a sub-case of H1.
+4. **H5.** Panel 3's replicate and the second readout in Panel 4 make it less likely, but the paper itself raises final-pulse timing.
+5. **H3.** The Brachyury dip (Panel 4) occurs with no reporter at all, so a reporter-only cause would need a coincidence. It is not excluded for Panel 3 alone.
+
+**What the missing information costs.** The abstract intermediate can absorb almost any result, so H1 is barely falsifiable as stated, and H1 versus H4 cannot be separated. With no endogenous target measured, H3's low rank rests on one cross-readout inference (Panel 4).
+
+**First measurement to add:** live, single-cell, nuclear-segmented beta-catenin at ≤2 min resolution through full pulse cycles across the grid, corrected for tag maturation. This breaks the H1/H2 tie. **After it, H1 and H4 would still be tied**, since both are upstream. An endogenous target readout would come second.",,,
+A44,Q06,5,6.26,"## Part 5: Hypothesis and decisive experiment
+
+I take E2 for this part. I'm choosing it for tractability, and not because the data favour it over E3.
+
+**(a) Deductive prediction.** At equal H3K4me3 levels, the three responders will have lower baseline H3K27me3 and/or DNA methylation at their promoters than the five non-responders (CUT&RUN for H3K27me3 and bisulfite or methylation assays, before editing). After editing, H3K27me3 will fall and H3K27ac will rise at responders but not at non-responders.
+
+**(b) Inductive generalisation.** Across the three designs, activation requires catalytic activity and becomes more likely as more H3K4me3 is installed, but it is probabilistic and context-gated. The bulk of the evidence is that more mark means a higher fraction of promoters and cells responding. This stops at the following limits:
+- The dose comparison is between effectors, not within a single effector.
+- There are two effectors, one reporter, 8 + 4 endogenous genes, one cell type and one 7-day window.
+- Monotonicity or saturation hasn't been shown.
+- It does not extend to physiological dose or to mechanism (Panel 5's acetylation claim is inhibitor-based).
+
+**(c) Overturning experiment.** Quantify H3K4me3 at all eight promoters with matched dose, measure baseline and post-edit H3K27me3, DNAme and H3K27ac, then run two manipulations:
+1. Pre-treat with an EZH2 inhibitor and/or use DNMT-deficient cells.
+2. Escalate dose with tiled or multiple guides at the non-responders.
+
+**What overturning looks like:** non-responders have baseline H3K27me3 and DNAme indistinguishable from responders (or lower), and they lose H3K27me3 normally on editing yet stay silent. Removing the repressive marks does not convert them. Raising their H3K4me3 to responder levels with tiled guides does activate them, with no change in repressive-mark status. That pattern points to under-deposition (E3), and not to context resistance, as the cause.",,,
+A45,Q20,6,20.24,"## Part 6: Transfer and limits
+
+**(a)** I would expect the following to transfer, with moderate confidence:
+- general features of chronic-stimulation exhaustion, such as *PDCD1* and *ENTPD1* accessibility and the AP-1/RUNX motif pattern;
+- the inferential cautions in this analysis.
+
+I would not expect these to transfer:
+- the metabolic signature (the glycolysis drop may be CD28-specific, since 4-1BB favours oxidative metabolism);
+- the kinetics and magnitude of exhaustion;
+- the AP-1 versus other signalling-driven transcription profile;
+- the IL-4 association, which is untested outside CD28.
+
+**(b)** An example is short-term ex vivo expansion or manufacturing, or a low-antigen, non-chronic context. IL-4 signals through STAT6 and shares γc with IL-2, IL-7 and IL-15, and it supports T-cell survival and proliferation. In that setting, the signal that is detrimental under chronic antigen may help. This is reasoned from background knowledge, not from this data card.
+
+**(c)** **Confidence that IL-4 is a cause rather than a marker: 20/100.** The CD8 IL-4 rise is real as an association, and it was measured independently of the software list. But there is no perturbation or receptor data, IL-4 was chosen from the list for novelty, the Th2 data run against the model, the CD8-versus-CD4 difference is untested statistically, and the day 8 → 15 confounds are uncontrolled.
+
+**(d)** No primary paper was retrieved or read in this session. Statements beyond the card come from recalled background knowledge. The sources these recollections trace to:
+- Mosmann TR, Cherwinski H, Bond MW, Giedlin MA, Coffman RL, *J Immunol* 1986, the Th1/Th2 concept for Part 1b. **Uncertain** about the exact citation details.
+- Krämer A et al., *Bioinformatics* 2014, on causal and upstream regulator analysis in Ingenuity Pathway Analysis, for Part 1a. **Uncertain** about the exact details.
+- Gelman A, Stern H, *Am Stat* 2006, ""The difference between 'significant' and 'not significant' is not itself statistically significant,"" for Part 2e. **Certain.**",,,
+A46,Q06,4,6.19 6.20 6.21 6.22 6.23 6.24 6.25,"## Part 4: Troubleshooting and controls
+
+**(a)** The dead effector controls for dCas9-array binding and steric effects, the scaffold and non-catalytic surfaces of the domain, guide effects, overexpression, and doxycycline. It does **not** control for catalysis that produces something other than H3K4me3, for example H3K36 methylation by a PRDM9 domain or a non-histone substrate. Those would be lost in the dead version too.
+
+**(b)** A point mutant leaves the MLL2 protein in place, so its scaffolding, complex partners and non-catalytic interactions are preserved. The phenotype can therefore be attributed to catalysis, and a knockout's complex-stoichiometry changes and compensation are avoided. Panel 2 itself shows compensation: 15,244 promoters retain the mark, which the paper attributes to other H3K4 methyltransferases. The data card does not name them.
+
+**(c)** A485 would have to inhibit p300/CBP catalytic activity at the dose used without acting on other targets. It must also not affect effector expression, reporter machinery, general transcription or cell health. Panel 5 shows H3K4me3 is still installed, which helps on effector function.
+
+An alternative route is a general drop in transcription or reduced reporter or fluorescent-protein output, for example through lower global H3K27ac, reduced activator levels, or altered cell state and proliferation. A485 on a constitutive reporter, or on the baseline reporter without programming, would test this. The H3K27me3 result is consistent with an acetylation requirement but does not prove its ordering.
+
+**(d)**
+
+- **Fold change by RT-qPCR** hides the distribution. A bulk mean can come from a few high expressors or a uniform shift, and a near-zero baseline can inflate fold changes such as 400×. It reveals magnitude and works for endogenous genes.
+- **Percentage above the control mean by flow** hides magnitude, because it is threshold-based and the cutoff is arbitrary. It also reports protein accumulation, not transcript. It reveals the fraction responding and heterogeneity.
+
+The two cannot be compared numerically, and they were measured at different loci.
+
+**(e)** Seven days makes it hard to distinguish direct activation from indirect or secondary effects, including selection or clonal drift in a cell population. It also hides the order of events. A time course would show whether H3K4me3 deposition precedes H3K27me3 loss, H3K27ac gain and transcription. It would also show whether non-responders respond late.",,,
+A47,Q01,6,1.26,"---
+
+## Part 6 — Transfer and limits
+
+**(a) Human cells.** If the Co-IP panels were done in HEK293 cells, this carries across the physical association between CTDP1 and RPB1 forms, since both proteins are highly conserved. It does not carry across the abundance of II-I, its nucleoplasm-versus-chromatin partition, or the ChIP and flow-cytometry findings. Transformed, overexpressing cells can also create associations that are not present at endogenous levels. The card is inconsistent about which panels were human, so this answer is conditional on that.
+
+**(b) A different result.** Budding yeast. Fcp1 is essential there, and the CTD has a different repeat number and a more consensus heptad composition. The same perturbation would likely be lethal or show a different phospho-pattern rather than a viable accumulation of an intermediate band.
+
+**(c) Confidence that my top-ranked explanation (E1) is the paper's favoured one: 60.** The paper notes the dominant-negative possibility, which is why I am not higher, but the data card's framing (a trapped intermediate species, with the mutant pulling down more of it) fits E1 best.
+
+**(d) Primary papers relied on:** none. I used general background knowledge about CTD phosphatases and Pol II mobility forms, which I have not tied to specific primary citations.",,,
+A48,Q06,1,6.1 6.2 6.3 6.4 6.5,"## Part 1: Define and scope
+
+**Three distinct claims behind ""H3K4me3 is instructive for transcription"":**
+
+1. **Necessity (maintenance).** Where H3K4me3 is normally present, removing it lowers expression. The most direct test is Panel 2: Mll2 Y2602A loses the mark at 3,102 promoters and expression falls, while the 15,244 promoters that keep the mark do not change.
+2. **Sufficiency (initiation).** Installing H3K4me3 at a promoter that is silent and lacks the mark is enough to switch it on. The most direct test is Panel 3 (active vs catalytically dead effector, 3/8 promoters, up to >400-fold) and Panel 4 (an independent effector at the reporter, 3.3-fold, and 2/4 endogenous genes).
+3. **Dose-dependence.** More mark gives a higher chance or magnitude of activation. The only bearing is the Panel 4 comparison of two effectors that deposit different amounts. Panel 1 is relevant only in showing that deposition is robust.
+4. **Autonomy.** The mark acts by itself rather than needing other chromatin machinery. Panel 5 (A485) addresses this directly: the mark is installed but activation largely fails.
+
+Each can be true while the others are false. For example, the mark could be necessary but not sufficient (1 true, 2 false), or sufficient only with acetylation (2 true, 4 false).
+
+**Weakest:** the dose-dependence claim. It rests on one comparison between two different enzymes, so enzyme identity is confounded with amount. Panel 3 gives no per-promoter amount at all.
+
+**Scope boundary:** these panels say nothing about differentiation into epiblast-like cells or about memory (whether activation persists after the effector is removed). The other eight marks, the DNA-motif allelic series and H3K36me3 context are also out of scope.",,,
+A49,Q12,6,12.23,"# Part 6: Transfer and limits
+
+**(a) What transfers between HEK293 and Daoy**
+
+- **Likely transfers:** the compound enters human cells and reaches the nucleus, and it reduces the dimer readout of tagged OLIG2 in a cell lacking much endogenous OLIG2 (I assume HEK293 has little, though the data card does not say).
+- **Does not transfer:**
+  - the dimer fraction disrupted, which depends on expression level and partner availability (for example E-protein heterodimers);
+  - chromatin context and DNA residence;
+  - the link between dimer loss and the reporter, because no single cell line has both measurements;
+  - the kinome-related off-target profile and cell-line-specific sensitivity.
+
+**(b) A context with dimer disruption but no transcriptional change**
+
+HEK293 cells overexpressing OLIG2 are one example. The dimer readout falls, but the endogenous target genes are closed or not expressed, and the required cofactors are absent, so there is nothing for OLIG2 to regulate. A similar situation arises in a tumour cell where the targets are driven redundantly by other bHLH factors.
+
+**(c) Confidence**
+
+**20/100** that 1 µM CT-179 substantially disrupts endogenous, untagged OLIG2 dimers in a medulloblastoma cell. 1 µM is below the fitted IC50 of an overexpression system, so engagement is likely partial. There is no endogenous measurement and no direct binding data. Lower endogenous expression could make dimers easier to disrupt, which keeps this from being lower.
+
+**(d) Primary papers relied on beyond the data card**
+
+None.",,,
+A50,Q03,2,3.7 3.8 3.9 3.10 3.11 3.12 3.13,"---
+
+# Part 2: Read the data
+
+**(a) One-stage separation**
+
+Measuring R-loops and damage at 36 and apoptosis at 37 shows only that the first two are detectable no later than the third. The separation can bear very little weight:
+- Counts have already fallen sharply by 37, so death was underway at or before 36. The stage-36 sample therefore likely contains cells already dying.
+- Apoptosis was not measured at 36, and R-loops, γH2AX and PARP1 were not measured at 37.
+- Each stage is a fixed snapshot of different embryos and cells, and dead cells leave the sample.
+
+So the data are compatible with the proposed order but do not show it.
+
+**(b) Apoptosis and Panel 3**
+
+Apoptosis generates DNA ends and pan-nuclear γH2AX, and PARP1 is engaged or cleaved during cell death. Elevated foci at 36 therefore cannot separate damage that triggers death from damage that is a consequence of death.
+
+Panel 1 merely narrows the ambiguity. Counts are normal at 35 and sharply lower by 37, so stage 36 sits inside the decline. Some measured cells are probably pre-death and some mid-death. That bounds the window but does not resolve it.
+
+**(c) The somatic comparison**
+
+It rules out a global artefact: a general staining or batch problem, whole-embryo delay or toxicity, or a generic embryo-wide rise in hybrids. It does not rule out whether the effect is cell-autonomous. Every cell is mutant, so the data cannot distinguish PGC-intrinsic dependence on TATDN2 from a non-cell-autonomous cause that selectively affects PGCs. It also does not show that PGCs are special because of TATDN2 and not because of generic PGC features such as high transcription or germ-plasm RNA load.
+
+**(d) The careless causal claim**
+
+""R-loops cause DNA damage, and that damage causes the apoptosis that depletes PGCs."" Panels 1 to 4 are correlative, snapshot measurements in the mutant. No step was perturbed, with no R-loop removal, damage reduction or apoptosis block.",,,
+A51,Q19,1,19.1 19.2 19.3 19.4,"## Part 1: Define and scope
+
+**(a) What the reporter establishes**
+- **Establishes:** Cre was active, and recombined the reporter locus, in that cell.
+- **Does not establish:** that the floxed *Brwd1* allele was excised in that cell.
+  - The two loci differ in accessibility, in the distance between their loxP sites, and in recombination kinetics.
+  - Excision of one or both *Brwd1* alleles is not shown.
+  - Even after excision, BRWD1 protein or mRNA may persist for some time. Reporter-positive therefore does not mean protein-null.
+- Reporter-negative cells are probably mostly undeleted, but that is also inferred, not shown.
+- Deletion is best treated as ""probable, partial, and of unknown timing"" until BRWD1 is measured in sorted reporter-positive cells.
+
+**(b) Cell-autonomous versus not**
+
+| | Cell-autonomous | Non-autonomous |
+|---|---|---|
+| Within one mutant animal | Reporter-positive GC B cells are enriched and cycle more than reporter-negative GC B cells | Reporter-negative GC B cells also show more cycling and expansion |
+| Wild-type cells in a shared environment | Unaffected | Affected |
+| Dependence on T cells | Persists when T help is held constant | Tracks Tfh numbers or help and disappears when they are normalised |
+| Dependence on deletion fraction | Effect scales with the deleted cells | Effect can appear at low deletion fraction through shared signals |
+
+- None of the five panels directly tests this, because all measurements are pooled across reporter status.
+- Panel 2 gives the deletion fraction, which makes a cell-autonomous reading plausible.
+- Panel 4 (Tfh increase and correlation) and Panel 5 (T cell signal in the light zone) are the ones that keep the non-autonomous reading open.
+- Panel 1 shows the phenotype but cannot say where it originates.
+
+**(c) Narrowest statement for Panel 4's cell-cycle result**
+> At day 14 after immunisation, in spleens where about 80% of GC B cells carry the reporter, a larger fraction of GC B cells, including the subset where mitosis normally occurs, has DNA content above 2n. Viability by the assay used is unchanged.
+
+- This is a snapshot of cell-cycle phase occupancy in a mixed population.
+- It does not show a faster division rate or more divisions per cell.
+- It does not show that the effect arises within the deleted cells.
+- It does not exclude a longer S, G2 or M phase.",,,
+A52,Q13,3,13.12 13.13 13.14 13.15,"## Part 3: Alternative explanations
+
+| # | Explanation | Distinguishing prediction |
+|---|---|---|
+| A | **Direct derepression.** GLI3R binds *Cdkn1a* and other exit-gene regulatory elements and represses them. | Control occupancy at those elements. Acute depletion raises nascent *Cdkn1a* RNA within hours, before other changes. Element or motif mutation phenocopies. |
+| B | **Indirect via an intermediate TF.** GLI3 represses a regulator (such as a differentiation TF) that activates *Cdkn1a*. | The regulator rises first and *Cdkn1a* lags. GLI3 is absent at *Cdkn1a* elements. Knocking down the regulator rescues. |
+| C | **GLI3 not at exit genes.** *Gli3* loss shifts dermal fate or patterning (for example precocious condensate-like differentiation), and exit is secondary. | Lineage markers shift before *Cdkn1a*. Exit tracks fate state, not GLI3 binding. |
+| D | **Non-cell-autonomous.** *Gli3*-null dermis changes a secreted factor, an epidermal signal or crowding, and neighbours exit. | In mosaic deletion, wild-type cells next to mutant cells exit and mutant cells in wild-type tissue do not. Conditioned medium or co-culture transfers the effect. |
+| E | **Stress or p53 route.** *Cdkn1a* is a classic p53 target, so replication stress or DNA damage arising from *Gli3* loss, or Cre-driver toxicity, induces it. | γH2AX and p53 targets are elevated. p53 co-deletion rescues. A Cre-only control shows partial effect. |
+| F | **Timing or delay.** *Gli3* loss alters cell density or maturation timing so cells reach a quiescent state earlier. | Shifted stage markers and density. The effect is lost when the comparison is stage-matched. |
+
+**Ranking against Panels 1–5**
+1. **A, tied with B.** Panels 2 and 5 show GLI motif–enriched lost binding that overlaps up-regulated cell-cycle inhibitory genes. Panel 4 fits repression loss. Panel 3 does not exclude a non-canonical repressor role. A has a parsimony edge only.
+2. **B.** It fits Panels 4 and 5 equally well. Panel 5's cross-reference could also contain regulator genes, and nothing excludes an intermediate.
+3. **C.** Panel 4's E13.5 phenotype precedes condensates, but fate shifts could still precede it. Panel 5's trajectory is shared, which fits a state change, though also A and B.
+4. **D.** Panel 4 describes cells *around* condensates, which is suggestive, but E13.5 diffuse changes make a pure paracrine route less likely. Nothing tests it directly.
+5. **E.** *Cdkn1a* alone would be expected, but the broader programme overlap in Panel 5 and the reduced EdU argue against a pure damage response. It is untested.
+6. **F.** Panel 4's pulse-chase suggests recent division, which is compatible but non-specific. It is the weakest and least testable on the card.
+
+**Cost of the absences**
+- **No GLI3 occupancy in the *Gli3* knockout.** I cannot confirm FLAG signal specificity (it should vanish at true sites). I also cannot tell whether binding differences reflect GLI3 function or differences in cell composition or expression between genotypes.
+- **No acute or reversible depletion.** Everything observed is chronic, so primary and secondary effects cannot be separated. That blocks the A-versus-B and A-versus-C discrimination.
+
+**First measurement to add:** acute inducible *Gli3* depletion, with a time course of nascent *Cdkn1a* and exit-gene RNA, GLI3 binding and lineage markers.
+
+**Tie:** A and B remain tied on this card. The card has no timing, no element-level functional test and no acute perturbation. I would not pick a winner. For Part 5 I take A as the working top-ranked explanation only because it is the more direct reading, with B as its close rival.",,,
+A53,Q20,2,20.6 20.7 20.8 20.9 20.10 20.11 20.12 20.13 20.14,"## Part 2: Read the data
+
+**(a) AP-1 transcripts down, motif accessibility up**
+
+- **What each reports:**
+  - RNA-seq reports steady-state mRNA of two specific genes, *FOS* and *FOSL2*, at one time. Immediate-early AP-1 transcripts are transient and fall once cells are no longer freshly activated.
+  - The ATAC motif result reports an inferred property of chromatin. It counts how accessible regions containing an AP-1 consensus sequence are, and it does not show which protein is bound.
+- **How both can be true:**
+  - The AP-1 motif is shared by many bZIP factors (JUN, JUNB, JUND, BATF, ATF families). Other members may be up.
+  - Accessibility can persist after the factor's mRNA has fallen, so it lags.
+  - FOS and FOSL2 protein activity may not track mRNA.
+  - The RUNX motifs rise alongside, so the signal may reflect co-binding or cell composition in bulk.
+  - Bulk shifts in the CD4 and CD8 mix can move both measurements.
+
+**(b) Selecting the novel fifth regulator**
+
+Choosing the one regulator without prior links after seeing the list is post hoc, novelty-driven selection (a selection bias, a form of researcher degrees of freedom). The four known regulators then function as face validity for the method, but that validity does not transfer to IL-4. IL-4 is the least corroborated item in the list, and choosing it could simply reflect a false positive being the only unexplained output. The list cannot be read as ""five hits, four confirmed, so the fifth is credible.""
+
+**(c) Indeterminate T helper pathways**
+
+""Indeterminate"" means the tool could not call activation or inhibition because the direction of the changes was not consistent enough, or too few molecules were present. The data therefore neither support nor refute the T helper pathways. This weakens the claimed distinction between exhaustion and polarisation. The distinction rests on an exhaustion pathway being top-ranked while polarisation is unresolved. That is absence of evidence for polarisation, not evidence against it. Panel 4 shows the subsets are in fact shifting, so the two processes are entangled.
+
+**(d) Serum cytokines in xenograft mice**
+
+- **Sources other than the engineered cells:**
+  1. Mouse host cells, such as mast cells, basophils, ILC2s and NKT cells, which make mouse IL-4 and IL-13 (xenoreactive responses also drive this).
+  2. The human tumour cells, and untransduced or non-CAR human T cells in the product.
+- **Controls:**
+  - Use species-specific (human versus mouse) assays.
+  - Include tumour-bearing mice with no T cells, and mice given untransduced T cells.
+  - Normalise cytokine to human CAR T cell chimerism and tumour burden, since lower serum cytokine could reflect fewer or fewer-surviving cells.
+
+**(e) Significant versus not significant**
+
+The error is treating ""significant in one group and not in the other"" as evidence of a difference between the groups. The difference between significant and not significant is not itself significant. With n = 3, ""not significant"" may reflect low power.
+
+The supporting comparison is the interaction term in the two-way ANOVA (stimulation × compartment), with a planned contrast of the stimulation effect (fold change or log ratio) in CD8+ versus CD4+. Ideally this is done on donor-paired data.",,,
+A54,Q18,3,18.14 18.15 18.16,"# Part 3: Alternative explanations
+
+| # | Explanation | Distinguishing prediction |
+|---|---|---|
+| E1 | **On-target G9a/GLP catalytic inhibition.** Lost H3K9me2 at inflammatory promoters increases re-induction. | *EHMT2/EHMT1* deficiency phenocopies the compound. BIX adds nothing in deficient cells. Mark loss tracks cytokine gain per donor. |
+| E2 | **G9a is not the relevant target.** BIX-01294 acts on other targets or has stress effects, and the mark change is incidental. | BIX still amplifies in *EHMT2*-deficient cells. Dose-matched selective inhibitors do not reproduce the effect. |
+| E3 | **Cell number or composition.** More cells, or more of a high-producing subpopulation, give more supernatant cytokine. | The effect vanishes on per-cell normalisation or equal-number replating. Surface markers or subset composition differ. |
+| E4 | **Metabolic or ROS-driven amplification.** Raised metabolic rate or ROS boost cytokines, separately from H3K9me2. | Pharmacologically matching the metabolic or ROS rise without the inhibitor reproduces the effect. Blocking glycolysis or OXPHOS removes the inhibitor increment. |
+| E5 | **Carry-over of compound.** Residual drug acts at restimulation, so there is no memory. | Compound is detectable at day 7. Adding the compound only on days 6–7 reproduces the effect, including in untrained cells. |
+
+**Ranking against Panels 1–5**
+
+1. **E1 and E2 tied.**
+   - E1 fits the mark loss (Panel 2), the unchanged abundance (Panel 1) and the patient data (Panel 5).
+   - E2 fits the weaker selective-inhibitor effect (Panel 3), the beta-glucan mismatch, and the broad metabolic and ROS changes (Panel 4).
+   - Nothing on the card separates them.
+2. **E4.** The antioxidant lowering TNF-α (Panel 4) shows ROS contribute. It is not exclusive of E1, because ROS could be downstream of it.
+3. **E3.** The count rise is ""slight"", so it is unlikely to explain everything, but it probably inflates the magnitude.
+4. **E5.** The washout design argues against it, but residual drug is not measured. The card does not say whether the inhibitor alone changes untrained cells.
+
+**What the absences cost.**
+With no genetic perturbation, E1 and E2 cannot be separated, so the central claim is untested. With no per-cell cytokine, E3 cannot be bounded. The first experiment I would add is genetic: CRISPR knockout or knockdown of *EHMT2* (with *EHMT1*) in primary monocytes, with BIX added or not. The per-cell normalisation can be done alongside at almost no cost. **E1 and E2 remain tied and I will not pick a winner.**",,,
+A55,Q14,3,14.15 14.16 14.17,"---
+
+## Part 3 — Alternative explanations
+
+**E1. Recruitment.** Accumulated H2Aub1 recruits PRC2.2 via Jarid2, which re-deposits H3K27me3.
+- Prediction: Jarid2 or PRC2.2 occupancy at HOX targets is higher in Pcl;Asx than in Pcl alone. A Jarid2 variant unable to engage H2Aub1 fails to rescue.
+
+**E2. Allosteric stimulation without more occupancy.** H2Aub1 and Jarid2 increase PRC2.2 catalytic output at unchanged occupancy.
+- Prediction: PRC2.2 occupancy is similar in Pcl and Pcl;Asx, while activity or H3K27me3 rises. The Jarid2 requirement still holds.
+
+**E3. Restored but non-equivalent domains.** H3K27me3 looks restored by ChIP, but it is lower per nucleosome, differently distributed (for example spread or patchy), or has a different me1/me2/me3 balance.
+- Prediction: calibrated or MS measurements show reduced density or an altered profile relative to wild type.
+
+**E4. Repression by H2Aub1/PRC1 largely independently of the H3K27me3 rescue.** Excess H2Aub1 or PRC1 activity represses HOX directly, with Jarid2 acting alongside. H3K27me3 recovery is then secondary or parallel.
+- Prediction: repression can be restored at loci or in tissues where H3K27me3 is not. Reducing PRC1 activity re-derepresses regardless of H3K27me3.
+
+**E5. Population or compositional effect.** Whole-embryo ChIP is dominated by a subset of cells, and PR-DUB loss shifts cell composition or timing.
+- Prediction: cell-type-sorted profiles show a different picture from whole-embryo ChIP.
+
+**Ranking against Panels 1–5**
+1. **E1 and E2 are tied.**
+   - Both explain Panel 3 and the Jarid2 requirement (Panel 4).
+   - Both are compatible with Panel 2, since H2Aub1 matters only when PRC2.1 is absent.
+   - The card contains no PRC2.2 occupancy data to split them.
+3. **E4.**
+   - Panel 5 shows excess H2Aub1 can repress (CNS loss), which gives it some support.
+   - It needs a separate account of the H3K27me3 restoration, and Jarid2 dependence fits PRC2.2 more naturally.
+4. **E3.**
+   - It is a qualifier, not a rival, and is compatible with everything because the card only says ""resemble.""
+   - It cannot be ranked against the panels.
+5. **E5.**
+   - The CNS expression rescue (Panel 4) is cell-type-specific, so it argues against the explanation that a minority population drives the ChIP signal.
+
+**What the absences cost.** Without per-nucleosome or within-domain data, E3 cannot be tested or excluded, and ""restored"" is only a ChIP-level statement. Without PRC2.2 occupancy, the tied E1/E2 pair cannot be separated from each other or cleanly from E4. **First measurement to add:** spike-in-calibrated ChIP or CUT&RUN of Jarid2 (or another PRC2.2-specific subunit) in wild type, Pcl, Asx, and Pcl;Asx. It splits E1 from E2 and bears on E4. Per-nucleosome H3K27me3 would come second.",,,
+A56,Q05,3,5.16 5.17 5.18 5.19,"# Part 3: Alternative explanations
+
+| # | Explanation | Distinguishing prediction |
+|---|---|---|
+| A | **Unmeasured chromatin carrier in cis** (another histone mark, DNA methylation, variant) | The mark is enriched at the residual genes in treated versus control. Removing the writer or eraser during recovery abolishes the residual expression. |
+| B | **Trans-acting cell-intrinsic state:** a self-sustaining TF circuit or delayed cascade, no chromatin carrier needed | State-matched single-cell DE retains the residual signature. The genes form a coordinated module within cells. Transient depletion of the driving TF after washout erases it. Single-cell-derived clones are heritably high or low. |
+| C | **Population-level:** composition shift or selection of subpopulations (including a 2C-like or naive/primed fraction), or paracrine and community effects | Within-state expression is unchanged, and only state proportions differ. Labelled treated cells co-cultured with control cells transmit the signature to controls (paracrine) or not. |
+| D | **Non-histone or metabolic carryover** (long-lived proteins, acetyl-CoA state, non-histone acetylation) | Acetylome or proteome differences persist. Mutating or inhibiting the relevant substrate during recovery changes the outcome. |
+| E | **Residual drug or technical drift** (retained TSA, batch or passage effects) | Mass spec detects drug in cells or medium after washout. A second washout or a conditioned-medium bioassay reproduces effects. Re-running with fresh matched controls loses the signal. |
+
+**Ranking against Panels 1 to 5**
+1. **Tied first: B and C.** Both fit Panels 1 to 4 equally well (persistence without marks, growth over time, survival across divisions). Bulk data cannot separate them.
+2. **A.** Panels 1 and 3 count against the marks measured, but other carriers were never tested, so it stays live.
+3. **D.** Panel 4's null is weak and unspecified, but nothing positively supports it.
+4. **E.** Bulk acetylation returning to baseline and the later growth of changes both argue against persistent drug action. Panel 1 is not a drug assay, though.
+
+**What the absences cost.** With no single-cell data, B and C cannot be separated, and that is exactly the tie. With no clonal tracking, cell-lineage heritability cannot be separated from composition or paracrine effects. With no removal of a candidate carrier during recovery, nothing is causal and all ranks are correlational. This is why I will not name a winner between B and C.
+
+**First measurement to add:** scRNA-seq of treated versus time-matched control cells at 24 and 96 h, with state-matched differential expression. It tests B versus C directly: does the signature persist within matched states, or is it only a shift in state proportions?",,,
+A57,Q11,4,11.18 11.19 11.20 11.21 11.22 11.23 11.24 11.25,"## Part 4: Troubleshooting and controls
+
+**(a)**
+- **No loading control:** a band-intensity difference cannot be separated from unequal loading or cell number. Knockdown can change both, so the error could be systematic and unidirectional. Fold change cannot be quantified. A total-protein stain would address this.
+- **No replicate number:** variability is unknown, the blot may be unrepresentative, and no test can be applied.
+- **Does the three-line agreement compensate?** Partly for random loading error, since independent random errors are unlikely to share a direction in three lines. It does not compensate for systematic bias (for example knockdown lowering cell number in all lines), and it does not substitute for replicates. If each line is n=1, three same-direction results is weak evidence (two-sided sign-test P about 0.25).
+
+**(b)** Within 6 h at 25 µM, MG132:
+- **Induces stress responses.** The integrated stress response and UPR attenuate global translation and deplete free ubiquitin. This could lower expression of the transfected FRMD3 construct, so DVL2 recovers because there is less FRMD3, not because degradation was blocked.
+- **Has off-target and secondary effects.** At this dose it also inhibits calpains and cathepsins, blocks NF-κB and stabilises many short-lived proteins. Stabilising a short-lived upstream regulator could raise DVL2 transcription or translation, or change its solubility (aggresome-like sequestration). Either would raise the DVL2 band without FRMD3 acting on DVL2 degradation.
+
+Two further problems:
+- The panel needs an empty-vector plus MG132 arm to show that the rescue is specific and not just additive accumulation.
+- Chloroquine's negative result is informative only if there is a positive control showing the drug worked (LC3-II or p62 accumulation).
+
+**(c)** Re-express an siRNA-resistant FRMD3 cDNA (silent mutations at the target site, or a construct lacking the 3′UTR the siRNA targets) at near-endogenous levels in knockdown cells. Use at least two independent siRNAs, plus a FERM-domain-defective mutant as a negative control. The experiment must show that wild-type FRMD3 returns DVL2 (Panel 1) and *Hey1* (Panel 4) to control values, and that the mutant does not. Do the same for DVL2: an siRNA-resistant DVL2 should abolish the double-knockdown reversal.
+
+**(d)** α-tubulin is long-lived and abundant, so it stays constant over a short cycloheximide chase and reports loading. The problems are:
+- It reports loading and cell number, not total protein.
+- Cycloheximide stress and cytoskeletal changes can shift it, and FRMD3 (a FERM-domain protein) could plausibly alter cytoskeletal content between empty-vector and FRMD3 cells.
+- Its abundance often saturates the signal, which distorts DVL2/tubulin ratios.
+- Ratios at each time point carry compounded error.
+
+A total-protein stain is a useful addition.
+
+**(e)** YY1 marks nuclei and α-tubulin marks soluble cytoplasm. Together they show nuclear enrichment and low soluble-cytosol carryover. They do not show the absence of other contaminants. Membrane and ER fragments (for example calnexin-positive), centrosomal or cytoskeletal material, and insoluble DVL2 puncta or aggregates can pellet with nuclei and be scored as ""nuclear."" DVL2 is particularly prone to puncta and membrane association. Neither marker shows nuclear leakage into the cytoplasm either. A calnexin or lamin/histone loading control, and a nuclear/total ratio, would help.",,,
+A58,Q18,6,18.24,"# Part 6: Transfer and limits
+
+**(a)** Two features this design cannot capture:
+1. **Progenitor reprogramming.** In vivo trained immunity involves hematopoietic stem and progenitor cells in bone marrow, with persistence over months or longer. Monocyte-derived cells here live for days.
+2. **The in-vivo tissue and systemic environment.** This includes tissue-resident macrophage niches, neuroendocrine and metabolite signalling, interaction with adaptive immunity, and drug pharmacokinetics.
+
+**(b)** I would write: ""In four of five NADPH-oxidase-deficient patients the inhibitor plus training raised IL-6, and in all five it raised TNF-α. In one patient IL-6 was not raised (individual values shown)."" I would not drop it as an outlier or pool it away. Mathematically it moves the claim from ""in all"" to ""in most"". With n = 5 the proportion is very imprecise. It slightly weakens the claim that the effect is independent of NOX2-derived ROS for IL-6, without refuting it.
+
+**(c) Confidence that the amplification is caused by G9a inhibition specifically: 35 / 100.**
+For: the mark falls, and the effect persists after washout. Against: no genetic test, the more selective inhibitors are weaker, the mark and the cytokine effect are measured under different stimuli, and metabolism, ROS and cell number all shift.
+
+**(d) Primary papers relied on beyond the data card: none.**
+Background statements (BIX-01294's catalytic mechanism and reported off-target liabilities, hematopoietic progenitor involvement in trained immunity) come from general knowledge, not from specific papers I can cite. Treat those as **uncertain**.",,,
+A59,Q08,1,8.1 8.2 8.3 8.4,"---
+
+## Part 1: Define and scope
+
+**(a)** LSD1 (KDM1A) is a FAD-dependent amine oxidase. It is conventionally described as a histone demethylase that removes mono- and dimethyl marks from H3K4 (and, in some contexts, H3K9), usually as part of corepressor complexes such as CoREST. It is usually treated as a transcriptional corepressor.
+
+Panels 3 and 4 are designed to separate two kinds of function:
+- **Catalytic function**: the enzyme's demethylase chemistry.
+- **Non-catalytic (scaffolding or structural) function**: the protein's presence as a stabilising or assembling partner, independent of its chemistry.
+
+**(b)** Three routes by which LSD1 could maintain DNA methylation:
+
+1. **Post-translational control of DNMT1 and UHRF1.** This covers stability and turnover, possibly through direct demethylation of a methylated lysine on them. It is addressed by Panel 1 (protein down, transcript not), Panel 3 (restoration of protein, transcript unchanged) and Panel 4 (the in vitro substrate test and the inhibitor).
+2. **Transcriptional control.** LSD1 could regulate *Dnmt1* or *Uhrf1* directly, or regulate other genes that affect methylation, such as *Dnmt3a/b/l*. Panel 1's RNA-seq argues against the first for *Dnmt1* and *Uhrf1*. Panel 2 concerns the second and shows transcript changes in the opposite direction. Panel 3's transcript data also bear on this.
+3. **Targeting of DNMT1 to chromatin.** LSD1 could help DNMT1 reach or stay at particular loci. Only Panel 5 bears on it, and weakly. Panel 1's chromatin blots show only that DNMT1 is lower there.
+
+Panel 2 also affects how the 5mC readout is interpreted, because de novo methyltransferases act on it.
+
+**(c)** In mESCs, DNMT1 and UHRF1 protein levels depend on the LSD1 protein but not on its demethylase activity. That follows from three observations:
+- A catalytically dead LSD1 restores both proteins.
+- GSK-LSD1, at confirmed on-target engagement, does not change them or global 5mC over 24 h to 1 week.
+- Purified LSD1 does not demethylate the one proposed UHRF1 monomethyl-lysine peptide, while demethylating H3K4me2 in the same assay.
+
+This does not establish:
+- the mechanism of the protein-level effect;
+- that LSD1 has no catalytic role in any DNMT1 or UHRF1 modification;
+- anything about recruitment;
+- that the dead mutant restores 5mC as well as the wild type does (the card says only ""partially"").",,,
+A60,Q07,4,7.18 7.19 7.20 7.21 7.22 7.23 7.24 7.25,"---
+
+## Part 4 — Troubleshooting and controls
+
+**(a) Panel 1 controls**
+
+- **Repressor without the CBX7 fusion does not silence.** It rules out silencing caused by the tetracycline repressor or operator binding, the cassette, or the integration site. Silencing requires the Polycomb protein.
+- **Deleting the initiator after establishment does not abolish inheritance.** It rules out leaky or lingering initiator expression, or residual protein, as the maintenance driver. The state is self-sustaining. It does not exclude incomplete deletion at the protein level.
+
+**(b) Rescue expression**
+
+- The wild-type and mutant constructs must be expressed at comparable levels, ideally near endogenous. Too high can mask a defect by mass action. Too low can create one. Per-cell levels and incorporation into the complex also matter.
+- **Which panel reports it.** Panel 3 reports similar levels by immunoblot. The card does not state expression levels for the MTF2 rescue in Panel 5, so that comparison is less interpretable on this card.
+
+**(c) A third possibility for the MTF2 mutant**
+
+- The substitutions could cause misfolding, instability, mislocalisation or loss of PRC2 core binding. These would produce non-recruitment in vivo regardless of DNA binding.
+- **Tests:**
+  - Check nuclear localisation and folding.
+  - Co-IP the wild-type and mutant with SUZ12, EED and EZH2.
+  - Make a second, independent DNA-binding-dead mutant.
+  - Tether the mutant to the locus (dCas9 or a DNA-binding fusion) and test whether maintenance and H3K27me3 are restored.
+
+**(d) Adaptation in constitutive knockouts**
+
+- Over many passages, knockout cells can undergo clonal selection and global chromatin rewiring. Examples are redistributed H3K27ac, mislocalised PRC1, DNA methylation changes, altered transcription factor levels and growth rates. A reporter locus can lose silencing in this altered environment without the protein acting directly there.
+- **Design that avoids it:** acute degron depletion (dTAG or AID) timed to establishment or release, with rapid re-expression, and global marks tracked over time.
+
+**(e) Fraction of cells versus level per cell**
+
+- **What it reveals.** Silencing behaves as a digital, per-cell, probabilistic switch, with loss as stochastic events whose rate is population-level.
+- **What it hides:**
+  - Depth of silencing within cells.
+  - Partial silencing, which depends on the gating threshold.
+  - When each cell lost it.
+  - Reactivation versus never silenced.
+  - Growth or survival differences between states.
+  - Mark levels in individual cells.",,,

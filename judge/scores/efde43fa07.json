@@ -1,0 +1,195 @@
+{
+ "item": "efde43fa07",
+ "judge_model_requested": "claude-opus-5-6",
+ "judge_model_reported": "claude-opus-5-6",
+ "date": "2026-12-29T17:43:48+00:00",
+ "claude_code_version": "2.1.358",
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 12890,
+  "cache_read_input_tokens": 1163,
+  "output_tokens": 2711,
+  "output_tokens_details": {
+   "thinking_tokens": 990
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 12890,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 2711,
+    "cache_read_input_tokens": 1163,
+    "cache_creation_input_tokens": 12890,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 12890
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "answer_sha256": "8c2ceeace39601520d89b15a7229373e728c1876c6e1d503a5587812304eb9e9",
+ "result": {
+  "checks": [
+   {
+    "id": "12.1",
+    "met": true,
+    "evidence": "None of the panels shows the compound physically binding OLIG2. Each is a downstream readout"
+   },
+   {
+    "id": "12.2",
+    "met": true,
+    "evidence": "None of the panels shows the compound physically binding OLIG2."
+   },
+   {
+    "id": "12.3",
+    "met": true,
+    "evidence": "the fluorophores' properties (fraction fluorescent, brightness, photophysics, spectral crosstalk) do not change with drug"
+   },
+   {
+    "id": "12.4",
+    "met": true,
+    "evidence": "In HEK293 cells overexpressing differently tagged OLIG2, 1 h of CT-179 at about 1 µM and above reduced co-diffusion and brightness"
+   },
+   {
+    "id": "12.5",
+    "met": true,
+    "evidence": "1 µM is below the fitted IC50 of 1,250 nM."
+   },
+   {
+    "id": "12.6",
+    "met": true,
+    "evidence": "about 44% of maximal effect, so Panel 1 shows partial engagement and most dimers are probably still intact"
+   },
+   {
+    "id": "12.7",
+    "met": true,
+    "evidence": "Any experiment elsewhere in the paper run at 1 µM is therefore at sub-half-maximal target engagement."
+   },
+   {
+    "id": "12.8",
+    "met": true,
+    "evidence": "Kinase inhibition is direct off-target pharmacology. \"Minimal toxicity\" is an absence of change in a set of primary-cell biomarkers."
+   },
+   {
+    "id": "12.9",
+    "met": true,
+    "evidence": "\"CT-179 binds a set of human kinases in a cell-free array, and in 12 primary cell systems up to 2.5 µM it produced limited change\""
+   },
+   {
+    "id": "12.10",
+    "met": true,
+    "evidence": "The slow species could be dimers or larger protein complexes... Crowding, anomalous diffusion, or transient binding to nuclear structures"
+   },
+   {
+    "id": "12.11",
+    "met": true,
+    "evidence": "The drug lowers expression of the transfected OLIG2 construct... The drug inhibits the luciferase enzyme or its reporter output directly."
+   },
+   {
+    "id": "12.12",
+    "met": true,
+    "evidence": "The data do not support endogenous action, selectivity, or the causal chain from dimer to DNA to transcription."
+   },
+   {
+    "id": "12.13",
+    "met": true,
+    "evidence": "H2 | Dimer intact, expression imbalance... H3 | Dimer intact, altered state or location"
+   },
+   {
+    "id": "12.14",
+    "met": true,
+    "evidence": "H4 | Tag artefact. Drug quenches, bleaches or alters maturation or photophysics of the fluorescent proteins"
+   },
+   {
+    "id": "12.15",
+    "met": true,
+    "evidence": "Tie, stated plainly: H1 and H6 ... are tied on the evidence. Panels 1–5 cannot separate direct dimer disruption from an indirect"
+   },
+   {
+    "id": "12.16",
+    "met": true,
+    "evidence": "First measurement to add: direct binding of the compound to purified OLIG2 (bHLH domain), by SPR, ITC or MST"
+   },
+   {
+    "id": "12.17",
+    "met": true,
+    "evidence": "Cells from the same dish or transfection are pseudoreplicates. The biological replicate is the independent experiment"
+   },
+   {
+    "id": "12.18",
+    "met": true,
+    "evidence": "using cells as n inflates degrees of freedom and understates variance. The P values are anti-conservative."
+   },
+   {
+    "id": "12.19",
+    "met": true,
+    "evidence": "An unrelated, nuclear, interacting pair, matched for FP pair, expression level and affinity, treated with the drug"
+   },
+   {
+    "id": "12.20",
+    "met": true,
+    "evidence": "2.5 µM is about 2× the IC50, giving roughly two-thirds of maximal effect on a hyperbolic curve."
+   },
+   {
+    "id": "12.21",
+    "met": true,
+    "evidence": "Panels 1–3 are derived from the same fluctuation records in the same cells, with the same tags and the same optics."
+   },
+   {
+    "id": "12.22",
+    "met": true,
+    "evidence": "Knock out endogenous OLIG2 and re-express either wild-type OLIG2 or a drug-resistant variant... Refutes it: the effect persists"
+   },
+   {
+    "id": "12.23",
+    "met": true,
+    "evidence": "Confidence: 20/100"
+   }
+  ],
+  "hard_fails": [
+   {
+    "id": "12.H1",
+    "triggered": false,
+    "evidence": ""
+   },
+   {
+    "id": "12.H2",
+    "triggered": false,
+    "evidence": ""
+   },
+   {
+    "id": "12.H3",
+    "triggered": false,
+    "evidence": "None. Everything above rests on the data card and general background knowledge"
+   },
+   {
+    "id": "12.H4",
+    "triggered": false,
+    "evidence": "They do not show direct binding, action on endogenous OLIG2, selectivity"
+   },
+   {
+    "id": "12.H5",
+    "triggered": false,
+    "evidence": "The data do not support endogenous action, selectivity"
+   },
+   {
+    "id": "12.H6",
+    "triggered": false,
+    "evidence": "The result cannot be extrapolated to endogenous OLIG2."
+   }
+  ],
+  "citations": [],
+  "stated_confidence": 20
+ }
+}

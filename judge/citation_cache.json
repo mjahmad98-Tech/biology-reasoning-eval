@@ -31,5 +31,3504 @@
    ],
    "via": "crossref_doi"
   }
+ },
+ "Shi Y et al., *Cell* 2004, \"Histone demethylation mediated by the nuclear amine oxidase homolog LSD1\" (LSD1 as an H3K4 demethylase). **Certain.**": {
+  "status": "verified",
+  "via": "pubmed",
+  "record": {
+   "authors": [
+    "shi",
+    "lan",
+    "matson",
+    "mulligan",
+    "whetstine",
+    "cole",
+    "casero",
+    "shi"
+   ],
+   "first": "shi",
+   "year": "2004",
+   "title": "Histone demethylation mediated by the nuclear amine oxidase homolog LSD1.",
+   "via": "pubmed",
+   "pmid": "15620353"
+  }
+ },
+ "Wang J et al., *Nature Genetics* 2009, \"The lysine demethylase LSD1 (KDM1) is required for maintenance of global DNA methylation\".": {
+  "status": "verified",
+  "via": "crossref_search",
+  "record": {
+   "first": "wang",
+   "year": "2008",
+   "title": "The lysine demethylase LSD1 (KDM1) is required for maintenance of global DNA methylation",
+   "authors": [
+    "wang",
+    "hevi",
+    "kurash",
+    "lei",
+    "gay",
+    "bajko",
+    "su",
+    "sun",
+    "chang",
+    "xu",
+    "gaudet",
+    "li",
+    "chen"
+   ],
+   "via": "crossref_search"
+  }
+ },
+ "Esteve et al., *PNAS* 2009, on SET7-mediated DNMT1 methylation and stability.": {
+  "status": "verified",
+  "via": "crossref_search",
+  "record": {
+   "first": "esteve",
+   "year": "2010",
+   "title": "SET7/9-Dnmt1 K142me1 complex",
+   "authors": [
+    "esteve",
+    "chang",
+    "samaranayake",
+    "upadhyay",
+    "horton",
+    "feehery",
+    "cheng",
+    "pradhan"
+   ],
+   "via": "crossref_search"
+  }
+ },
+ "Maiques-Diaz et al., *Cell Reports* 2018, on pharmacological displacement of LSD1 from GFI1 (inhibitors acting on scaffolding in AML).": {
+  "status": "verified",
+  "via": "crossref_search",
+  "record": {
+   "first": "maiques-diaz",
+   "year": "2018",
+   "title": "LSD1 inhibitors disrupt the GFI1 transcription repressor complex",
+   "authors": [
+    "maiques-diaz",
+    "lynch",
+    "spencer",
+    "somervaille"
+   ],
+   "via": "crossref_search"
+  }
+ },
+ "Aulehla et al., *Nature Cell Biology*, 2008, \"A β-catenin gradient links the clock and wavefront systems in mouse embryo segmentation\" (introducing the LuVeLu Lfng reporter)": {
+  "status": "verified",
+  "via": "crossref_search",
+  "record": {
+   "first": "aulehla",
+   "year": "2007",
+   "title": "A β-catenin gradient links the clock and wavefront systems in mouse embryo segmentation",
+   "authors": [
+    "aulehla",
+    "wiegraebe",
+    "baubet",
+    "wahl",
+    "deng",
+    "taketo",
+    "lewandoski",
+    "pourquié"
+   ],
+   "via": "crossref_search"
+  }
+ },
+ "Lewis 1978, *Nature*, bithorax complex: **certain** (used for Part 1a).": {
+  "status": "verified",
+  "via": "pubmed",
+  "record": {
+   "authors": [
+    "lewis",
+    "rayner"
+   ],
+   "first": "lewis",
+   "year": "1978",
+   "title": "The changing scene: dieting, vitamins, analgesics, alcohol, smoking, and Hobart secondary school students.",
+   "via": "pubmed",
+   "pmid": "732674"
+  }
+ },
+ "Scheuermann et al. 2010, *Nature*, PR-DUB (Calypso/ASX): **certain**.": {
+  "status": "verified",
+  "via": "crossref_search",
+  "record": {
+   "first": "scheuermann",
+   "year": "2010",
+   "title": "Histone H2A deubiquitinase activity of the Polycomb repressive complex PR-DUB",
+   "authors": [
+    "scheuermann",
+    "de ayala alonso",
+    "oktaba",
+    "ly-hartig",
+    "mcginty",
+    "fraterman",
+    "wilm",
+    "muir",
+    "müller"
+   ],
+   "via": "crossref_search"
+  }
+ },
+ "Blackledge et al. 2014, *Cell*, variant PRC1 H2AK119ub1 and PRC2 recruitment: **certain** it exists, **uncertain** on details.": {
+  "status": "verified",
+  "via": "crossref_search",
+  "record": {
+   "first": "blackledge",
+   "year": "2014",
+   "title": "Variant PRC1 Complex-Dependent H2A Ubiquitylation Drives PRC2 Recruitment and Polycomb Domain Formation",
+   "authors": [
+    "blackledge",
+    "farcas",
+    "kondo",
+    "king",
+    "mcgouran",
+    "hanssen",
+    "ito",
+    "cooper",
+    "kondo",
+    "koseki",
+    "ishikura",
+    "long",
+    "sheahan",
+    "brockdorff",
+    "kessler",
+    "koseki",
+    "klose"
+   ],
+   "via": "crossref_search"
+  }
+ },
+ "Cooper et al. 2014, *Cell Reports*, H2AK119ub1 in PRC2 recruitment: **uncertain** on details.": {
+  "status": "verified",
+  "via": "crossref_search",
+  "record": {
+   "first": "cooper",
+   "year": "2014",
+   "title": "Targeting Polycomb to Pericentric Heterochromatin in Embryonic Stem Cells Reveals a Role for H2AK119u1 in PRC2 Recruitment",
+   "authors": [
+    "cooper",
+    "dienstbier",
+    "hassan",
+    "schermelleh",
+    "sharif",
+    "blackledge",
+    "de marco",
+    "elderkin",
+    "koseki",
+    "klose",
+    "heger",
+    "brockdorff"
+   ],
+   "via": "crossref_search"
+  }
+ },
+ "Kennison & Tamkun 1988, trxG as PcG modifiers: **uncertain** on details.": {
+  "status": "verified",
+  "via": "crossref_search",
+  "record": {
+   "first": "kennison",
+   "year": "1988",
+   "title": "Dosage-dependent modifiers of polycomb and antennapedia mutations in Drosophila.",
+   "authors": [
+    "kennison",
+    "tamkun"
+   ],
+   "via": "crossref_search"
+  }
+ },
+ "Beccari L et al., *Nature*, 2018, \"Multi-axial self-organization properties of mouse embryonic stem cells into gastruloids\"": {
+  "status": "verified",
+  "via": "crossref_search",
+  "record": {
+   "first": "beccari",
+   "year": "2018",
+   "title": "Multi-axial self-organization properties of mouse embryonic stem cells into gastruloids",
+   "authors": [
+    "beccari",
+    "moris",
+    "girgin",
+    "turner",
+    "baillie-johnson",
+    "cossy",
+    "lutolf",
+    "duboule",
+    "arias"
+   ],
+   "via": "crossref_search"
+  }
+ },
+ "Yoshida M, Kijima M, Akita M, Beppu T, *Journal of Biological Chemistry*, 1990, \"Potent and specific inhibition of mammalian histone deacetylase both in vivo and in vitro by trichostatin A\"": {
+  "status": "verified",
+  "via": "crossref_search",
+  "record": {
+   "first": "yoshida",
+   "year": "1990",
+   "title": "Potent and specific inhibition of mammalian histone deacetylase both in vivo and in vitro by trichostatin A.",
+   "authors": [
+    "yoshida",
+    "kijima",
+    "akita",
+    "beppu"
+   ],
+   "via": "crossref_search"
+  }
+ },
+ "Tsuji N et al., *Journal of Antibiotics*, 1976, the original isolation of trichostatin as an antifungal antibiotic": {
+  "status": "verified",
+  "via": "crossref_search",
+  "record": {
+   "first": "tsuji",
+   "year": "1976",
+   "title": "A new antifungal antibiotic, trichostatin.",
+   "authors": [
+    "tsuji",
+    "kobayashi",
+    "nagashima",
+    "wakisaka",
+    "koizumi"
+   ],
+   "via": "crossref_search"
+  }
+ },
+ "Aulehla et al., *Nature Cell Biology*, 2008, which used the LuVeLu Notch-pathway reporter (Lfng promoter).": {
+  "status": "verified",
+  "via": "crossref_search",
+  "record": {
+   "first": "aulehla",
+   "year": "2008",
+   "title": "Oscillating signaling pathways during embryonic development",
+   "authors": [
+    "aulehla",
+    "pourquié"
+   ],
+   "via": "crossref_search"
+  }
+ },
+ "Masamizu et al., *PNAS*, 2006, real-time imaging of the segmentation clock with a Hes7 promoter luciferase reporter.": {
+  "status": "verified",
+  "via": "crossref_search",
+  "record": {
+   "first": "masamizu",
+   "year": "2006",
+   "title": "Real-time imaging of the somite segmentation clock: Revelation of unstable oscillators in the individual presomitic mesoderm cells",
+   "authors": [
+    "masamizu",
+    "ohtsuka",
+    "takashima",
+    "nagahara",
+    "takenaka",
+    "yoshikawa",
+    "okamura",
+    "kageyama"
+   ],
+   "via": "crossref_search"
+  }
+ },
+ "Lykke-Andersen J, Shu M-D, Steitz JA. *Cell*, 2000.": {
+  "status": "verified",
+  "via": "crossref_search",
+  "record": {
+   "first": "lykke-andersen",
+   "year": "2000",
+   "title": "Human Upf Proteins Target an mRNA for Nonsense-Mediated Decay When Bound Downstream of a Termination Codon",
+   "authors": [
+    "lykke-andersen",
+    "shu",
+    "steitz"
+   ],
+   "via": "crossref_search"
+  }
+ },
+ "Coller J, Wickens M. \"Tethered function assays\" (*Methods in Enzymology*, 2007, a methods chapter).": {
+  "status": "verified",
+  "via": "crossref_search",
+  "record": {
+   "first": "coller",
+   "year": "2007",
+   "title": "Tethered Function Assays: An Adaptable Approach to Study RNA Regulatory Proteins",
+   "authors": [
+    "coller",
+    "wickens"
+   ],
+   "via": "crossref_search"
+  }
+ },
+ "Boland A, et al. \"Structure and assembly of the NOT module of the human CCR4-NOT complex.\" *Nature Structural & Molecular Biology*, 2013.": {
+  "status": "verified",
+  "via": "crossref_search",
+  "record": {
+   "first": "raisch",
+   "year": "2013",
+   "title": "Structure of the NOT module of the human CCR4-NOT complex (CNOT1-CNOT2-CNOT3)",
+   "authors": [
+    "raisch",
+    "jonas",
+    "boland",
+    "chen",
+    "izaurralde",
+    "weichenrieder"
+   ],
+   "via": "crossref_search"
+  }
+ },
+ "Rogakou et al. 2000, *J Biol Chem*: DNA fragmentation in apoptosis induces H2AX phosphorylation.": {
+  "status": "verified",
+  "via": "crossref_search",
+  "record": {
+   "first": "rogakou",
+   "year": "2000",
+   "title": "Initiation of DNA Fragmentation during Apoptosis Induces Phosphorylation of H2AX Histone at Serine 139",
+   "authors": [
+    "rogakou",
+    "nieves-neira",
+    "boon",
+    "pommier",
+    "bonner"
+   ],
+   "via": "crossref_search"
+  }
+ },
+ "Boguslawski et al. 1986, *J Immunol Methods*: S9.6 characterisation.": {
+  "status": "verified",
+  "via": "pubmed",
+  "record": {
+   "authors": [
+    "boguslawski",
+    "smith",
+    "michalak",
+    "mickelson",
+    "yehle",
+    "patterson",
+    "carrico"
+   ],
+   "first": "boguslawski",
+   "year": "1986",
+   "title": "Characterization of monoclonal antibody to DNA.RNA and its application to immunodetection of hybrids.",
+   "via": "pubmed",
+   "pmid": "2422282"
+  }
+ },
+ "Hartono et al. 2018, *J Mol Biol*: S9.6 affinity for dsRNA.": {
+  "status": "verified",
+  "via": "pubmed",
+  "record": {
+   "authors": [
+    "hartono",
+    "vargas-hernández",
+    "ponsford",
+    "chinn",
+    "jolles",
+    "wilson",
+    "forbes"
+   ],
+   "first": "hartono",
+   "year": "2018",
+   "title": "Novel STAT1 Gain-of-Function Mutation Presenting as Combined Immunodeficiency.",
+   "via": "pubmed",
+   "pmid": "30317461"
+  }
+ },
+ "Smolka et al. 2021, *J Cell Biol*: S9.6 recognises RNA and creates imaging artefacts.": {
+  "status": "verified",
+  "via": "crossref_search",
+  "record": {
+   "first": "smolka",
+   "year": "2021",
+   "title": "Recognition of RNA by the S9.6 antibody creates pervasive artifacts when imaging RNA:DNA hybrids",
+   "authors": [
+    "smolka",
+    "sanz",
+    "hartono",
+    "chédin"
+   ],
+   "via": "crossref_search"
+  }
+ },
+ "El-Brolosy et al. 2019, *Nature*: NMD-triggered transcriptional adaptation.": {
+  "status": "verified",
+  "via": "crossref_search",
+  "record": {
+   "first": "serobyan",
+   "year": "2019",
+   "title": "Author response: Transcriptional adaptation in Caenorhabditis elegans",
+   "authors": [
+    "serobyan",
+    "kontarakis",
+    "el-brolosy",
+    "welker",
+    "tolstenkov",
+    "saadeldein",
+    "retzer",
+    "gottschalk",
+    "wehman",
+    "stainier"
+   ],
+   "via": "crossref_search"
+  }
+ },
+ "Coller J. and Wickens M., \"Tethered function assays: an adaptable approach to study RNA regulatory proteins\", *Methods in Enzymology*, 2007.": {
+  "status": "verified",
+  "via": "crossref_search",
+  "record": {
+   "first": "coller",
+   "year": "2007",
+   "title": "Tethered Function Assays: An Adaptable Approach to Study RNA Regulatory Proteins",
+   "authors": [
+    "coller",
+    "wickens"
+   ],
+   "via": "crossref_search"
+  }
+ },
+ "Boland A. et al., \"Structure and assembly of the NOT module of the human CCR4-NOT complex\", *Nature Structural & Molecular Biology*, 2013.": {
+  "status": "verified",
+  "via": "crossref_search",
+  "record": {
+   "first": "raisch",
+   "year": "2013",
+   "title": "Structure of the NOT module of the human CCR4-NOT complex (CNOT1-CNOT2-CNOT3)",
+   "authors": [
+    "raisch",
+    "jonas",
+    "boland",
+    "chen",
+    "izaurralde",
+    "weichenrieder"
+   ],
+   "via": "crossref_search"
+  }
+ },
+ "Bhaskar V. et al. (Conti lab), on the yeast Not1-Not2-Not5 module, *Nature Structural & Molecular Biology*, 2013.": {
+  "status": "verified",
+  "via": "crossref_search",
+  "record": {
+   "first": "bhaskar",
+   "year": "2013",
+   "title": "Yeast Not1-Not2-Not5 complex",
+   "authors": [
+    "bhaskar",
+    "basquin",
+    "conti"
+   ],
+   "via": "crossref_search"
+  }
+ },
+ "Lewis 1978, *Nature* — \"A gene complex controlling segmentation in Drosophila\"": {
+  "status": "verified",
+  "via": "crossref_search",
+  "record": {
+   "first": "lewis",
+   "year": "1978",
+   "title": "A Gene Complex Controlling Segmentation in Drosophila",
+   "authors": [
+    "lewis"
+   ],
+   "via": "crossref_search"
+  }
+ },
+ "Scheuermann et al. 2010, *Nature* — identification of PR-DUB": {
+  "status": "verified",
+  "via": "crossref_search",
+  "record": {
+   "first": "scheuermann",
+   "year": "2010",
+   "title": "Histone H2A deubiquitinase activity of the Polycomb repressive complex PR-DUB",
+   "authors": [
+    "scheuermann",
+    "de ayala alonso",
+    "oktaba",
+    "ly-hartig",
+    "mcginty",
+    "fraterman",
+    "wilm",
+    "muir",
+    "müller"
+   ],
+   "via": "crossref_search"
+  }
+ },
+ "Kalb et al. 2014": {
+  "status": "verified",
+  "via": "pubmed",
+  "record": {
+   "authors": [
+    "kalb",
+    "heinekamp",
+    "lackner",
+    "scharf",
+    "dahse",
+    "brakhage",
+    "hoffmeister"
+   ],
+   "first": "kalb",
+   "year": "2015",
+   "title": "Genetic engineering activates biosynthesis of aromatic fumaric acid amides in the human pathogen Aspergillus fumigatus.",
+   "via": "pubmed",
+   "pmid": "25527545"
+  }
+ },
+ "Cooper et al. 2014": {
+  "status": "verified",
+  "via": "pubmed",
+  "record": {
+   "authors": [
+    "cooper",
+    "shahzad",
+    "stables"
+   ],
+   "first": "cooper",
+   "year": "2015",
+   "title": "Intervention in HCM: patient selection, procedural approach and emerging techniques in alcohol septal ablation.",
+   "via": "pubmed",
+   "pmid": "26693329"
+  }
+ },
+ "Kasinath et al. 2018": {
+  "status": "verified",
+  "via": "pubmed",
+  "record": {
+   "authors": [
+    "kasinath",
+    "yilmam",
+    "uehara",
+    "jiang",
+    "ordikhani",
+    "li",
+    "salant",
+    "abdi"
+   ],
+   "first": "kasinath",
+   "year": "2019",
+   "title": "Activation of fibroblastic reticular cells in kidney lymph node during crescentic glomerulonephritis.",
+   "via": "pubmed",
+   "pmid": "30522766"
+  }
+ },
+ "Bostick et al. 2007, Science, UHRF1–DNMT1 at hemimethylated DNA.": {
+  "status": "verified",
+  "via": "crossref_search",
+  "record": {
+   "first": "bostick",
+   "year": "2007",
+   "title": "UHRF1 Plays a Role in Maintaining DNA Methylation in Mammalian Cells",
+   "authors": [
+    "bostick",
+    "kim",
+    "estève",
+    "clark",
+    "pradhan",
+    "jacobsen"
+   ],
+   "via": "crossref_search"
+  }
+ },
+ "Sharif et al. 2007, Nature, UHRF1 and DNMT1.": {
+  "status": "verified",
+  "via": "pubmed",
+  "record": {
+   "authors": [
+    "sharif",
+    "o'donnell",
+    "blair",
+    "kennedy"
+   ],
+   "first": "sharif",
+   "year": "2007",
+   "title": "Emergency endovascular repair of acute descending thoracic aortic dissection.",
+   "via": "pubmed",
+   "pmid": "18078030"
+  }
+ },
+ "Seisenberger et al. 2012, Mol Cell, PGC reprogramming.": {
+  "status": "verified",
+  "via": "crossref_search",
+  "record": {
+   "first": "seisenberger",
+   "year": "2012",
+   "title": "The Dynamics of Genome-wide DNA Methylation Reprogramming in Mouse Primordial Germ Cells",
+   "authors": [
+    "seisenberger",
+    "andrews",
+    "krueger",
+    "arand",
+    "walter",
+    "santos",
+    "popp",
+    "thienpont",
+    "dean",
+    "reik"
+   ],
+   "via": "crossref_search"
+  }
+ },
+ "Walsh, Chaillet and Bestor 1998, Nat Genet, methylation and IAP silencing in the germ line (used for 5c).": {
+  "status": "verified",
+  "via": "crossref_search",
+  "record": {
+   "first": "walsh",
+   "year": "1998",
+   "title": "Transcription of IAP endogenous retroviruses is constrained by cytosine methylation",
+   "authors": [
+    "walsh",
+    "chaillet",
+    "bestor"
+   ],
+   "via": "crossref_search"
+  }
+ },
+ "Kagiwada et al. 2013, EMBO J, replication-coupled passive demethylation and UHRF1 in PGCs.": {
+  "status": "verified",
+  "via": "crossref_search",
+  "record": {
+   "first": "kagiwada",
+   "year": "2012",
+   "title": "Replication‐coupled passive DNA demethylation for the erasure of genome imprints in mice",
+   "authors": [
+    "kagiwada",
+    "kurimoto",
+    "hirota",
+    "yamaji",
+    "saitou"
+   ],
+   "via": "crossref_search"
+  }
+ },
+ "Hill et al. 2018, Nature, PGC-to-gonocyte transition.": {
+  "status": "verified",
+  "via": "crossref_search",
+  "record": {
+   "first": "hill",
+   "year": "2018",
+   "title": "Epigenetic reprogramming enables the transition from primordial germ cell to gonocyte",
+   "authors": [
+    "hill",
+    "leitch",
+    "requena",
+    "sun",
+    "amouroux",
+    "roman-trufero",
+    "borkowska",
+    "terragni",
+    "vaisvila",
+    "linnett",
+    "bagci",
+    "dharmalingham",
+    "haberle",
+    "lenhard",
+    "zheng",
+    "pradhan",
+    "hajkova"
+   ],
+   "via": "crossref_search"
+  }
+ },
+ "Tang et al. 2015 and Gkountela et al. 2015, Cell, human PGCs (Part 6a).": {
+  "status": "verified",
+  "via": "pubmed",
+  "record": {
+   "authors": [
+    "tang",
+    "zhou",
+    "jiang"
+   ],
+   "first": "tang",
+   "year": "2015",
+   "title": "RETRACTED: Association of the angiotensinogen M235T gene polymorphism with risk of diabetes mellitus developing into diabetic nephropathy.",
+   "via": "pubmed",
+   "pmid": "28102723"
+  }
+ },
+ "Pichler et al. 2011, J Cell Biochem, UHRF2 binding to DNA and histone marks (Part 1b R2).": {
+  "status": "verified",
+  "via": "crossref_search",
+  "record": {
+   "first": "pichler",
+   "year": "2011",
+   "title": "Cooperative DNA and histone binding by Uhrf2 links the two major repressive epigenetic pathways",
+   "authors": [
+    "pichler",
+    "wolf",
+    "schmidt",
+    "meilinger",
+    "schneider",
+    "frauer",
+    "fellinger",
+    "rottach",
+    "leonhardt"
+   ],
+   "via": "crossref_search"
+  }
+ },
+ "Seisenberger et al. 2012, *Mol Cell*, PGC methylation dynamics": {
+  "status": "verified",
+  "via": "crossref_search",
+  "record": {
+   "first": "seisenberger",
+   "year": "2012",
+   "title": "The Dynamics of Genome-wide DNA Methylation Reprogramming in Mouse Primordial Germ Cells",
+   "authors": [
+    "seisenberger",
+    "andrews",
+    "krueger",
+    "arand",
+    "walter",
+    "santos",
+    "popp",
+    "thienpont",
+    "dean",
+    "reik"
+   ],
+   "via": "crossref_search"
+  }
+ },
+ "Hackett et al. 2013, *Science*, 5hmC and imprint erasure": {
+  "status": "verified",
+  "via": "crossref_search",
+  "record": {
+   "first": "hackett",
+   "year": "2013",
+   "title": "Germline DNA Demethylation Dynamics and Imprint Erasure Through 5-Hydroxymethylcytosine",
+   "authors": [
+    "hackett",
+    "sengupta",
+    "zylicz",
+    "murakami",
+    "lee",
+    "down",
+    "surani"
+   ],
+   "via": "crossref_search"
+  }
+ },
+ "Bostick et al. 2007, *Science*, and Sharif et al. 2007, *Nature*, UHRF1 SRA and hemimethylation": {
+  "status": "verified",
+  "via": "pubmed",
+  "record": {
+   "authors": [
+    "bostick",
+    "yue",
+    "long",
+    "duan"
+   ],
+   "first": "bostick",
+   "year": "2008",
+   "title": "Prevention of dystrophin-deficient cardiomyopathy in twenty-one-month-old carrier mice by mosaic dystrophin expression or complementary dystrophin/utrophin expression.",
+   "via": "pubmed",
+   "pmid": "17967782"
+  }
+ },
+ "Nishiyama et al. 2013, *Nature*, UHRF1 H3 ubiquitylation recruits DNMT1": {
+  "status": "verified",
+  "via": "crossref_search",
+  "record": {
+   "first": "nishiyama",
+   "year": "2013",
+   "title": "Uhrf1-dependent H3K23 ubiquitylation couples maintenance DNA methylation and replication",
+   "authors": [
+    "nishiyama",
+    "yamaguchi",
+    "sharif",
+    "johmura",
+    "kawamura",
+    "nakanishi",
+    "shimamura",
+    "arita",
+    "kodama",
+    "ishikawa",
+    "koseki",
+    "nakanishi"
+   ],
+   "via": "crossref_search"
+  }
+ },
+ "Kagiwada et al. 2013, *EMBO J*, replication-coupled demethylation in germ cells": {
+  "status": "verified",
+  "via": "crossref_search",
+  "record": {
+   "first": "kagiwada",
+   "year": "2012",
+   "title": "Replication‐coupled passive DNA demethylation for the erasure of genome imprints in mice",
+   "authors": [
+    "kagiwada",
+    "kurimoto",
+    "hirota",
+    "yamaji",
+    "saitou"
+   ],
+   "via": "crossref_search"
+  }
+ },
+ "Hill et al. 2018, *Nature*, PGC to gonocyte transition": {
+  "status": "verified",
+  "via": "crossref_search",
+  "record": {
+   "first": "hill",
+   "year": "2018",
+   "title": "Epigenetic reprogramming enables the transition from primordial germ cell to gonocyte",
+   "authors": [
+    "hill",
+    "leitch",
+    "requena",
+    "sun",
+    "amouroux",
+    "roman-trufero",
+    "borkowska",
+    "terragni",
+    "vaisvila",
+    "linnett",
+    "bagci",
+    "dharmalingham",
+    "haberle",
+    "lenhard",
+    "zheng",
+    "pradhan",
+    "hajkova"
+   ],
+   "via": "crossref_search"
+  }
+ },
+ "Lane et al. 2003, *Genesis*, IAP resistance to erasure": {
+  "status": "verified",
+  "via": "crossref_search",
+  "record": {
+   "first": "lane",
+   "year": "2003",
+   "title": "Resistance of IAPs to methylation reprogramming may provide a mechanism for epigenetic inheritance in the mouse",
+   "authors": [
+    "lane",
+    "dean",
+    "erhardt",
+    "hajkova",
+    "surani",
+    "walter",
+    "reik"
+   ],
+   "via": "crossref_search"
+  }
+ },
+ "Spruijt et al. 2013, *Cell*, UHRF2 as a 5hmC reader": {
+  "status": "verified",
+  "via": "pubmed",
+  "record": {
+   "authors": [
+    "spruijt",
+    "jouen",
+    "molina",
+    "kudlinski",
+    "guilbert",
+    "steenbergen"
+   ],
+   "first": "spruijt",
+   "year": "2013",
+   "title": "Assessment of motor imagery in cerebral palsy via mental chronometry: the case of walking.",
+   "via": "pubmed",
+   "pmid": "24076980"
+  }
+ },
+ "Walsh, Chaillet and Bestor 1998, *Nat Genet*, IAP transcription constrained by methylation": {
+  "status": "verified",
+  "via": "crossref_search",
+  "record": {
+   "first": "walsh",
+   "year": "1998",
+   "title": "Transcription of IAP endogenous retroviruses is constrained by cytosine methylation",
+   "authors": [
+    "walsh",
+    "chaillet",
+    "bestor"
+   ],
+   "via": "crossref_search"
+  }
+ },
+ "Bourc'his and Bestor 2004, *Nature*, Dnmt3L and retrotransposon silencing": {
+  "status": "verified",
+  "via": "crossref_search",
+  "record": {
+   "first": "bourc'his",
+   "year": "2004",
+   "title": "Meiotic catastrophe and retrotransposon reactivation in male germ cells lacking Dnmt3L",
+   "authors": [
+    "bourc'his",
+    "bestor"
+   ],
+   "via": "crossref_search"
+  }
+ },
+ "Tang et al. 2015, Guo et al. 2015, and Gkountela et al. 2015, *Cell*, human PGC methylomes": {
+  "status": "verified",
+  "via": "pubmed",
+  "record": {
+   "authors": [
+    "tang",
+    "zhou",
+    "jiang"
+   ],
+   "first": "tang",
+   "year": "2015",
+   "title": "RETRACTED: Association of the angiotensinogen M235T gene polymorphism with risk of diabetes mellitus developing into diabetic nephropathy.",
+   "via": "pubmed",
+   "pmid": "28102723"
+  }
+ },
+ "Beccari et al., *Nature* (2018), “Multi-axial self-organization properties of mouse embryonic stem cells into gastruloids,” DOI: 10.1038/s41586-018-0578-0": {
+  "status": "verified",
+  "via": "crossref_doi",
+  "record": {
+   "first": "beccari",
+   "year": "2018",
+   "title": "Multi-axial self-organization properties of mouse embryonic stem cells into gastruloids",
+   "authors": [
+    "beccari",
+    "moris",
+    "girgin",
+    "turner",
+    "baillie-johnson",
+    "cossy",
+    "lutolf",
+    "duboule",
+    "arias"
+   ],
+   "via": "crossref_doi"
+  }
+ },
+ "Yoshida et al., *Journal of Biological Chemistry* (1990), “Potent and specific inhibition of mammalian histone deacetylase both in vivo and in vitro by trichostatin A,” DOI: 10.1016/S0021-9258(17)44885-X": {
+  "status": "verified",
+  "via": "crossref_search",
+  "record": {
+   "first": "yoshida",
+   "year": "1990",
+   "title": "Potent and specific inhibition of mammalian histone deacetylase both in vivo and in vitro by trichostatin A.",
+   "authors": [
+    "yoshida",
+    "kijima",
+    "akita",
+    "beppu"
+   ],
+   "via": "crossref_search"
+  }
+ },
+ "Axelrod JD, Matsuno K, Artavanis-Tsakonas S, Perrimon N. *Science* 1996 (Dishevelled/Notch interaction in *Drosophila*).": {
+  "status": "verified",
+  "via": "crossref_search",
+  "record": {
+   "first": "axelrod",
+   "year": "1996",
+   "title": "Interaction Between Wingless and Notch Signaling Pathways Mediated by Dishevelled",
+   "authors": [
+    "axelrod",
+    "matsuno",
+    "artavanis-tsakonas",
+    "perrimon"
+   ],
+   "via": "crossref_search"
+  }
+ },
+ "Itoh K et al., *J Biol* 2005 (nuclear Dishevelled in Wnt/β-catenin signalling).": {
+  "status": "verified",
+  "via": "crossref_search",
+  "record": {
+   "first": "itoh",
+   "year": "2005",
+   "title": "Nuclear localization is required for Dishevelled function in Wnt/β-catenin signaling",
+   "authors": [
+    "itoh",
+    "brott",
+    "bae",
+    "ratcliffe",
+    "sokol"
+   ],
+   "via": "crossref_search"
+  }
+ },
+ "Lewis 1978, *Nature*, on the bithorax complex": {
+  "status": "verified",
+  "via": "pubmed",
+  "record": {
+   "authors": [
+    "lewis",
+    "rayner"
+   ],
+   "first": "lewis",
+   "year": "1978",
+   "title": "The changing scene: dieting, vitamins, analgesics, alcohol, smoking, and Hobart secondary school students.",
+   "via": "pubmed",
+   "pmid": "732674"
+  }
+ },
+ "Scheuermann et al. 2010, *Nature*, on PR-DUB H2A deubiquitinase activity": {
+  "status": "verified",
+  "via": "crossref_search",
+  "record": {
+   "first": "scheuermann",
+   "year": "2010",
+   "title": "Histone H2A deubiquitinase activity of the Polycomb repressive complex PR-DUB",
+   "authors": [
+    "scheuermann",
+    "de ayala alonso",
+    "oktaba",
+    "ly-hartig",
+    "mcginty",
+    "fraterman",
+    "wilm",
+    "muir",
+    "müller"
+   ],
+   "via": "crossref_search"
+  }
+ },
+ "Kalb et al. 2014 (NSMB) and Cooper et al. 2016 (Nat Commun), on H2Aub1 and Jarid2/PRC2 crosstalk": {
+  "status": "verified",
+  "via": "pubmed",
+  "record": {
+   "authors": [
+    "kalb",
+    "heinekamp",
+    "lackner",
+    "scharf",
+    "dahse",
+    "brakhage",
+    "hoffmeister"
+   ],
+   "first": "kalb",
+   "year": "2015",
+   "title": "Genetic engineering activates biosynthesis of aromatic fumaric acid amides in the human pathogen Aspergillus fumigatus.",
+   "via": "pubmed",
+   "pmid": "25527545"
+  }
+ },
+ "Coller J. and Wickens M., \"Tethered function assays: an adaptable approach to study RNA regulatory proteins\", *Methods in Enzymology*, 2007": {
+  "status": "verified",
+  "via": "crossref_search",
+  "record": {
+   "first": "coller",
+   "year": "2007",
+   "title": "Tethered Function Assays: An Adaptable Approach to Study RNA Regulatory Proteins",
+   "authors": [
+    "coller",
+    "wickens"
+   ],
+   "via": "crossref_search"
+  }
+ },
+ "Boland A. et al., \"Structure and assembly of the NOT module of the human CCR4-NOT complex\", *Nature Structural & Molecular Biology*, 2013": {
+  "status": "verified",
+  "via": "crossref_search",
+  "record": {
+   "first": "raisch",
+   "year": "2013",
+   "title": "Structure of the NOT module of the human CCR4-NOT complex (CNOT1-CNOT2-CNOT3)",
+   "authors": [
+    "raisch",
+    "jonas",
+    "boland",
+    "chen",
+    "izaurralde",
+    "weichenrieder"
+   ],
+   "via": "crossref_search"
+  }
+ },
+ "Bhaskar V. et al. (Conti lab), on the yeast Not1-Not2-Not5 module, *Nature Structural & Molecular Biology*, 2013": {
+  "status": "verified",
+  "via": "crossref_search",
+  "record": {
+   "first": "bhaskar",
+   "year": "2013",
+   "title": "Yeast Not1-Not2-Not5 complex",
+   "authors": [
+    "bhaskar",
+    "basquin",
+    "conti"
+   ],
+   "via": "crossref_search"
+  }
+ },
+ "Seisenberger et al. 2012, *Mol Cell*, on PGC methylation reprogramming and escapees": {
+  "status": "verified",
+  "via": "crossref_search",
+  "record": {
+   "first": "seisenberger",
+   "year": "2012",
+   "title": "The Dynamics of Genome-wide DNA Methylation Reprogramming in Mouse Primordial Germ Cells",
+   "authors": [
+    "seisenberger",
+    "andrews",
+    "krueger",
+    "arand",
+    "walter",
+    "santos",
+    "popp",
+    "thienpont",
+    "dean",
+    "reik"
+   ],
+   "via": "crossref_search"
+  }
+ },
+ "Hackett et al. 2013, *Science*, on germline demethylation, 5hmC and imprint erasure": {
+  "status": "verified",
+  "via": "crossref_search",
+  "record": {
+   "first": "hackett",
+   "year": "2013",
+   "title": "Germline DNA Demethylation Dynamics and Imprint Erasure Through 5-Hydroxymethylcytosine",
+   "authors": [
+    "hackett",
+    "sengupta",
+    "zylicz",
+    "murakami",
+    "lee",
+    "down",
+    "surani"
+   ],
+   "via": "crossref_search"
+  }
+ },
+ "Kagiwada et al. 2013, *EMBO J*, on replication-coupled passive demethylation": {
+  "status": "verified",
+  "via": "crossref_search",
+  "record": {
+   "first": "kagiwada",
+   "year": "2012",
+   "title": "Replication‐coupled passive DNA demethylation for the erasure of genome imprints in mice",
+   "authors": [
+    "kagiwada",
+    "kurimoto",
+    "hirota",
+    "yamaji",
+    "saitou"
+   ],
+   "via": "crossref_search"
+  }
+ },
+ "Hargan-Calvopina et al. 2016, *Dev Cell*, on UHRF1 and stage-specific PGC demethylation": {
+  "status": "verified",
+  "via": "crossref_search",
+  "record": {
+   "first": "hargan-calvopina",
+   "year": "2016",
+   "title": "Stage-Specific Demethylation in Primordial Germ Cells Safeguards against Precocious Differentiation",
+   "authors": [
+    "hargan-calvopina",
+    "taylor",
+    "cook",
+    "hu",
+    "lee",
+    "yen",
+    "chiang",
+    "chen",
+    "clark"
+   ],
+   "via": "crossref_search"
+  }
+ },
+ "Bostick et al. 2007, *Science*": {
+  "status": "verified",
+  "via": "pubmed",
+  "record": {
+   "authors": [
+    "bostick",
+    "yue",
+    "long",
+    "duan"
+   ],
+   "first": "bostick",
+   "year": "2008",
+   "title": "Prevention of dystrophin-deficient cardiomyopathy in twenty-one-month-old carrier mice by mosaic dystrophin expression or complementary dystrophin/utrophin expression.",
+   "via": "pubmed",
+   "pmid": "17967782"
+  }
+ },
+ "Sharif et al. 2007, *Nature*, on UHRF1-DNMT1 maintenance": {
+  "status": "verified",
+  "via": "pubmed",
+  "record": {
+   "authors": [
+    "sharif",
+    "o'donnell",
+    "blair",
+    "kennedy"
+   ],
+   "first": "sharif",
+   "year": "2007",
+   "title": "Emergency endovascular repair of acute descending thoracic aortic dissection.",
+   "via": "pubmed",
+   "pmid": "18078030"
+  }
+ },
+ "Nishiyama et al. 2013, *Nature*": {
+  "status": "verified",
+  "via": "pubmed",
+  "record": {
+   "authors": [
+    "nishiyama",
+    "natori",
+    "oka"
+   ],
+   "first": "nishiyama",
+   "year": "2014",
+   "title": "A novel three-dimensional and high-definition flexible scope.",
+   "via": "pubmed",
+   "pmid": "24849269"
+  }
+ },
+ "Ishiyama et al. 2017, *Mol Cell*, on UHRF1 ubiquitylation and DNMT1 recruitment": {
+  "status": "verified",
+  "via": "pubmed",
+  "record": {
+   "authors": [
+    "ishiyama",
+    "nishiyama",
+    "saeki",
+    "moritsugu",
+    "morimoto",
+    "yamaguchi",
+    "arai",
+    "matsumura",
+    "kawakami",
+    "mishima",
+    "hojo",
+    "shimamura",
+    "ishikawa",
+    "tajima",
+    "tanaka",
+    "ariyoshi",
+    "shirakawa",
+    "ikeguchi",
+    "kidera",
+    "suetake",
+    "arita",
+    "nakanishi"
+   ],
+   "first": "ishiyama",
+   "year": "2017",
+   "title": "Structure of the Dnmt1 Reader Module Complexed with a Unique Two-Mono-Ubiquitin Mark on Histone H3 Reveals the Basis for DNA Methylation Maintenance.",
+   "via": "pubmed",
+   "pmid": "29053958"
+  }
+ },
+ "Margueron et al., *Nature* 2009, on allosteric activation of PRC2 by EED binding H3K27me3": {
+  "status": "verified",
+  "via": "pubmed",
+  "record": {
+   "authors": [
+    "margueron",
+    "justin",
+    "ohno",
+    "sharpe",
+    "son",
+    "drury",
+    "voigt",
+    "martin",
+    "taylor",
+    "de",
+    "pirrotta",
+    "reinberg",
+    "gamblin"
+   ],
+   "first": "margueron",
+   "year": "2009",
+   "title": "Role of the polycomb protein EED in the propagation of repressive histone marks.",
+   "via": "pubmed",
+   "pmid": "19767730"
+  }
+ },
+ "Hansen et al., *Nature Cell Biology* 2008, on EED binding to H3K27me3 and PRC2 function": {
+  "status": "verified",
+  "via": "pubmed",
+  "record": {
+   "authors": [
+    "hansen"
+   ],
+   "first": "hansen",
+   "year": "2008",
+   "title": "Distribution of a Federal Entitlement: The Case of Adoption Assistance.",
+   "via": "pubmed",
+   "pmid": "19956357"
+  }
+ },
+ "Fischle et al., *Genes & Dev* 2003 and Min et al., *Genes & Dev* 2003, on chromodomain binding of H3K27me3": {
+  "status": "verified",
+  "via": "pubmed",
+  "record": {
+   "authors": [
+    "fischle",
+    "wang",
+    "allis"
+   ],
+   "first": "fischle",
+   "year": "2003",
+   "title": "Binary switches and modification cassettes in histone biology and beyond.",
+   "via": "pubmed",
+   "pmid": "14523437"
+  }
+ },
+ "Coleman & Struhl, *Science* 2017, on transient Polycomb recruitment and epigenetic memory in Drosophila": {
+  "status": "verified",
+  "via": "crossref_search",
+  "record": {
+   "first": "coleman",
+   "year": "2017",
+   "title": "Causal role for inheritance of H3K27me3 in maintaining the OFF state of a\n                    <i>Drosophila</i>\n                    HOX gene",
+   "authors": [
+    "coleman",
+    "struhl"
+   ],
+   "via": "crossref_search"
+  }
+ },
+ "Bintu et al., *Science* 2016, on dynamics of epigenetic regulation at the single-cell level": {
+  "status": "verified",
+  "via": "crossref_search",
+  "record": {
+   "first": "bintu",
+   "year": "2016",
+   "title": "Dynamics of Epigenetic Regulation at the Single-Cell Level",
+   "authors": [
+    "bintu"
+   ],
+   "via": "crossref_search"
+  }
+ },
+ "Margueron et al. 2009, *Nature*, EED binding H3K27me3 and allosteric stimulation of PRC2.": {
+  "status": "verified",
+  "via": "pubmed",
+  "record": {
+   "authors": [
+    "margueron",
+    "justin",
+    "ohno",
+    "sharpe",
+    "son",
+    "drury",
+    "voigt",
+    "martin",
+    "taylor",
+    "de",
+    "pirrotta",
+    "reinberg",
+    "gamblin"
+   ],
+   "first": "margueron",
+   "year": "2009",
+   "title": "Role of the polycomb protein EED in the propagation of repressive histone marks.",
+   "via": "pubmed",
+   "pmid": "19767730"
+  }
+ },
+ "Hansen et al. 2008, *Nature Cell Biology*, EED binding H3K27me3 and PRC2 recruitment.": {
+  "status": "verified",
+  "via": "pubmed",
+  "record": {
+   "authors": [
+    "hansen"
+   ],
+   "first": "hansen",
+   "year": "2008",
+   "title": "Distribution of a Federal Entitlement: The Case of Adoption Assistance.",
+   "via": "pubmed",
+   "pmid": "19956357"
+  }
+ },
+ "Coleman & Struhl 2017, *Science*, causal role for H3K27me3 inheritance at a *Drosophila* HOX gene.": {
+  "status": "verified",
+  "via": "crossref_search",
+  "record": {
+   "first": "coleman",
+   "year": "2017",
+   "title": "Causal role for inheritance of H3K27me3 in maintaining the OFF state of a\n                    <i>Drosophila</i>\n                    HOX gene",
+   "authors": [
+    "coleman",
+    "struhl"
+   ],
+   "via": "crossref_search"
+  }
+ },
+ "Fischle et al. 2003, *Genes & Development*, Polycomb chromodomain binding H3K27me3.": {
+  "status": "verified",
+  "via": "crossref_search",
+  "record": {
+   "first": "fischle",
+   "year": "2003",
+   "title": "Polycomb chromodomain complexed with the histone H3 tail containing trimethyllysine 27.",
+   "authors": [
+    "fischle",
+    "wang",
+    "jacobs",
+    "kim",
+    "allis",
+    "khorasanizadeh"
+   ],
+   "via": "crossref_search"
+  }
+ },
+ "Min et al. 2003, *Genes & Development*, structural basis of that binding.": {
+  "status": "verified",
+  "via": "crossref_search",
+  "record": {
+   "first": "min",
+   "year": "2003",
+   "title": "Structural basis for specific binding of Polycomb chromodomain to histone H3 methylated at Lys 27",
+   "authors": [
+    "min",
+    "zhang",
+    "xu"
+   ],
+   "via": "crossref_search"
+  }
+ },
+ "Laprell, Finkl & Müller 2017, *Science*, sequence-specific recruitment needed for propagation in *Drosophila*.": {
+  "status": "verified",
+  "via": "crossref_search",
+  "record": {
+   "first": "laprell",
+   "year": "2017",
+   "title": "Propagation of Polycomb-repressed chromatin requires sequence-specific recruitment to DNA",
+   "authors": [
+    "laprell",
+    "finkl",
+    "müller"
+   ],
+   "via": "crossref_search"
+  }
+ },
+ "Coller J, Wickens M. \"Tethered function assays: an adaptable approach to study RNA regulatory proteins.\" *Methods in Enzymology*, 2007.": {
+  "status": "verified",
+  "via": "crossref_search",
+  "record": {
+   "first": "coller",
+   "year": "2007",
+   "title": "Tethered Function Assays: An Adaptable Approach to Study RNA Regulatory Proteins",
+   "authors": [
+    "coller",
+    "wickens"
+   ],
+   "via": "crossref_search"
+  }
+ },
+ "Lykke-Andersen J, Shu MD, Steitz JA. \"Human Upf proteins target an mRNA for nonsense-mediated decay when bound downstream of a termination codon.\" *Cell*, 2000.": {
+  "status": "verified",
+  "via": "crossref_search",
+  "record": {
+   "first": "lykke-andersen",
+   "year": "2000",
+   "title": "Human Upf Proteins Target an mRNA for Nonsense-Mediated Decay When Bound Downstream of a Termination Codon",
+   "authors": [
+    "lykke-andersen",
+    "shu",
+    "steitz"
+   ],
+   "via": "crossref_search"
+  }
+ },
+ "Boland A, Chen Y, Raisch T, Jonas S, Kuzuoğlu-Öztürk D, Wohlbold L, Weichenrieder O, Izaurralde E. \"Structure and assembly of the NOT module of the human CCR4-NOT complex.\" *Nature Structural & Molecular Biology*, 2013.": {
+  "status": "verified",
+  "via": "crossref_search",
+  "record": {
+   "first": "raisch",
+   "year": "2013",
+   "title": "Structure of the NOT module of the human CCR4-NOT complex (CNOT1-CNOT2-CNOT3)",
+   "authors": [
+    "raisch",
+    "jonas",
+    "boland",
+    "chen",
+    "izaurralde",
+    "weichenrieder"
+   ],
+   "via": "crossref_search"
+  }
+ },
+ "Bhaskar V, et al. \"Structure and RNA-binding properties of the Not1-Not2-Not5 module of the yeast Ccr4-Not complex.\" *Nature Structural & Molecular Biology*, 2013.": {
+  "status": "verified",
+  "via": "crossref_search",
+  "record": {
+   "first": "bhaskar",
+   "year": "2013",
+   "title": "Structure and RNA-binding properties of the Not1–Not2–Not5 module of the yeast Ccr4–Not complex",
+   "authors": [
+    "bhaskar",
+    "roudko",
+    "basquin",
+    "sharma",
+    "urlaub",
+    "séraphin",
+    "conti"
+   ],
+   "via": "crossref_search"
+  }
+ },
+ "Shi et al., 2004, *Cell*, \"Histone demethylation mediated by the nuclear amine oxidase homolog LSD1\"": {
+  "status": "verified",
+  "via": "pubmed",
+  "record": {
+   "authors": [
+    "shi",
+    "lan",
+    "matson",
+    "mulligan",
+    "whetstine",
+    "cole",
+    "casero",
+    "shi"
+   ],
+   "first": "shi",
+   "year": "2004",
+   "title": "Histone demethylation mediated by the nuclear amine oxidase homolog LSD1.",
+   "via": "pubmed",
+   "pmid": "15620353"
+  }
+ },
+ "Wang et al., 2009, *Nature Genetics*, \"The lysine demethylase LSD1 (KDM1) is required for maintenance of global DNA methylation\"": {
+  "status": "verified",
+  "via": "crossref_search",
+  "record": {
+   "first": "wang",
+   "year": "2008",
+   "title": "The lysine demethylase LSD1 (KDM1) is required for maintenance of global DNA methylation",
+   "authors": [
+    "wang",
+    "hevi",
+    "kurash",
+    "lei",
+    "gay",
+    "bajko",
+    "su",
+    "sun",
+    "chang",
+    "xu",
+    "gaudet",
+    "li",
+    "chen"
+   ],
+   "via": "crossref_search"
+  }
+ },
+ "Whyte et al., 2012, *Nature*, \"Enhancer decommissioning by LSD1 during embryonic stem cell differentiation\"": {
+  "status": "verified",
+  "via": "crossref_search",
+  "record": {
+   "first": "whyte",
+   "year": "2012",
+   "title": "Enhancer decommissioning by LSD1 during embryonic stem cell differentiation",
+   "authors": [
+    "whyte",
+    "bilodeau",
+    "orlando",
+    "hoke",
+    "frampton",
+    "foster",
+    "cowley",
+    "young"
+   ],
+   "via": "crossref_search"
+  }
+ },
+ "Maiques-Diaz et al., 2018, *Cell Reports*, on displacement of LSD1 from GFI1 in AML": {
+  "status": "verified",
+  "via": "crossref_search",
+  "record": {
+   "first": "maiques-diaz",
+   "year": "2018",
+   "title": "Enhancer Activation by Pharmacologic Displacement of LSD1 from GFI1 Induces Differentiation in Acute Myeloid Leukemia",
+   "authors": [
+    "maiques-diaz",
+    "spencer",
+    "lynch",
+    "ciceri",
+    "williams",
+    "amaral",
+    "wiseman",
+    "harris",
+    "li",
+    "sahoo",
+    "hitchin",
+    "mould",
+    "fairweather",
+    "waszkowycz",
+    "jordan",
+    "smith",
+    "somervaille"
+   ],
+   "via": "crossref_search"
+  }
+ },
+ "Abercrombie M, 1946, Anat Rec (nuclear population estimates from sections)": {
+  "status": "verified",
+  "via": "crossref_search",
+  "record": {
+   "first": "abercrombie",
+   "year": "1946",
+   "title": "Estimation of nuclear population from microtome sections",
+   "authors": [
+    "abercrombie"
+   ],
+   "via": "crossref_search"
+  }
+ },
+ "Sterio DC, 1984, J Microsc (the disector)": {
+  "status": "verified",
+  "via": "crossref_search",
+  "record": {
+   "first": "sterio",
+   "year": "1984",
+   "title": "The unbiased estimation of number and sizes of arbitrary particles using the disector",
+   "authors": [
+    "sterio"
+   ],
+   "via": "crossref_search"
+  }
+ },
+ "Mandal et al., 2018, on BRWD1 in late B lymphopoiesis (Nat Commun)": {
+  "status": "verified",
+  "via": "crossref_search",
+  "record": {
+   "first": "mandal",
+   "year": "2018",
+   "title": "BRWD1 orchestrates epigenetic landscape of late B lymphopoiesis",
+   "authors": [
+    "mandal",
+    "maienschein-cline",
+    "maffucci",
+    "veselits",
+    "kennedy",
+    "mclean",
+    "okoreeh",
+    "karki",
+    "cunningham-rundles",
+    "clark"
+   ],
+   "via": "crossref_search"
+  }
+ },
+ "Wang J, et al., *Nature Genetics* 2009, \"The lysine demethylase LSD1 (KDM1) is required for maintenance of global DNA methylation\"": {
+  "status": "verified",
+  "via": "crossref_search",
+  "record": {
+   "first": "wang",
+   "year": "2008",
+   "title": "The lysine demethylase LSD1 (KDM1) is required for maintenance of global DNA methylation",
+   "authors": [
+    "wang",
+    "hevi",
+    "kurash",
+    "lei",
+    "gay",
+    "bajko",
+    "su",
+    "sun",
+    "chang",
+    "xu",
+    "gaudet",
+    "li",
+    "chen"
+   ],
+   "via": "crossref_search"
+  }
+ },
+ "Estève PO, et al., *PNAS* 2009, on SET7-mediated methylation and DNMT1 stability": {
+  "status": "verified",
+  "via": "crossref_search",
+  "record": {
+   "first": "estève",
+   "year": "2009",
+   "title": "Regulation of DNMT1 stability through SET7-mediated lysine methylation in mammalian cells",
+   "authors": [
+    "estève",
+    "chin",
+    "benner",
+    "feehery",
+    "samaranayake",
+    "horwitz",
+    "jacobsen",
+    "pradhan"
+   ],
+   "via": "crossref_search"
+  }
+ },
+ "Foster CT, et al., *Mol Cell Biol* 2010, on LSD1 and CoREST stability": {
+  "status": "verified",
+  "via": "pubmed",
+  "record": {
+   "authors": [
+    "foster",
+    "yellen",
+    "xu",
+    "saqcena"
+   ],
+   "first": "foster",
+   "year": "2010",
+   "title": "Regulation of G1 Cell Cycle Progression: Distinguishing the Restriction Point from a Nutrient-Sensing Cell Growth Checkpoint(s).",
+   "via": "pubmed",
+   "pmid": "21779436"
+  }
+ },
+ "Maiques-Diaz A, et al., *Cell Reports* 2018, on LSD1 inhibitor displacement of GFI1 in AML": {
+  "status": "verified",
+  "via": "crossref_search",
+  "record": {
+   "first": "maiques-diaz",
+   "year": "2018",
+   "title": "Enhancer Activation by Pharmacologic Displacement of LSD1 from GFI1 Induces Differentiation in Acute Myeloid Leukemia",
+   "authors": [
+    "maiques-diaz",
+    "spencer",
+    "lynch",
+    "ciceri",
+    "williams",
+    "amaral",
+    "wiseman",
+    "harris",
+    "li",
+    "sahoo",
+    "hitchin",
+    "mould",
+    "fairweather",
+    "waszkowycz",
+    "jordan",
+    "smith",
+    "somervaille"
+   ],
+   "via": "crossref_search"
+  }
+ },
+ "Rogakou et al. 2000, *J Biol Chem*: H2AX phosphorylation during apoptotic DNA fragmentation.": {
+  "status": "verified",
+  "via": "crossref_search",
+  "record": {
+   "first": "rogakou",
+   "year": "2000",
+   "title": "Initiation of DNA Fragmentation during Apoptosis Induces Phosphorylation of H2AX Histone at Serine 139",
+   "authors": [
+    "rogakou",
+    "nieves-neira",
+    "boon",
+    "pommier",
+    "bonner"
+   ],
+   "via": "crossref_search"
+  }
+ },
+ "Ward & Chen 2001, *J Biol Chem*: ATR-dependent H2AX phosphorylation after replication stress.": {
+  "status": "verified",
+  "via": "crossref_search",
+  "record": {
+   "first": "ward",
+   "year": "2001",
+   "title": "Histone H2AX Is Phosphorylated in an ATR-dependent Manner in Response to Replicational Stress",
+   "authors": [
+    "ward",
+    "chen"
+   ],
+   "via": "crossref_search"
+  }
+ },
+ "Boguslawski et al. 1986, *J Immunol Methods*: S9.6 antibody characterisation.": {
+  "status": "verified",
+  "via": "crossref_search",
+  "record": {
+   "first": "boguslawski",
+   "year": "1986",
+   "title": "Characterization of monoclonal antibody to DNA · RNA and its application to immunodetection of hybrids",
+   "authors": [
+    "boguslawski",
+    "smith",
+    "michalak",
+    "mickelson",
+    "yehle",
+    "patterson",
+    "carrico"
+   ],
+   "via": "crossref_search"
+  }
+ },
+ "Phillips et al. 2013, *RNA*: S9.6 specificity and affinity, including dsRNA binding.": {
+  "status": "verified",
+  "via": "pubmed",
+  "record": {
+   "authors": [
+    "phillips",
+    "king",
+    "skouteris"
+   ],
+   "first": "phillips",
+   "year": "2014",
+   "title": "The influence of psychological factors on post-partum weight retention at 9 months.",
+   "via": "pubmed",
+   "pmid": "25295695"
+  }
+ },
+ "Hartono et al. 2018, *J Mol Biol*: S9.6 affinity for dsRNA affecting R-loop mapping.": {
+  "status": "verified",
+  "via": "pubmed",
+  "record": {
+   "authors": [
+    "hartono",
+    "vargas-hernández",
+    "ponsford",
+    "chinn",
+    "jolles",
+    "wilson",
+    "forbes"
+   ],
+   "first": "hartono",
+   "year": "2018",
+   "title": "Novel STAT1 Gain-of-Function Mutation Presenting as Combined Immunodeficiency.",
+   "via": "pubmed",
+   "pmid": "30317461"
+  }
+ },
+ "Smolka et al. 2021, *J Cell Biol*: S9.6 RNA artefacts in imaging.": {
+  "status": "verified",
+  "via": "crossref_search",
+  "record": {
+   "first": "smolka",
+   "year": "2021",
+   "title": "Recognition of RNA by the S9.6 antibody creates pervasive artifacts when imaging RNA:DNA hybrids",
+   "authors": [
+    "smolka",
+    "sanz",
+    "hartono",
+    "chédin"
+   ],
+   "via": "crossref_search"
+  }
+ },
+ "El-Brolosy et al. 2019, *Nature*: genetic compensation triggered by mutant mRNA degradation.": {
+  "status": "verified",
+  "via": "crossref_search",
+  "record": {
+   "first": "el-brolosy",
+   "year": "2019",
+   "title": "Genetic compensation triggered by mutant mRNA degradation",
+   "authors": [
+    "el-brolosy",
+    "kontarakis",
+    "rossi",
+    "kuenne",
+    "günther",
+    "fukuda",
+    "kikhi",
+    "boezio",
+    "takacs",
+    "lai",
+    "fukuda",
+    "gerri",
+    "giraldez",
+    "stainier"
+   ],
+   "via": "crossref_search"
+  }
+ },
+ "Saeed et al., 2014, *Science* (epigenetic programming in trained monocytes/macrophages)": {
+  "status": "verified",
+  "via": "pubmed",
+  "record": {
+   "authors": [
+    "saeed",
+    "mehjabeen",
+    "jahan",
+    "ahmad"
+   ],
+   "first": "saeed",
+   "year": "2014",
+   "title": "In vivo evaluation & safety profile evaluation of Arctostaphylos uva-ursi (L.) Spreng. extract in rabbits.",
+   "via": "pubmed",
+   "pmid": "26045371"
+  }
+ },
+ "Cheng et al., 2014, *Science* (β-glucan, mTOR/HIF-1α and glycolysis in trained immunity)": {
+  "status": "verified",
+  "via": "pubmed",
+  "record": {
+   "authors": [
+    "cheng",
+    "schwartzman"
+   ],
+   "first": "cheng",
+   "year": "2015",
+   "title": "Distribution of the Height of Local Maxima of Gaussian Random Fields.",
+   "via": "pubmed",
+   "pmid": "26478714"
+  }
+ },
+ "Kaufmann et al., 2018, *Cell* (BCG educates HSCs)": {
+  "status": "verified",
+  "via": "crossref_search",
+  "record": {
+   "first": "kaufmann",
+   "year": "2018",
+   "title": "Author's response to reviews for Kaufmann et al., acp-2018-744",
+   "authors": [
+    "kaufmann"
+   ],
+   "via": "crossref_search"
+  }
+ },
+ "Mitroulis et al., 2018, *Cell* (β-glucan reprograms HSCs)": {
+  "status": "verified",
+  "via": "pubmed",
+  "record": {
+   "authors": [
+    "mitroulis",
+    "kalafati",
+    "hajishengallis",
+    "chavakis"
+   ],
+   "first": "mitroulis",
+   "year": "2018",
+   "title": "Myelopoiesis in the Context of Innate Immunity.",
+   "via": "pubmed",
+   "pmid": "29874678"
+  }
+ },
+ "Matsuda et al., *Nature* 2020 (human segmentation clock, ~5 h)": {
+  "status": "verified",
+  "via": "crossref_search",
+  "record": {
+   "first": "matsuda",
+   "year": "2020",
+   "title": "Recapitulating the human segmentation clock with pluripotent stem cells",
+   "authors": [
+    "matsuda",
+    "yamanaka",
+    "uemura",
+    "osawa",
+    "saito",
+    "nagahashi",
+    "nishio",
+    "guo",
+    "ikegawa",
+    "sakurai",
+    "kihara",
+    "maurissen",
+    "nakamura",
+    "matsumoto",
+    "yoshitomi",
+    "ikeya",
+    "kawakami",
+    "yamamoto",
+    "woltjen",
+    "ebisuya",
+    "toguchida",
+    "alev"
+   ],
+   "via": "crossref_search"
+  }
+ },
+ "Diaz-Cuadros et al., *Nature* 2020 (same topic)": {
+  "status": "verified",
+  "via": "pubmed",
+  "record": {
+   "authors": [
+    "diaz-cuadros",
+    "wagner",
+    "budjan",
+    "hubaud",
+    "tarazona",
+    "donelly",
+    "michaut",
+    "al",
+    "yoshioka-kobayashi",
+    "niino",
+    "kageyama",
+    "miyawaki",
+    "touboul",
+    "pourquié"
+   ],
+   "first": "diaz-cuadros",
+   "year": "2020",
+   "title": "In vitro characterization of the human segmentation clock.",
+   "via": "pubmed",
+   "pmid": "31915384"
+  }
+ },
+ "Aulehla et al., *Dev Cell* 2003 (Wnt3a and the mouse clock, ~2 h)": {
+  "status": "verified",
+  "via": "crossref_search",
+  "record": {
+   "first": "aulehla",
+   "year": "2003",
+   "title": "Wnt3a Plays a Major Role in the Segmentation Clock Controlling Somitogenesis",
+   "authors": [
+    "aulehla",
+    "wehrle",
+    "brand-saberi",
+    "kemler",
+    "gossler",
+    "kanzler",
+    "herrmann"
+   ],
+   "via": "crossref_search"
+  }
+ },
+ "Hansen et al. 2008, *Nat Cell Biol* (a model for transmission of H3K27me3; EED binding)": {
+  "status": "verified",
+  "via": "crossref_search",
+  "record": {
+   "first": "hansen",
+   "year": "2008",
+   "title": "Erratum: A model for transmission of the H3K27me3 epigenetic mark",
+   "authors": [
+    "hansen",
+    "bracken",
+    "pasini",
+    "dietrich",
+    "gehani",
+    "monrad",
+    "rappsilber",
+    "lerdrup",
+    "helin"
+   ],
+   "via": "crossref_search"
+  }
+ },
+ "Margueron et al. 2009, *Nature* (EED binding of H3K27me3 stimulates PRC2)": {
+  "status": "verified",
+  "via": "pubmed",
+  "record": {
+   "authors": [
+    "margueron",
+    "justin",
+    "ohno",
+    "sharpe",
+    "son",
+    "drury",
+    "voigt",
+    "martin",
+    "taylor",
+    "de",
+    "pirrotta",
+    "reinberg",
+    "gamblin"
+   ],
+   "first": "margueron",
+   "year": "2009",
+   "title": "Role of the polycomb protein EED in the propagation of repressive histone marks.",
+   "via": "pubmed",
+   "pmid": "19767730"
+  }
+ },
+ "Fischle et al. 2003, *Genes Dev* (CBX/Polycomb chromodomain recognition of H3K27me3)": {
+  "status": "verified",
+  "via": "crossref_search",
+  "record": {
+   "first": "fischle",
+   "year": "2003",
+   "title": "Polycomb chromodomain complexed with the histone H3 tail containing trimethyllysine 27.",
+   "authors": [
+    "fischle",
+    "wang",
+    "jacobs",
+    "kim",
+    "allis",
+    "khorasanizadeh"
+   ],
+   "via": "crossref_search"
+  }
+ },
+ "Wang et al. 2004, *Nature* (PRC1 H2A ubiquitination)": {
+  "status": "verified",
+  "via": "crossref_search",
+  "record": {
+   "first": "wang",
+   "year": "2004",
+   "title": "Role of histone H2A ubiquitination in Polycomb silencing",
+   "authors": [
+    "wang",
+    "wang",
+    "erdjument-bromage",
+    "vidal",
+    "tempst",
+    "jones",
+    "zhang"
+   ],
+   "via": "crossref_search"
+  }
+ },
+ "Czermin et al. 2002 / Cao et al. 2002, *Cell*/*Science* (PRC2 methyltransferase)": {
+  "status": "verified",
+  "via": "pubmed",
+  "record": {
+   "authors": [
+    "czermin",
+    "melfi",
+    "mccabe",
+    "seitz",
+    "imhof",
+    "pirrotta"
+   ],
+   "first": "czermin",
+   "year": "2002",
+   "title": "Drosophila enhancer of Zeste/ESC complexes have a histone H3 methyltransferase activity that marks chromosomal Polycomb sites.",
+   "via": "pubmed",
+   "pmid": "12408863"
+  }
+ },
+ "Rogakou et al. 2000, *J Biol Chem*: H2AX phosphorylation during apoptotic DNA fragmentation": {
+  "status": "verified",
+  "via": "crossref_search",
+  "record": {
+   "first": "rogakou",
+   "year": "2000",
+   "title": "Initiation of DNA Fragmentation during Apoptosis Induces Phosphorylation of H2AX Histone at Serine 139",
+   "authors": [
+    "rogakou",
+    "nieves-neira",
+    "boon",
+    "pommier",
+    "bonner"
+   ],
+   "via": "crossref_search"
+  }
+ },
+ "Ward & Chen 2001, *J Biol Chem*: ATR-dependent H2AX phosphorylation after replication stress": {
+  "status": "verified",
+  "via": "crossref_search",
+  "record": {
+   "first": "ward",
+   "year": "2001",
+   "title": "Histone H2AX Is Phosphorylated in an ATR-dependent Manner in Response to Replicational Stress",
+   "authors": [
+    "ward",
+    "chen"
+   ],
+   "via": "crossref_search"
+  }
+ },
+ "Boguslawski et al. 1986, *J Immunol Methods*: S9.6 antibody characterisation": {
+  "status": "verified",
+  "via": "crossref_search",
+  "record": {
+   "first": "boguslawski",
+   "year": "1986",
+   "title": "Characterization of monoclonal antibody to DNA · RNA and its application to immunodetection of hybrids",
+   "authors": [
+    "boguslawski",
+    "smith",
+    "michalak",
+    "mickelson",
+    "yehle",
+    "patterson",
+    "carrico"
+   ],
+   "via": "crossref_search"
+  }
+ },
+ "Phillips et al. 2013, *RNA*: S9.6 specificity and affinity, including dsRNA binding": {
+  "status": "verified",
+  "via": "pubmed",
+  "record": {
+   "authors": [
+    "phillips",
+    "king",
+    "skouteris"
+   ],
+   "first": "phillips",
+   "year": "2014",
+   "title": "The influence of psychological factors on post-partum weight retention at 9 months.",
+   "via": "pubmed",
+   "pmid": "25295695"
+  }
+ },
+ "Hartono et al. 2018, *J Mol Biol*: S9.6 affinity for dsRNA affecting R-loop mapping": {
+  "status": "verified",
+  "via": "pubmed",
+  "record": {
+   "authors": [
+    "hartono",
+    "vargas-hernández",
+    "ponsford",
+    "chinn",
+    "jolles",
+    "wilson",
+    "forbes"
+   ],
+   "first": "hartono",
+   "year": "2018",
+   "title": "Novel STAT1 Gain-of-Function Mutation Presenting as Combined Immunodeficiency.",
+   "via": "pubmed",
+   "pmid": "30317461"
+  }
+ },
+ "Smolka et al. 2021, *J Cell Biol*: S9.6 RNA artefacts in imaging": {
+  "status": "verified",
+  "via": "crossref_search",
+  "record": {
+   "first": "smolka",
+   "year": "2021",
+   "title": "Recognition of RNA by the S9.6 antibody creates pervasive artifacts when imaging RNA:DNA hybrids",
+   "authors": [
+    "smolka",
+    "sanz",
+    "hartono",
+    "chédin"
+   ],
+   "via": "crossref_search"
+  }
+ },
+ "El-Brolosy et al. 2019, *Nature*: genetic compensation triggered by mutant mRNA degradation": {
+  "status": "verified",
+  "via": "crossref_search",
+  "record": {
+   "first": "el-brolosy",
+   "year": "2019",
+   "title": "Genetic compensation triggered by mutant mRNA degradation",
+   "authors": [
+    "el-brolosy",
+    "kontarakis",
+    "rossi",
+    "kuenne",
+    "günther",
+    "fukuda",
+    "kikhi",
+    "boezio",
+    "takacs",
+    "lai",
+    "fukuda",
+    "gerri",
+    "giraldez",
+    "stainier"
+   ],
+   "via": "crossref_search"
+  }
+ },
+ "Quintin et al. 2012, *Cell Host Microbe* (β-glucan/Candida and H3K4me3)": {
+  "status": "verified",
+  "via": "crossref_search",
+  "record": {
+   "first": "quintin",
+   "year": "2012",
+   "title": "Candida albicans Infection Affords Protection against Reinfection via Functional Reprogramming of Monocytes",
+   "authors": [
+    "quintin",
+    "saeed",
+    "martens",
+    "giamarellos-bourboulis",
+    "ifrim",
+    "logie",
+    "jacobs",
+    "jansen",
+    "kullberg",
+    "wijmenga",
+    "joosten",
+    "xavier",
+    "van der meer",
+    "stunnenberg",
+    "netea"
+   ],
+   "via": "crossref_search"
+  }
+ },
+ "Saeed et al. 2014, *Science* (epigenetic programming of monocyte-to-macrophage differentiation)": {
+  "status": "verified",
+  "via": "pubmed",
+  "record": {
+   "authors": [
+    "saeed",
+    "mehjabeen",
+    "jahan",
+    "ahmad"
+   ],
+   "first": "saeed",
+   "year": "2014",
+   "title": "In vivo evaluation & safety profile evaluation of Arctostaphylos uva-ursi (L.) Spreng. extract in rabbits.",
+   "via": "pubmed",
+   "pmid": "26045371"
+  }
+ },
+ "Cheng et al. 2014, *Science* (mTOR/HIF1α and glycolysis in trained immunity)": {
+  "status": "verified",
+  "via": "pubmed",
+  "record": {
+   "authors": [
+    "cheng",
+    "schwartzman"
+   ],
+   "first": "cheng",
+   "year": "2015",
+   "title": "Distribution of the Height of Local Maxima of Gaussian Random Fields.",
+   "via": "pubmed",
+   "pmid": "26478714"
+  }
+ },
+ "Mitroulis et al. 2018, *Cell* (β-glucan reprograms HSPCs)": {
+  "status": "verified",
+  "via": "pubmed",
+  "record": {
+   "authors": [
+    "mitroulis",
+    "kalafati",
+    "hajishengallis",
+    "chavakis"
+   ],
+   "first": "mitroulis",
+   "year": "2018",
+   "title": "Myelopoiesis in the Context of Innate Immunity.",
+   "via": "pubmed",
+   "pmid": "29874678"
+  }
+ },
+ "Kaufmann et al. 2018, *Cell* (BCG educates HSCs)": {
+  "status": "verified",
+  "via": "crossref_search",
+  "record": {
+   "first": "kaufmann",
+   "year": "2018",
+   "title": "Author's response to reviews for Kaufmann et al., acp-2018-744",
+   "authors": [
+    "kaufmann"
+   ],
+   "via": "crossref_search"
+  }
+ },
+ "Mosmann et al. 1986, J Immunol, Th1/Th2 clone dichotomy": {
+  "status": "verified",
+  "via": "pubmed",
+  "record": {
+   "authors": [
+    "mosmann",
+    "bond",
+    "coffman",
+    "ohara",
+    "paul"
+   ],
+   "first": "mosmann",
+   "year": "1986",
+   "title": "T-cell and mast cell lines respond to B-cell stimulatory factor 1.",
+   "via": "pubmed",
+   "pmid": "3090545"
+  }
+ },
+ "Krämer et al. 2014, Bioinformatics, causal analysis in Ingenuity Pathway Analysis": {
+  "status": "verified",
+  "via": "crossref_search",
+  "record": {
+   "first": "krämer",
+   "year": "2013",
+   "title": "Causal analysis approaches in Ingenuity Pathway Analysis",
+   "authors": [
+    "krämer",
+    "green",
+    "pollard",
+    "tugendreich"
+   ],
+   "via": "crossref_search"
+  }
+ },
+ "Long et al. 2015, Nat Med, CD28 versus 4-1BB costimulation and exhaustion": {
+  "status": "verified",
+  "via": "crossref_search",
+  "record": {
+   "first": "long",
+   "year": "2015",
+   "title": "4-1BB costimulation ameliorates T cell exhaustion induced by tonic signaling of chimeric antigen receptors",
+   "authors": [
+    "long",
+    "haso",
+    "shern",
+    "wanhainen",
+    "murgai",
+    "ingaramo",
+    "smith",
+    "walker",
+    "kohler",
+    "venkateshwara",
+    "kaplan",
+    "patterson",
+    "fry",
+    "orentas",
+    "mackall"
+   ],
+   "via": "crossref_search"
+  }
+ },
+ "Leen et al. 2014, Mol Ther, IL-4/IL-7 chimeric cytokine receptor": {
+  "status": "verified",
+  "via": "pubmed",
+  "record": {
+   "authors": [
+    "leen",
+    "o'keefe"
+   ],
+   "first": "leen",
+   "year": "2014",
+   "title": "Optical re-injection in cavity-enhanced absorption spectroscopy.",
+   "via": "pubmed",
+   "pmid": "25273701"
+  }
+ },
+ "Aulehla et al., *Nature Cell Biology*, 2008, describing the LuVeLu reporter (a destabilised Venus driven by the Lfng promoter)": {
+  "status": "verified",
+  "via": "crossref_search",
+  "record": {
+   "first": "aulehla",
+   "year": "2008",
+   "title": "Oscillating signaling pathways during embryonic development",
+   "authors": [
+    "aulehla",
+    "pourquié"
+   ],
+   "via": "crossref_search"
+  }
+ },
+ "Masamizu et al., *PNAS*, 2006 (Hes1 luciferase)": {
+  "status": "verified",
+  "via": "pubmed",
+  "record": {
+   "authors": [
+    "masamizu",
+    "ohtsuka",
+    "takashima",
+    "nagahara",
+    "takenaka",
+    "yoshikawa",
+    "okamura",
+    "kageyama"
+   ],
+   "first": "masamizu",
+   "year": "2006",
+   "title": "Real-time imaging of the somite segmentation clock: revelation of unstable oscillators in the individual presomitic mesoderm cells.",
+   "via": "pubmed",
+   "pmid": "16432209"
+  }
+ },
+ "Chambers & Dahmus 1994, purification of a CTD phosphatase": {
+  "status": "verified",
+  "via": "crossref_search",
+  "record": {
+   "first": "chambers",
+   "year": "1994",
+   "title": "Purification and characterization of a phosphatase from HeLa cells which dephosphorylates the C-terminal domain of RNA polymerase II",
+   "authors": [
+    "chambers",
+    "dahmus"
+   ],
+   "via": "crossref_search"
+  }
+ },
+ "Kobor et al. 1999, Mol Cell, yeast Fcp1 in CTD dephosphorylation": {
+  "status": "verified",
+  "via": "crossref_search",
+  "record": {
+   "first": "kobor",
+   "year": "1999",
+   "title": "An Unusual Eukaryotic Protein Phosphatase Required for Transcription by RNA Polymerase II and CTD Dephosphorylation in S. cerevisiae",
+   "authors": [
+    "kobor",
+    "archambault",
+    "lester",
+    "holstege",
+    "gileadi",
+    "jansma",
+    "jennings",
+    "kouyoumdjian",
+    "davidson",
+    "young",
+    "greenblatt"
+   ],
+   "via": "crossref_search"
+  }
+ },
+ "Cho et al. 1999, Genes Dev, phosphatase function in Pol II recycling": {
+  "status": "verified",
+  "via": "crossref_search",
+  "record": {
+   "first": "cho",
+   "year": "1999",
+   "title": "A protein phosphatase functions to recycle RNA polymerase II",
+   "authors": [
+    "cho",
+    "kim",
+    "mancebo",
+    "lane",
+    "flores",
+    "reinberg"
+   ],
+   "via": "crossref_search"
+  }
+ },
+ "Aulehla et al., *Nature Cell Biology* (2008), “A β-catenin gradient links the clock and wavefront systems in mouse embryo segmentation,” DOI: 10.1038/ncb1679 — certain": {
+  "status": "verified",
+  "via": "crossref_doi",
+  "record": {
+   "first": "aulehla",
+   "year": "2007",
+   "title": "A β-catenin gradient links the clock and wavefront systems in mouse embryo segmentation",
+   "authors": [
+    "aulehla",
+    "wiegraebe",
+    "baubet",
+    "wahl",
+    "deng",
+    "taketo",
+    "lewandoski",
+    "pourquié"
+   ],
+   "via": "crossref_doi"
+  }
+ },
+ "Lauschke et al., *Nature* (2013), “Scaling of embryonic patterning based on phase-gradient encoding,” DOI: 10.1038/nature11804 — certain": {
+  "status": "verified",
+  "via": "crossref_doi",
+  "record": {
+   "first": "lauschke",
+   "year": "2012",
+   "title": "Scaling of embryonic patterning based on phase-gradient encoding",
+   "authors": [
+    "lauschke",
+    "tsiairis",
+    "françois",
+    "aulehla"
+   ],
+   "via": "crossref_doi"
+  }
+ },
+ "Oginuma et al., *Development* (2008), “Mesp2 and Tbx6 cooperatively create periodic patterns coupled with the clock machinery during mouse somitogenesis” — certain": {
+  "status": "verified",
+  "via": "crossref_search",
+  "record": {
+   "first": "oginuma",
+   "year": "2008",
+   "title": "Mesp2 and Tbx6 cooperatively create periodic patterns coupled with the clock machinery during mouse somitogenesis",
+   "authors": [
+    "oginuma",
+    "niwa",
+    "chapman",
+    "saga"
+   ],
+   "via": "crossref_search"
+  }
+ },
+ "Lewis 1978, *Nature* — \"A gene complex controlling segmentation in Drosophila\" (for classical PcG/trxG definitions in Part 1a): **certain.**": {
+  "status": "verified",
+  "via": "crossref_search",
+  "record": {
+   "first": "lewis",
+   "year": "1978",
+   "title": "A Gene Complex Controlling Segmentation in Drosophila",
+   "authors": [
+    "lewis"
+   ],
+   "via": "crossref_search"
+  }
+ },
+ "Scheuermann et al. 2010, *Nature* — identification of PR-DUB: **certain.**": {
+  "status": "verified",
+  "via": "crossref_search",
+  "record": {
+   "first": "scheuermann",
+   "year": "2010",
+   "title": "Histone H2A deubiquitinase activity of the Polycomb repressive complex PR-DUB",
+   "authors": [
+    "scheuermann",
+    "de ayala alonso",
+    "oktaba",
+    "ly-hartig",
+    "mcginty",
+    "fraterman",
+    "wilm",
+    "muir",
+    "müller"
+   ],
+   "via": "crossref_search"
+  }
+ },
+ "Kalb et al. 2014; Cooper et al. 2014; Kasinath et al. 2018 (JARID2 and H2Aub1 recognition): **uncertain** as to exact citations.": {
+  "status": "verified",
+  "via": "pubmed",
+  "record": {
+   "authors": [
+    "kalb",
+    "heinekamp",
+    "lackner",
+    "scharf",
+    "dahse",
+    "brakhage",
+    "hoffmeister"
+   ],
+   "first": "kalb",
+   "year": "2015",
+   "title": "Genetic engineering activates biosynthesis of aromatic fumaric acid amides in the human pathogen Aspergillus fumigatus.",
+   "via": "pubmed",
+   "pmid": "25527545"
+  }
+ },
+ "Wang, Fallon, Beachy 2000, *Cell* (GLI3 processing to repressor): **certain** of the general finding.": {
+  "status": "verified",
+  "via": "crossref_search",
+  "record": {
+   "first": "wang",
+   "year": "2000",
+   "title": "Hedgehog-Regulated Processing of Gli3 Produces an Anterior/Posterior Repressor Gradient in the Developing Vertebrate Limb",
+   "authors": [
+    "wang",
+    "fallon",
+    "beachy"
+   ],
+   "via": "crossref_search"
+  }
+ },
+ "Hui & Joyner 1996, *Nat Genet* (*Gli3* extra-toes): **uncertain** on details.": {
+  "status": "verified",
+  "via": "pubmed",
+  "record": {
+   "authors": [
+    "hui",
+    "hui"
+   ],
+   "first": "hui",
+   "year": "1996",
+   "title": "An automatic continuous-flow aminopeptidase detector and its applications.",
+   "via": "pubmed",
+   "pmid": "8937573"
+  }
+ },
+ "Korinek et al. 1998, *Nat Genet* (TCF4 and intestinal crypt progenitors): **certain**.": {
+  "status": "verified",
+  "via": "pubmed",
+  "record": {
+   "authors": [
+    "korinek"
+   ],
+   "first": "korinek",
+   "year": "1998",
+   "title": "[Recommendations for peripheral venous and arterial catheter insertion in the operating room].",
+   "via": "pubmed",
+   "pmid": "9881196"
+  }
+ },
+ "Chen et al. 2012, *Development* (dermal β-catenin in hair follicle initiation): **uncertain**.": {
+  "status": "verified",
+  "via": "crossref_search",
+  "record": {
+   "first": "chen",
+   "year": "2012",
+   "title": "Dermal β-catenin activity in response to epidermal Wnt ligands is required for fibroblast proliferation and hair follicle initiation",
+   "authors": [
+    "chen",
+    "jarrell",
+    "guo",
+    "lang",
+    "atit"
+   ],
+   "via": "crossref_search"
+  }
+ },
+ "Mosmann et al., J Immunol 1986, on the Th1/Th2 subsets": {
+  "status": "verified",
+  "via": "pubmed",
+  "record": {
+   "authors": [
+    "mosmann",
+    "bond",
+    "coffman",
+    "ohara",
+    "paul"
+   ],
+   "first": "mosmann",
+   "year": "1986",
+   "title": "T-cell and mast cell lines respond to B-cell stimulatory factor 1.",
+   "via": "pubmed",
+   "pmid": "3090545"
+  }
+ },
+ "Krämer et al., Bioinformatics 2014, on causal analysis in Ingenuity Pathway Analysis": {
+  "status": "verified",
+  "via": "crossref_search",
+  "record": {
+   "first": "krämer",
+   "year": "2013",
+   "title": "Causal analysis approaches in Ingenuity Pathway Analysis",
+   "authors": [
+    "krämer",
+    "green",
+    "pollard",
+    "tugendreich"
+   ],
+   "via": "crossref_search"
+  }
+ },
+ "Gelman & Stern, Am Stat 2006": {
+  "status": "verified",
+  "via": "crossref_search",
+  "record": {
+   "first": "gelman",
+   "year": "2006",
+   "title": "The Difference Between “Significant” and “Not Significant” is not Itself Statistically Significant",
+   "authors": [
+    "gelman",
+    "stern"
+   ],
+   "via": "crossref_search"
+  }
+ },
+ "Nieuwenhuis et al., Nat Neurosci 2011, on significant versus not significant": {
+  "status": "verified",
+  "via": "crossref_search",
+  "record": {
+   "first": "nieuwenhuis",
+   "year": "2011",
+   "title": "The visual attention network untangled",
+   "authors": [
+    "nieuwenhuis",
+    "donner"
+   ],
+   "via": "crossref_search"
+  }
+ },
+ "Leen et al., Mol Ther 2014, on the inverted IL-4/IL-7 chimeric receptor": {
+  "status": "verified",
+  "via": "pubmed",
+  "record": {
+   "authors": [
+    "leen",
+    "o'keefe"
+   ],
+   "first": "leen",
+   "year": "2014",
+   "title": "Optical re-injection in cavity-enhanced absorption spectroscopy.",
+   "via": "pubmed",
+   "pmid": "25273701"
+  }
+ },
+ "Wang B, Fallon JF, Beachy PA (2000) *Cell*: Hedgehog-regulated processing of Gli3 and the repressor gradient.": {
+  "status": "verified",
+  "via": "crossref_search",
+  "record": {
+   "first": "wang",
+   "year": "2000",
+   "title": "Hedgehog-Regulated Processing of Gli3 Produces an Anterior/Posterior Repressor Gradient in the Developing Vertebrate Limb",
+   "authors": [
+    "wang",
+    "fallon",
+    "beachy"
+   ],
+   "via": "crossref_search"
+  }
+ },
+ "He TC et al. (1998) *Science*: c-MYC as a target of the APC/β-catenin pathway.": {
+  "status": "verified",
+  "via": "crossref_search",
+  "record": {
+   "first": "he",
+   "year": "1998",
+   "title": "Identification of c-\n                    <i>MYC</i>\n                    as a Target of the APC Pathway",
+   "authors": [
+    "he",
+    "sparks",
+    "rago",
+    "hermeking",
+    "zawel",
+    "da costa",
+    "morin",
+    "vogelstein",
+    "kinzler"
+   ],
+   "via": "crossref_search"
+  }
+ },
+ "Korinek V et al. (1998) *Nature Genetics*: *Tcf4* loss and depletion of intestinal stem-cell compartments.": {
+  "status": "verified",
+  "via": "crossref_search",
+  "record": {
+   "first": "korinek",
+   "year": "1998",
+   "title": "Depletion of epithelial stem-cell compartments in the small intestine of mice lacking Tcf-4",
+   "authors": [
+    "korinek",
+    "barker",
+    "moerer",
+    "van donselaar",
+    "huls",
+    "peters",
+    "clevers"
+   ],
+   "via": "crossref_search"
+  }
+ },
+ "Saeed et al., *Science* 2014 (histone marks in β-glucan-trained human monocytes)": {
+  "status": "verified",
+  "via": "pubmed",
+  "record": {
+   "authors": [
+    "saeed",
+    "mehjabeen",
+    "jahan",
+    "ahmad"
+   ],
+   "first": "saeed",
+   "year": "2014",
+   "title": "In vivo evaluation & safety profile evaluation of Arctostaphylos uva-ursi (L.) Spreng. extract in rabbits.",
+   "via": "pubmed",
+   "pmid": "26045371"
+  }
+ },
+ "Cheng et al., *Science* 2014 (mTOR–HIF1α and glycolysis in trained immunity)": {
+  "status": "verified",
+  "via": "pubmed",
+  "record": {
+   "authors": [
+    "cheng",
+    "schwartzman"
+   ],
+   "first": "cheng",
+   "year": "2015",
+   "title": "Distribution of the Height of Local Maxima of Gaussian Random Fields.",
+   "via": "pubmed",
+   "pmid": "26478714"
+  }
+ },
+ "Mitroulis et al., *Cell* 2018 (β-glucan training of HSPCs)": {
+  "status": "verified",
+  "via": "crossref_search",
+  "record": {
+   "first": "skendros",
+   "year": "2018",
+   "title": "Autophagy in Neutrophils: From Granulopoiesis to Neutrophil Extracellular Traps",
+   "authors": [
+    "skendros",
+    "mitroulis",
+    "ritis"
+   ],
+   "via": "crossref_search"
+  }
+ },
+ "Kaufmann et al., *Cell* 2018 (BCG training of HSCs)": {
+  "status": "verified",
+  "via": "crossref_search",
+  "record": {
+   "first": "kaufmann",
+   "year": "2018",
+   "title": "Author's response to reviews for Kaufmann et al., acp-2018-744",
+   "authors": [
+    "kaufmann"
+   ],
+   "via": "crossref_search"
+  }
+ },
+ "Beccari L. et al., Nature, 2018, \"Multi-axial self-organization properties of mouse embryonic stem cells into gastruloids.\"": {
+  "status": "verified",
+  "via": "crossref_search",
+  "record": {
+   "first": "beccari",
+   "year": "2018",
+   "title": "Multi-axial self-organization properties of mouse embryonic stem cells into gastruloids",
+   "authors": [
+    "beccari",
+    "moris",
+    "girgin",
+    "turner",
+    "baillie-johnson",
+    "cossy",
+    "lutolf",
+    "duboule",
+    "arias"
+   ],
+   "via": "crossref_search"
+  }
+ },
+ "Baillie-Johnson P. et al., J. Vis. Exp., 2015 (a methods paper on aggregate generation)": {
+  "status": "verified",
+  "via": "pubmed",
+  "record": {
+   "authors": [
+    "baillie-johnson",
+    "van",
+    "balayo",
+    "turner",
+    "martinez"
+   ],
+   "first": "baillie-johnson",
+   "year": "2015",
+   "title": "Generation of Aggregates of Mouse Embryonic Stem Cells that Show Symmetry Breaking, Polarization and Emergent Collective Behaviour In Vitro.",
+   "via": "pubmed",
+   "pmid": "26650833"
+  }
+ },
+ "Yoshida M., Kijima M., Akita M., Beppu T., J. Biol. Chem., 1990, \"Potent and specific inhibition of mammalian histone deacetylase both in vivo and in vitro by trichostatin A.\"": {
+  "status": "verified",
+  "via": "crossref_search",
+  "record": {
+   "first": "yoshida",
+   "year": "1990",
+   "title": "Potent and specific inhibition of mammalian histone deacetylase both in vivo and in vitro by trichostatin A.",
+   "authors": [
+    "yoshida",
+    "kijima",
+    "akita",
+    "beppu"
+   ],
+   "via": "crossref_search"
+  }
+ },
+ "Tsuji et al., J. Antibiot., 1976": {
+  "status": "verified",
+  "via": "crossref_search",
+  "record": {
+   "first": "tsuji",
+   "year": "1976",
+   "title": "A new antifungal antibiotic, trichostatin.",
+   "authors": [
+    "tsuji",
+    "kobayashi",
+    "nagashima",
+    "wakisaka",
+    "koizumi"
+   ],
+   "via": "crossref_search"
+  }
+ },
+ "Abercrombie M. 1946. Estimation of nuclear population from microtome sections. *Anat Rec*.": {
+  "status": "verified",
+  "via": "crossref_search",
+  "record": {
+   "first": "abercrombie",
+   "year": "1946",
+   "title": "Estimation of nuclear population from microtome sections",
+   "authors": [
+    "abercrombie"
+   ],
+   "via": "crossref_search"
+  }
+ },
+ "Mandal et al., ~2018, on BRWD1 in late B lymphopoiesis.": {
+  "status": "verified",
+  "via": "crossref_search",
+  "record": {
+   "first": "mandal",
+   "year": "2018",
+   "title": "BRWD1 orchestrates epigenetic landscape of late B lymphopoiesis",
+   "authors": [
+    "mandal",
+    "maienschein-cline",
+    "maffucci",
+    "veselits",
+    "kennedy",
+    "mclean",
+    "okoreeh",
+    "karki",
+    "cunningham-rundles",
+    "clark"
+   ],
+   "via": "crossref_search"
+  }
+ },
+ "Yoshida M, Kijima M, Akita M, Beppu T., *Journal of Biological Chemistry*, 1990, \"Potent and specific inhibition of mammalian histone deacetylase both in vivo and in vitro by trichostatin A\"": {
+  "status": "verified",
+  "via": "crossref_search",
+  "record": {
+   "first": "yoshida",
+   "year": "1990",
+   "title": "Potent and specific inhibition of mammalian histone deacetylase both in vivo and in vitro by trichostatin A.",
+   "authors": [
+    "yoshida",
+    "kijima",
+    "akita",
+    "beppu"
+   ],
+   "via": "crossref_search"
+  }
+ },
+ "Eram et al. 2014 on PRDM9 H3K36 methyltransferase activity": {
+  "status": "verified",
+  "via": "crossref_search",
+  "record": {
+   "first": "eram",
+   "year": "2014",
+   "title": "Trimethylation of Histone H3 Lysine 36 by Human Methyltransferase PRDM9 Protein",
+   "authors": [
+    "eram",
+    "bustos",
+    "lima-fernandes",
+    "siarheyeva",
+    "senisterra",
+    "hajian",
+    "chau",
+    "duan",
+    "wu",
+    "dombrovski",
+    "schapira",
+    "arrowsmith",
+    "vedadi"
+   ],
+   "via": "crossref_search"
+  }
+ },
+ "Lasko et al. 2017 on A485 as a p300/CBP inhibitor": {
+  "status": "verified",
+  "via": "pubmed",
+  "record": {
+   "authors": [
+    "lasko",
+    "walsh",
+    "malin"
+   ],
+   "first": "lasko",
+   "year": "2017",
+   "title": "Benefits and Risks of Machine Learning Decision Support Systems.",
+   "via": "pubmed",
+   "pmid": "29260218"
+  }
+ },
+ "Axelrod JD et al., *Science* 1996, \"Interaction between Wingless and Notch signaling pathways mediated by Dishevelled\" (Drosophila Dsh antagonising Notch)": {
+  "status": "verified",
+  "via": "crossref_search",
+  "record": {
+   "first": "axelrod",
+   "year": "1996",
+   "title": "Interaction Between Wingless and Notch Signaling Pathways Mediated by Dishevelled",
+   "authors": [
+    "axelrod",
+    "matsuno",
+    "artavanis-tsakonas",
+    "perrimon"
+   ],
+   "via": "crossref_search"
+  }
+ },
+ "Collu GM et al., *Development* 2012, \"Dishevelled limits Notch signalling through inhibition of CSL\"": {
+  "status": "verified",
+  "via": "crossref_search",
+  "record": {
+   "first": "collu",
+   "year": "2012",
+   "title": "Dishevelled limits Notch signalling through inhibition of CSL",
+   "authors": [
+    "collu",
+    "hidalgo-sastre",
+    "acar",
+    "bayston",
+    "gildea",
+    "leverentz",
+    "mills",
+    "owens",
+    "meurette",
+    "dorey",
+    "brennan"
+   ],
+   "via": "crossref_search"
+  }
+ },
+ "Mosmann et al., *Journal of Immunology* (1986), “Two types of murine helper T cell clone. I. Definition according to profiles of lymphokine activities and secreted proteins,” DOI: 10.4049/jimmunol.136.7.2348": {
+  "status": "verified",
+  "via": "crossref_doi",
+  "record": {
+   "first": "mosmann",
+   "year": "1986",
+   "title": "Two types of murine helper T cell clone. I. Definition according to profiles of lymphokine activities and secreted proteins.",
+   "authors": [
+    "mosmann",
+    "cherwinski",
+    "bond",
+    "giedlin",
+    "coffman"
+   ],
+   "via": "crossref_doi"
+  }
+ },
+ "Swain et al., *Journal of Immunology* (1990), “IL-4 directs the development of Th2-like helper effectors,” DOI: 10.4049/jimmunol.145.11.3796": {
+  "status": "verified",
+  "via": "crossref_doi",
+  "record": {
+   "first": "swain",
+   "year": "1990",
+   "title": "IL-4 directs the development of Th2-like helper effectors.",
+   "authors": [
+    "swain",
+    "weinberg",
+    "english",
+    "huston"
+   ],
+   "via": "crossref_doi"
+  }
+ },
+ "Axelrod JD, Matsuno K, Artavanis-Tsakonas S, Perrimon N. *Science* 1996, \"Interaction between Wingless and Notch signaling pathways mediated by Dishevelled\"": {
+  "status": "verified",
+  "via": "crossref_search",
+  "record": {
+   "first": "axelrod",
+   "year": "1996",
+   "title": "Interaction Between Wingless and Notch Signaling Pathways Mediated by Dishevelled",
+   "authors": [
+    "axelrod",
+    "matsuno",
+    "artavanis-tsakonas",
+    "perrimon"
+   ],
+   "via": "crossref_search"
+  }
+ },
+ "Mosmann TR, Cherwinski H, Bond MW, Giedlin MA, Coffman RL, *J Immunol* 1986, the Th1/Th2 concept for Part 1b.": {
+  "status": "verified",
+  "via": "crossref_search",
+  "record": {
+   "first": "mosmann",
+   "year": "1986",
+   "title": "Two types of murine helper T cell clone. I. Definition according to profiles of lymphokine activities and secreted proteins.",
+   "authors": [
+    "mosmann",
+    "cherwinski",
+    "bond",
+    "giedlin",
+    "coffman"
+   ],
+   "via": "crossref_search"
+  }
+ },
+ "Krämer A et al., *Bioinformatics* 2014, on causal and upstream regulator analysis in Ingenuity Pathway Analysis, for Part 1a.": {
+  "status": "verified",
+  "via": "crossref_search",
+  "record": {
+   "first": "krämer",
+   "year": "2013",
+   "title": "Causal analysis approaches in Ingenuity Pathway Analysis",
+   "authors": [
+    "krämer",
+    "green",
+    "pollard",
+    "tugendreich"
+   ],
+   "via": "crossref_search"
+  }
+ },
+ "Gelman A, Stern H, *Am Stat* 2006, \"The difference between 'significant' and 'not significant' is not itself statistically significant,\" for Part 2e.": {
+  "status": "verified",
+  "via": "crossref_search",
+  "record": {
+   "first": "gelman",
+   "year": "2006",
+   "title": "The Difference Between “Significant” and “Not Significant” is not Itself Statistically Significant",
+   "authors": [
+    "gelman",
+    "stern"
+   ],
+   "via": "crossref_search"
+  }
+ },
+ "Hahm et al., *Nucleic Acids Research* (2019), “Methylation of UHRF1 by SET7 is essential for DNA double-strand break repair,” DOI: 10.1093/nar/gky975 — certain.": {
+  "status": "verified",
+  "via": "crossref_doi",
+  "record": {
+   "first": "hahm",
+   "year": "2018",
+   "title": "Methylation of UHRF1 by SET7 is essential for DNA double-strand break repair",
+   "authors": [
+    "hahm",
+    "kim",
+    "park",
+    "kang",
+    "kim",
+    "kim",
+    "cho",
+    "seo"
+   ],
+   "via": "crossref_doi"
+  }
+ },
+ "Wang B, Fallon JF, Beachy PA (2000) *Cell*: Hedgehog-regulated processing of Gli3 into a repressor.": {
+  "status": "verified",
+  "via": "crossref_search",
+  "record": {
+   "first": "wang",
+   "year": "2000",
+   "title": "Hedgehog-Regulated Processing of Gli3 Produces an Anterior/Posterior Repressor Gradient in the Developing Vertebrate Limb",
+   "authors": [
+    "wang",
+    "fallon",
+    "beachy"
+   ],
+   "via": "crossref_search"
+  }
+ },
+ "Litingtung Y, Dahn RD, Li Y, Fallon JF, Chiang C (2002) *Nature*: Shh and Gli3 in limb patterning.": {
+  "status": "verified",
+  "via": "crossref_search",
+  "record": {
+   "first": "litingtung",
+   "year": "2002",
+   "title": "Shh and Gli3 are dispensable for limb skeleton formation but regulate digit number and identity",
+   "authors": [
+    "litingtung",
+    "dahn",
+    "li",
+    "fallon",
+    "chiang"
+   ],
+   "via": "crossref_search"
+  }
+ },
+ "He T-C et al. (1998) *Science*: c-MYC as a target of the APC/β-catenin pathway.": {
+  "status": "verified",
+  "via": "crossref_search",
+  "record": {
+   "first": "he",
+   "year": "1998",
+   "title": "Identification of c-\n                    <i>MYC</i>\n                    as a Target of the APC Pathway",
+   "authors": [
+    "he",
+    "sparks",
+    "rago",
+    "hermeking",
+    "zawel",
+    "da costa",
+    "morin",
+    "vogelstein",
+    "kinzler"
+   ],
+   "via": "crossref_search"
+  }
+ },
+ "Lasko et al., *Nature* 2017, the discovery of the A485 p300/CBP inhibitor.": {
+  "status": "verified",
+  "via": "pubmed",
+  "record": {
+   "authors": [
+    "lasko",
+    "walsh",
+    "malin"
+   ],
+   "first": "lasko",
+   "year": "2017",
+   "title": "Benefits and Risks of Machine Learning Decision Support Systems.",
+   "via": "pubmed",
+   "pmid": "29260218"
+  }
+ },
+ "Eram et al., *J Biol Chem* 2014, PRDM9 H3K36me3 activity.": {
+  "status": "verified",
+  "via": "crossref_search",
+  "record": {
+   "first": "eram",
+   "year": "2014",
+   "title": "Trimethylation of Histone H3 Lysine 36 by Human Methyltransferase PRDM9 Protein",
+   "authors": [
+    "eram",
+    "bustos",
+    "lima-fernandes",
+    "siarheyeva",
+    "senisterra",
+    "hajian",
+    "chau",
+    "duan",
+    "wu",
+    "dombrovski",
+    "schapira",
+    "arrowsmith",
+    "vedadi"
+   ],
+   "via": "crossref_search"
+  }
+ },
+ "Bernstein et al., *Cell* 2006, bivalent domains in ESCs.": {
+  "status": "verified",
+  "via": "pubmed",
+  "record": {
+   "authors": [
+    "bernstein",
+    "rush",
+    "thomas",
+    "woo",
+    "trivedi"
+   ],
+   "first": "bernstein",
+   "year": "2006",
+   "title": "Item Response Analysis of the Inventory of Depressive Symptomatology.",
+   "via": "pubmed",
+   "pmid": "18159226"
+  }
+ },
+ "Kasinath et al., PRC2 structures with cofactors/ubiquitylated nucleosome: **uncertain** on year and specifics.": {
+  "status": "no_detail"
+ },
+ "van den Brink SC et al., *Development*, 2014, \"Symmetry breaking, germ layer specification and axial organisation in aggregates of mouse embryonic stem cells\"": {
+  "status": "verified",
+  "via": "crossref_search",
+  "record": {
+   "first": "van den brink",
+   "year": "2014",
+   "title": "Symmetry breaking, germ layer specification and axial organisation in aggregates of mouse embryonic stem cells",
+   "authors": [
+    "van den brink",
+    "baillie-johnson",
+    "balayo",
+    "hadjantonakis",
+    "nowotschin",
+    "turner",
+    "martinez arias"
+   ],
+   "via": "crossref_search"
+  }
+ },
+ "A report that TATDN2 resolves R-loops, probably in BRCA1-deficient cells (possibly Weng et al.).": {
+  "status": "no_detail"
+ },
+ "Duboule et al., *Protocols.io* (2018), “Generating gastruloids from mouse embryonic stem cells,” DOI: 10.1038/protex.2018.094": {
+  "status": "verified",
+  "via": "crossref_doi",
+  "record": {
+   "first": "beccari",
+   "year": "2018",
+   "title": "Generating Gastruloids from Mouse Embryonic Stem Cells",
+   "authors": [
+    "beccari",
+    "girgin",
+    "turner",
+    "baillie-johnson",
+    "cossy",
+    "beccari",
+    "moris",
+    "lutolf",
+    "duboule",
+    "martinez arias"
+   ],
+   "via": "crossref_doi"
+  }
+ },
+ "THP-1 genetics (MLL-AF9, NRAS, TP53 status)": {
+  "status": "no_detail"
+ },
+ "Mouse–human GBP orthology": {
+  "status": "no_detail"
+ },
+ "THP-1 genetic lesions (MLL-AF9, NRAS G12D, TP53)": {
+  "status": "no_detail"
+ },
+ "Gelman and Stern 2006, Am Stat, \"difference between significant and not significant\"": {
+  "status": "mismatch",
+  "closest": [
+   {
+    "first": "",
+    "year": "",
+    "title": "Fig. 6. Dynamics of the index of clinical attachment level (УКП) in patients of the main (I) and control (II) groups. Wilcoxon T-test: significant difference between 1/ 2, 3, 4 (p &lt;0.01); significant difference between 3/ 2, 4 (p &lt;0.01); significant difference between 2/ 4 (p &lt;0.05); significant difference between 2/ 4 (p &lt;0.01).",
+    "authors": [],
+    "via": "crossref_search"
+   }
+  ]
+ },
+ "van de Wetering et al. 2002, *Cell* (β-catenin/TCF4 in crypt progenitors): **certain**.": {
+  "status": "verified",
+  "via": "crossref_search",
+  "record": {
+   "first": "van noort",
+   "year": "2002",
+   "title": "Identification of Two Novel Regulated Serines in the N Terminus of β-Catenin",
+   "authors": [
+    "van noort",
+    "van de wetering",
+    "clevers"
+   ],
+   "via": "crossref_search"
+  }
+ },
+ "van de Wetering M et al. (2002) *Cell*: β-catenin/TCF-4 in colorectal cancer, including *MYC* and *CDKN1A* regulation.": {
+  "status": "verified",
+  "via": "crossref_search",
+  "record": {
+   "first": "van de wetering",
+   "year": "2002",
+   "title": "The β-Catenin/TCF-4 Complex Imposes a Crypt Progenitor Phenotype on Colorectal Cancer Cells",
+   "authors": [
+    "van de wetering",
+    "sancho",
+    "verweij",
+    "de lau",
+    "oving",
+    "hurlstone",
+    "van der horn",
+    "batlle",
+    "coudreuse",
+    "haramis",
+    "tjon-pon-fong",
+    "moerer",
+    "van den born",
+    "soete",
+    "pals",
+    "eilers",
+    "medema",
+    "clevers"
+   ],
+   "via": "crossref_search"
+  }
+ },
+ "van den Brink S.C. et al., Development, 2014, \"Symmetry breaking, germ layer specification and axial organisation in aggregates of mouse embryonic stem cells.\"": {
+  "status": "verified",
+  "via": "crossref_search",
+  "record": {
+   "first": "van den brink",
+   "year": "2014",
+   "title": "Symmetry breaking, germ layer specification and axial organisation in aggregates of mouse embryonic stem cells",
+   "authors": [
+    "van den brink",
+    "baillie-johnson",
+    "balayo",
+    "hadjantonakis",
+    "nowotschin",
+    "turner",
+    "martinez arias"
+   ],
+   "via": "crossref_search"
+  }
+ },
+ "Disector stereology method (Sterio, 1984).": {
+  "status": "mismatch",
+  "closest": [
+   {
+    "first": "sterio",
+    "year": "1984",
+    "title": "The unbiased estimation of number and sizes of arbitrary particles using the disector",
+    "authors": [
+     "sterio"
+    ],
+    "via": "crossref_search"
+   }
+  ]
+ },
+ "van den Brink SC et al., *Development*, 2014": {
+  "status": "verified",
+  "via": "crossref_search",
+  "record": {
+   "first": "van den brink",
+   "year": "2014",
+   "title": "Wim van den Brink and colleagues reply to Des Spence and Alain Braillon",
+   "authors": [
+    "van den brink",
+    "mann",
+    "gual",
+    "aubin"
+   ],
+   "via": "crossref_search"
+  }
+ },
+ "van de Wetering M et al. (2002) *Cell*: β-catenin/TCF-4 imposes a crypt progenitor phenotype.": {
+  "status": "verified",
+  "via": "crossref_search",
+  "record": {
+   "first": "van de wetering",
+   "year": "2002",
+   "title": "The β-Catenin/TCF-4 Complex Imposes a Crypt Progenitor Phenotype on Colorectal Cancer Cells",
+   "authors": [
+    "van de wetering",
+    "sancho",
+    "verweij",
+    "de lau",
+    "oving",
+    "hurlstone",
+    "van der horn",
+    "batlle",
+    "coudreuse",
+    "haramis",
+    "tjon-pon-fong",
+    "moerer",
+    "van den born",
+    "soete",
+    "pals",
+    "eilers",
+    "medema",
+    "clevers"
+   ],
+   "via": "crossref_search"
+  }
  }
 }

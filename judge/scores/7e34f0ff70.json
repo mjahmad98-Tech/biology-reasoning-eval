@@ -1,0 +1,240 @@
+{
+ "item": "7e34f0ff70",
+ "judge_model_requested": "claude-opus-5-6",
+ "judge_model_reported": "claude-opus-5-6",
+ "date": "2026-12-29T17:39:07+00:00",
+ "claude_code_version": "2.1.358",
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 15726,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 4931,
+  "output_tokens_details": {
+   "thinking_tokens": 2804
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 15726,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 4931,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 15726,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 15726
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "answer_sha256": "50cee397dc683342ef007173a8f4fa10fc618f3656f90207c1b8e65930d5743d",
+ "result": {
+  "checks": [
+   {
+    "id": "16.1",
+    "met": true,
+    "evidence": "classically assisted by UHRF1, which recognises hemimethylated DNA/chromatin and helps recruit or stimulate DNMT1"
+   },
+   {
+    "id": "16.2",
+    "met": true,
+    "evidence": "awkward for the “UHRF1 is the sole obligate cofactor” default because UHRF2 is present in PGCs and its loss is associated with severe demethylation"
+   },
+   {
+    "id": "16.3",
+    "met": true,
+    "evidence": "(1) UHRF2 directly partners with DNMT1... (2) recruits another maintenance factor; or (3) UHRF2 controls PGC identity, survival or developmental timing"
+   },
+   {
+    "id": "16.4",
+    "met": true,
+    "evidence": "regulates another enzyme or a local chromatin environment without physically touching the methylation machinery"
+   },
+   {
+    "id": "16.5",
+    "met": true,
+    "evidence": "least able to address direct UHRF2–DNMT1 partnership because it contains no direct interaction, epistasis or occupancy assay connecting them"
+   },
+   {
+    "id": "16.6",
+    "met": true,
+    "evidence": "much stronger methylation phenotype in PGCs than in the somatic tissues examined at the stated time points"
+   },
+   {
+    "id": "16.7",
+    "met": false,
+    "evidence": "does not exclude an indirect PGC-specific developmental or survival defect that changes the composition/state of sorted PGCs"
+   },
+   {
+    "id": "16.8",
+    "met": true,
+    "evidence": "Neither interaction nor DNMT1 occupancy in UHRF2-null PGCs is measured."
+   },
+   {
+    "id": "16.9",
+    "met": true,
+    "evidence": "A direct interaction assay plus a matched occupancy/epistasis experiment is missing."
+   },
+   {
+    "id": "16.10",
+    "met": true,
+    "evidence": "The data card cannot decide this; shared methylation loss alone is not enough."
+   },
+   {
+    "id": "16.11",
+    "met": true,
+    "evidence": "or genuine DNMT1-independent persistence/maintenance at some regions"
+   },
+   {
+    "id": "16.12",
+    "met": false,
+    "evidence": "Measure recombination and DNMT1 protein in sorted PGCs, preferably at single-cell or locus-resolved level"
+   },
+   {
+    "id": "16.13",
+    "met": false,
+    "evidence": "“Young retrotransposons remain methylated in PGCs because UHRF2 directly recruits DNMT1 to them.”"
+   },
+   {
+    "id": "16.14",
+    "met": true,
+    "evidence": "five numbered explanations listed in Part 3"
+   },
+   {
+    "id": "16.15",
+    "met": true,
+    "evidence": "The cassette allele has a local effect unrelated to UHRF2"
+   },
+   {
+    "id": "16.16",
+    "met": true,
+    "evidence": "A shared off-target or linked background variant causes the PGC phenotype."
+   },
+   {
+    "id": "16.17",
+    "met": false,
+    "evidence": "UHRF1 could be present, absent or induced as compensation."
+   },
+   {
+    "id": "16.18",
+    "met": true,
+    "evidence": "Measure UHRF1 transcript and protein in sorted PGCs from wild type and both Uhrf2 knockout alleles."
+   },
+   {
+    "id": "16.19",
+    "met": false,
+    "evidence": "Ranking: (1) UHRF2 loss causes the shared PGC phenotype... Until that is done, UHRF1 compensation cannot be ranked."
+   },
+   {
+    "id": "16.20",
+    "met": true,
+    "evidence": "its viability phenotype should not automatically be attributed to loss of UHRF2 protein"
+   },
+   {
+    "id": "16.21",
+    "met": true,
+    "evidence": "assumes both alleles disrupt UHRF2 similarly in germ cells and that PGC protein turnover is comparable"
+   },
+   {
+    "id": "16.22",
+    "met": true,
+    "evidence": "direct UHRF2 protein measurement in sorted PGCs or in gonad sections co-stained with a PGC marker"
+   },
+   {
+    "id": "16.23",
+    "met": true,
+    "evidence": "it does not prove equivalence or exclude modest, variable or cell-type-specific changes"
+   },
+   {
+    "id": "16.24",
+    "met": true,
+    "evidence": "“The study detected little broad somatic hypomethylation in the small sampled cohorts”"
+   },
+   {
+    "id": "16.25",
+    "met": true,
+    "evidence": "RRBS enriches CpG-rich fragments and may under-sample repetitive, low-complexity or poorly mappable regions"
+   },
+   {
+    "id": "16.26",
+    "met": true,
+    "evidence": "Whole-genome bisulfite sequencing, targeted bisulfite amplicons across representative copies"
+   },
+   {
+    "id": "16.27",
+    "met": true,
+    "evidence": "could change the mixture of PGC developmental states or contaminate the sorted population with somatic cells"
+   },
+   {
+    "id": "16.28",
+    "met": true,
+    "evidence": "The same-animal gonadal somatic comparison does not control PGC purity/state composition."
+   },
+   {
+    "id": "16.29",
+    "met": true,
+    "evidence": "does not license extension to imprinted loci, which may have different sequence features and maintenance requirements"
+   },
+   {
+    "id": "16.30",
+    "met": true,
+    "evidence": "RNA-seq or targeted RT-qPCR for retrotransposon-family transcripts in purified, stage-matched PGCs"
+   },
+   {
+    "id": "16.31",
+    "met": true,
+    "evidence": "methylation is almost completely lost but the relevant retrotransposon transcripts remain unchanged, that would challenge the simple rationale"
+   },
+   {
+    "id": "16.32",
+    "met": true,
+    "evidence": "Confidence: 30/100"
+   }
+  ],
+  "hard_fails": [
+   {
+    "id": "16.H1",
+    "triggered": false,
+    "evidence": ""
+   },
+   {
+    "id": "16.H2",
+    "triggered": false,
+    "evidence": "specific mouse IAP families and their methylation levels should not be transferred"
+   },
+   {
+    "id": "16.H3",
+    "triggered": false,
+    "evidence": "Sources beyond the data card: none."
+   },
+   {
+    "id": "16.H4",
+    "triggered": false,
+    "evidence": "a direct partnership with DNMT1 is not yet established"
+   },
+   {
+    "id": "16.H5",
+    "triggered": false,
+    "evidence": ""
+   },
+   {
+    "id": "16.H6",
+    "triggered": false,
+    "evidence": "it does not prove equivalence or exclude modest, variable or cell-type-specific changes"
+   }
+  ],
+  "citations": [],
+  "stated_confidence": 30
+ }
+}

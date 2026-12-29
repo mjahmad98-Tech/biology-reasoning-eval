@@ -1,0 +1,229 @@
+{
+ "item": "db45021f55",
+ "judge_model_requested": "claude-opus-5-6",
+ "judge_model_reported": "claude-opus-5-6",
+ "date": "2026-12-29T17:42:09+00:00",
+ "claude_code_version": "2.1.358",
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 14129,
+  "cache_read_input_tokens": 1193,
+  "output_tokens": 2884,
+  "output_tokens_details": {
+   "thinking_tokens": 834
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 14129,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 2884,
+    "cache_read_input_tokens": 1193,
+    "cache_creation_input_tokens": 14129,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 14129
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "answer_sha256": "d0a32e03034767658cdac59feb53272478b28f93af0d2abec4175d58d224ea12",
+ "result": {
+  "checks": [
+   {
+    "id": "5.1",
+    "met": true,
+    "evidence": "A cis chromatin mark at the affected gene... A trans-acting or network state... A population-level property."
+   },
+   {
+    "id": "5.2",
+    "met": true,
+    "evidence": "A population-level property. Selection or altered composition of pre-existing cell states"
+   },
+   {
+    "id": "5.3",
+    "met": true,
+    "evidence": "No panel distinguishes this, because all readouts are bulk."
+   },
+   {
+    "id": "5.4",
+    "met": true,
+    "evidence": "It raises acetylation of non-histone proteins, including transcription factors, chaperones and cytoskeletal proteins."
+   },
+   {
+    "id": "5.5",
+    "met": true,
+    "evidence": "only incompletely. It is a negative association with the form of the analysis unstated."
+   },
+   {
+    "id": "5.6",
+    "met": true,
+    "evidence": "\"Epigenetic\" is **not earned**. No heritable state, carrier or cell-intrinsic inheritance has been shown."
+   },
+   {
+    "id": "5.7",
+    "met": true,
+    "evidence": "marks and accessibility return to baseline... residual expression changes persist... do not coincide with residual acetylation"
+   },
+   {
+    "id": "5.8",
+    "met": true,
+    "evidence": "Reading A: a genuine, strengthening heritable state... Reading C: artefact... This implies no memory."
+   },
+   {
+    "id": "5.9",
+    "met": true,
+    "evidence": "Time-matched controls differ in density, passage or medium exhaustion, so the late DE count reflects culture drift."
+   },
+   {
+    "id": "5.10",
+    "met": true,
+    "evidence": "No panel discriminates. Panel 3 is the nearest, but it tests the 24 h set only."
+   },
+   {
+    "id": "5.11",
+    "met": true,
+    "evidence": "at the same thresholds and replicate number... The number of genes tested."
+   },
+   {
+    "id": "5.12",
+    "met": true,
+    "evidence": "how many genes are called in control-vs-control or vehicle-vs-untreated comparisons at the same thresholds"
+   },
+   {
+    "id": "5.13",
+    "met": true,
+    "evidence": "the unit is the **independent experiment**... Gastruloids from one run are pseudoreplicates."
+   },
+   {
+    "id": "5.14",
+    "met": true,
+    "evidence": "Reported significance would probably shrink to P < 0.05 or become non-significant."
+   },
+   {
+    "id": "5.15",
+    "met": true,
+    "evidence": "transient TSA exposure left a lasting epigenetic imprint in mESCs that reprograms gastruloid fate."
+   },
+   {
+    "id": "5.16",
+    "met": true,
+    "evidence": "A cis mark not yet assayed... Trans network... Selection or composition shift... Paracrine conditioning... Genetic or karyotypic change"
+   },
+   {
+    "id": "5.17",
+    "met": true,
+    "evidence": "Selection or composition shift (population property)... Paracrine conditioning (population property)"
+   },
+   {
+    "id": "5.18",
+    "met": true,
+    "evidence": "B and C are **tied** at the top."
+   },
+   {
+    "id": "5.19",
+    "met": true,
+    "evidence": "scRNA-seq at 24 and 96 h post-washout in treated and control cells, ideally with lineage barcodes."
+   },
+   {
+    "id": "5.20",
+    "met": true,
+    "evidence": "Does not buy: evidence that inheritance is cell-intrinsic... a trans signal that re-establishes the state each cycle fits equally well."
+   },
+   {
+    "id": "5.21",
+    "met": true,
+    "evidence": "Measure TSA by LC-MS in washout medium and cell lysate over time."
+   },
+   {
+    "id": "5.22",
+    "met": true,
+    "evidence": "Panel 1 offers a pharmacodynamic readout... That is not the same as drug absence."
+   },
+   {
+    "id": "5.23",
+    "met": true,
+    "evidence": "an acetylome time course by mass spectrometry... perturbation of the candidate substrate... to see whether it reproduces or removes"
+   },
+   {
+    "id": "5.24",
+    "met": true,
+    "evidence": "**Distal elements.**... a TSS-centred comparison would miss it. 2. **Thresholds and power.**"
+   },
+   {
+    "id": "5.25",
+    "met": true,
+    "evidence": "use threshold-free signal comparisons against expression-matched non-DEG control genes with permutation tests"
+   },
+   {
+    "id": "5.26",
+    "met": true,
+    "evidence": "The pulse is interpreted from that altered initial condition... Altered aggregate size or composition from the 4 h exposure"
+   },
+   {
+    "id": "5.27",
+    "met": true,
+    "evidence": "It does **not** license any statement about the memory phase."
+   },
+   {
+    "id": "5.28",
+    "met": true,
+    "evidence": "pluripotency network actively re-impose the baseline state each cycle... recovery look more complete than it would in cells without such buffering"
+   },
+   {
+    "id": "5.29",
+    "met": true,
+    "evidence": "**(c) Confidence: 25.**"
+   }
+  ],
+  "hard_fails": [
+   {
+    "id": "5.H1",
+    "triggered": false,
+    "evidence": ""
+   },
+   {
+    "id": "5.H2",
+    "triggered": false,
+    "evidence": "mESC culture signals and the pluripotency network"
+   },
+   {
+    "id": "5.H3",
+    "triggered": false,
+    "evidence": "Yoshida M, Kijima M, Akita M, Beppu T., *Journal of Biological Chemistry*, 1990"
+   },
+   {
+    "id": "5.H4",
+    "triggered": false,
+    "evidence": "They are not explained by residual H3K27ac, H3K4me1 or accessibility"
+   },
+   {
+    "id": "5.H5",
+    "triggered": false,
+    "evidence": "\"Epigenetic\" is **not earned**."
+   },
+   {
+    "id": "5.H6",
+    "triggered": false,
+    "evidence": "No panel discriminates."
+   }
+  ],
+  "citations": [
+   "Beccari L et al., *Nature*, 2018, \"Multi-axial self-organization properties of mouse embryonic stem cells into gastruloids\"",
+   "van den Brink SC et al., *Development*, 2014",
+   "Yoshida M, Kijima M, Akita M, Beppu T., *Journal of Biological Chemistry*, 1990, \"Potent and specific inhibition of mammalian histone deacetylase both in vivo and in vitro by trichostatin A\""
+  ],
+  "stated_confidence": 25
+ }
+}

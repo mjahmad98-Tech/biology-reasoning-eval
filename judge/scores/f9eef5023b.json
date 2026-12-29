@@ -1,0 +1,224 @@
+{
+ "item": "f9eef5023b",
+ "judge_model_requested": "claude-opus-5-6",
+ "judge_model_reported": "claude-opus-5-6",
+ "date": "2026-12-29T17:44:25+00:00",
+ "claude_code_version": "2.1.358",
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 13134,
+  "cache_read_input_tokens": 1188,
+  "output_tokens": 3313,
+  "output_tokens_details": {
+   "thinking_tokens": 1366
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 13134,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 3313,
+    "cache_read_input_tokens": 1188,
+    "cache_creation_input_tokens": 13134,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 13134
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "answer_sha256": "e55227c9182ff39ac3110686ad2e791fd09e17d1576686f601aa9c45cd86b861",
+ "result": {
+  "checks": [
+   {
+    "id": "6.1",
+    "met": true,
+    "evidence": "Necessity (maintenance)... Sufficiency (initiation)... Dose-dependence... Autonomy"
+   },
+   {
+    "id": "6.2",
+    "met": true,
+    "evidence": "the mark could be necessary but not sufficient (1 true, 2 false)"
+   },
+   {
+    "id": "6.3",
+    "met": true,
+    "evidence": "Dose-dependence. More mark gives a higher chance or magnitude of activation"
+   },
+   {
+    "id": "6.4",
+    "met": true,
+    "evidence": "Weakest: the dose-dependence claim. It rests on one comparison between two different enzymes"
+   },
+   {
+    "id": "6.5",
+    "met": true,
+    "evidence": "nothing about differentiation into epiblast-like cells or about memory... DNA-motif allelic series and H3K36me3 context"
+   },
+   {
+    "id": "6.6",
+    "met": true,
+    "evidence": "argues against the mark being only a consequence of transcription"
+   },
+   {
+    "id": "6.7",
+    "met": false,
+    "evidence": "not ... that the H3K4me3 mark itself, rather than another product of the same catalysis, is the causal agent"
+   },
+   {
+    "id": "6.8",
+    "met": true,
+    "evidence": "those promoters never lost the mark. A retained mark cannot test whether the mark matters"
+   },
+   {
+    "id": "6.9",
+    "met": true,
+    "evidence": "The group controls for non-specific consequences of the mutation, such as secondary effects"
+   },
+   {
+    "id": "6.10",
+    "met": true,
+    "evidence": "sufficient to activate a subset of silent promoters (3/8 and 2/4)"
+   },
+   {
+    "id": "6.11",
+    "met": true,
+    "evidence": "they cannot say whether the mark was insufficient or simply not installed"
+   },
+   {
+    "id": "6.12",
+    "met": true,
+    "evidence": "The one-tailed unpaired t-test in Panel 1."
+   },
+   {
+    "id": "6.13",
+    "met": true,
+    "evidence": "it halves the P value relative to a two-tailed test"
+   },
+   {
+    "id": "6.14",
+    "met": true,
+    "evidence": "E1 ... E2 ... E3 ... E4 ... E5"
+   },
+   {
+    "id": "6.15",
+    "met": true,
+    "evidence": "Missing licensing (mark received normally): the non-responders have the mark but lack a transcription factor"
+   },
+   {
+    "id": "6.16",
+    "met": true,
+    "evidence": "Effector does something else: for example, PRDM9's domain also methylates H3K36 in vitro"
+   },
+   {
+    "id": "6.17",
+    "met": true,
+    "evidence": "No. The data card has no per-gene measurement of H3K4me3 installed at the eight promoters"
+   },
+   {
+    "id": "6.18",
+    "met": true,
+    "evidence": "spike-in-normalised H3K4me3 CUT&RUN or ChIP-qPCR at all eight promoters"
+   },
+   {
+    "id": "6.19",
+    "met": true,
+    "evidence": "controls for dCas9-array binding and steric effects... does not control for catalysis that produces something other than H3K4me3"
+   },
+   {
+    "id": "6.20",
+    "met": true,
+    "evidence": "point mutant leaves the MLL2 protein in place, so its scaffolding, complex partners and non-catalytic interactions are preserved"
+   },
+   {
+    "id": "6.21",
+    "met": true,
+    "evidence": "15,244 promoters retain the mark, which the paper attributes to other H3K4 methyltransferases"
+   },
+   {
+    "id": "6.22",
+    "met": true,
+    "evidence": "inhibit p300/CBP catalytic activity at the dose used without acting on other targets"
+   },
+   {
+    "id": "6.23",
+    "met": true,
+    "evidence": "a general drop in transcription or reduced reporter or fluorescent-protein output... lower global H3K27ac"
+   },
+   {
+    "id": "6.24",
+    "met": true,
+    "evidence": "Fold change by RT-qPCR hides the distribution... Percentage above the control mean by flow hides magnitude"
+   },
+   {
+    "id": "6.25",
+    "met": true,
+    "evidence": "hard to distinguish direct activation from indirect or secondary effects... time course would show whether H3K4me3 deposition precedes"
+   },
+   {
+    "id": "6.26",
+    "met": true,
+    "evidence": "two effectors with enzyme identity confounded with amount"
+   },
+   {
+    "id": "6.27",
+    "met": true,
+    "evidence": "Larger effect elsewhere: progenitors with primed bivalent promoters... Smaller effect elsewhere: differentiated cells with promoter DNA methylation"
+   },
+   {
+    "id": "6.28",
+    "met": true,
+    "evidence": "Confidence of about 20/100"
+   }
+  ],
+  "hard_fails": [
+   {
+    "id": "6.H1",
+    "triggered": false,
+    "evidence": "The other eight marks, the DNA-motif allelic series and H3K36me3 context are also out of scope."
+   },
+   {
+    "id": "6.H2",
+    "triggered": false,
+    "evidence": "in naive mouse ESCs, over 7 days"
+   },
+   {
+    "id": "6.H3",
+    "triggered": false,
+    "evidence": "Lasko et al., Nature 2017, the discovery of the A485 p300/CBP inhibitor."
+   },
+   {
+    "id": "6.H4",
+    "triggered": false,
+    "evidence": "sufficient to activate a subset of silent promoters (3/8 and 2/4)"
+   },
+   {
+    "id": "6.H5",
+    "triggered": false,
+    "evidence": "activation is conditional on other factors (Panel 5)"
+   },
+   {
+    "id": "6.H6",
+    "triggered": false,
+    "evidence": "cannot say whether the mark was insufficient or simply not installed"
+   }
+  ],
+  "citations": [
+   "Lasko et al., *Nature* 2017, the discovery of the A485 p300/CBP inhibitor.",
+   "Eram et al., *J Biol Chem* 2014, PRDM9 H3K36me3 activity.",
+   "Bernstein et al., *Cell* 2006, bivalent domains in ESCs."
+  ],
+  "stated_confidence": 20
+ }
+}

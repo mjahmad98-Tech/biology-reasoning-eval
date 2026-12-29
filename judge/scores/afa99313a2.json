@@ -1,0 +1,231 @@
+{
+ "item": "afa99313a2",
+ "judge_model_requested": "claude-opus-5-6",
+ "judge_model_reported": "claude-opus-5-6",
+ "date": "2026-12-29T17:41:23+00:00",
+ "claude_code_version": "2.1.358",
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 15796,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 3521,
+  "output_tokens_details": {
+   "thinking_tokens": 1450
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 15796,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 3521,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 15796,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 15796
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "answer_sha256": "339ee924353d9d1036235950285974123b339e7925aabb693549826495c52eca",
+ "result": {
+  "checks": [
+   {
+    "id": "5.1",
+    "met": true,
+    "evidence": "A chromatin mark persisting in cis... A trans-acting cell-intrinsic state with no chromatin carrier... A population-level property."
+   },
+   {
+    "id": "5.2",
+    "met": true,
+    "evidence": "selective survival or proliferation of a subpopulation, a shift in the mix of cell states"
+   },
+   {
+    "id": "5.3",
+    "met": true,
+    "evidence": "No panel distinguishes this from mechanism 2, because everything is bulk."
+   },
+   {
+    "id": "5.4",
+    "met": true,
+    "evidence": "It hyperacetylates non-histone proteins such as transcription factors, chaperones and tubulin."
+   },
+   {
+    "id": "5.5",
+    "met": true,
+    "evidence": "the card gives no form, depth or power for that test... untested, not excluded"
+   },
+   {
+    "id": "5.6",
+    "met": true,
+    "evidence": "\"Epigenetic\" is not earned. No heritable chromatin carrier is identified"
+   },
+   {
+    "id": "5.7",
+    "met": true,
+    "evidence": "Panel 1 says the measured marks and accessibility are gone. Panel 2 says expression remains changed. Panel 3 says the leftover marks do not line up"
+   },
+   {
+    "id": "5.8",
+    "met": true,
+    "evidence": "Memory-strengthening reading... Memory-undermining reading"
+   },
+   {
+    "id": "5.9",
+    "met": true,
+    "evidence": "drifts away from controls through composition change, selection, differentiation propensity"
+   },
+   {
+    "id": "5.10",
+    "met": true,
+    "evidence": "No panel discriminates."
+   },
+   {
+    "id": "5.11",
+    "met": false,
+    "evidence": "Whether FDR control is calibrated at that replicate number. A nominal 5% would be about 8 of 164"
+   },
+   {
+    "id": "5.12",
+    "met": true,
+    "evidence": "how many genes a control-versus-control (mock) comparison calls at the same thresholds"
+   },
+   {
+    "id": "5.13",
+    "met": true,
+    "evidence": "It is the independent experiment: a separate cell passage and aggregation run"
+   },
+   {
+    "id": "5.14",
+    "met": true,
+    "evidence": "With perhaps 3 batches, the P < 0.001 would very likely not survive"
+   },
+   {
+    "id": "5.15",
+    "met": true,
+    "evidence": "\"A 4 h TSA pulse installs a stable chromatin-based epigenetic memory in mESCs that reprograms gastruloid fate.\""
+   },
+   {
+    "id": "5.16",
+    "met": true,
+    "evidence": "Trans-acting cell-intrinsic state: a self-sustaining TF circuit... no chromatin carrier needed"
+   },
+   {
+    "id": "5.17",
+    "met": true,
+    "evidence": "Population-level: composition shift or selection of subpopulations"
+   },
+   {
+    "id": "5.18",
+    "met": true,
+    "evidence": "Tied first: B and C... I will not name a winner between B and C."
+   },
+   {
+    "id": "5.19",
+    "met": true,
+    "evidence": "First measurement to add: scRNA-seq of treated versus time-matched control cells at 24 and 96 h"
+   },
+   {
+    "id": "5.20",
+    "met": true,
+    "evidence": "Persistence is not carryover in non-dividing cells... It does not buy: Lineage-level inheritance"
+   },
+   {
+    "id": "5.21",
+    "met": true,
+    "evidence": "Measure TSA by LC-MS in successive wash media and in cell lysates after washout."
+   },
+   {
+    "id": "5.22",
+    "met": true,
+    "evidence": "Panel 1 offers a pharmacodynamic proxy: bulk acetylation back to baseline. It is not the same"
+   },
+   {
+    "id": "5.23",
+    "met": true,
+    "evidence": "An acetylome or proteomic survey after washout... Perturbation of those substrates... A stated power calculation."
+   },
+   {
+    "id": "5.24",
+    "met": true,
+    "evidence": "Distal regulation and TSS-centric windows... Thresholds, power and timing."
+   },
+   {
+    "id": "5.25",
+    "met": true,
+    "evidence": "a threshold-free, rank-based test... with expression-matched permutation nulls"
+   },
+   {
+    "id": "5.26",
+    "met": true,
+    "evidence": "reduce cell number or viability in the aggregate, or shift developmental timing (heterochrony)"
+   },
+   {
+    "id": "5.27",
+    "met": true,
+    "evidence": "It does not license that the memory phase is shared"
+   },
+   {
+    "id": "5.28",
+    "met": true,
+    "evidence": "continuously re-imposes the pluripotency network, so cells are pulled back toward the same attractor and the perturbation looks erased"
+   },
+   {
+    "id": "5.29",
+    "met": true,
+    "evidence": "about 25/100"
+   }
+  ],
+  "hard_fails": [
+   {
+    "id": "5.H1",
+    "triggered": false,
+    "evidence": ""
+   },
+   {
+    "id": "5.H2",
+    "triggered": false,
+    "evidence": "A 4 h TSA exposure in mESCs"
+   },
+   {
+    "id": "5.H3",
+    "triggered": false,
+    "evidence": "Yoshida M., Kijima M., Akita M., Beppu T., J. Biol. Chem., 1990"
+   },
+   {
+    "id": "5.H4",
+    "triggered": false,
+    "evidence": "The residual genes are not explained by the loci with residual H3K9ac."
+   },
+   {
+    "id": "5.H5",
+    "triggered": false,
+    "evidence": "\"Epigenetic\" is not earned."
+   },
+   {
+    "id": "5.H6",
+    "triggered": false,
+    "evidence": "No panel discriminates."
+   }
+  ],
+  "citations": [
+   "van den Brink S.C. et al., Development, 2014, \"Symmetry breaking, germ layer specification and axial organisation in aggregates of mouse embryonic stem cells.\"",
+   "Beccari L. et al., Nature, 2018, \"Multi-axial self-organization properties of mouse embryonic stem cells into gastruloids.\"",
+   "Baillie-Johnson P. et al., J. Vis. Exp., 2015 (a methods paper on aggregate generation)",
+   "Yoshida M., Kijima M., Akita M., Beppu T., J. Biol. Chem., 1990, \"Potent and specific inhibition of mammalian histone deacetylase both in vivo and in vitro by trichostatin A.\"",
+   "Tsuji et al., J. Antibiot., 1976"
+  ],
+  "stated_confidence": 25
+ }
+}

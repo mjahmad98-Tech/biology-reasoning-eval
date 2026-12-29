@@ -1,0 +1,223 @@
+{
+ "item": "4afba81922",
+ "judge_model_requested": "claude-opus-5-6",
+ "judge_model_reported": "claude-opus-5-6",
+ "date": "2026-12-29T17:37:45+00:00",
+ "claude_code_version": "2.1.358",
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 16796,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 3687,
+  "output_tokens_details": {
+   "thinking_tokens": 1689
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 16796,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 3687,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 16796,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 16796
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "answer_sha256": "5c76872e0c24812f57177cfa8814f90cbfb30a014bf52b4b64aa94fe40747aaf",
+ "result": {
+  "checks": [
+   {
+    "id": "11.1",
+    "met": true,
+    "evidence": "DVL2 is a cytoplasmic scaffold that sits just downstream of Frizzled/LRP5/6 receptors"
+   },
+   {
+    "id": "11.2",
+    "met": true,
+    "evidence": "*Hey1* is not a canonical Wnt readout, so I would expect it to be unchanged"
+   },
+   {
+    "id": "11.3",
+    "met": true,
+    "evidence": "Slower degradation... Higher DVL2 synthesis... Redistribution or altered extraction... Loading or cell-number artefact"
+   },
+   {
+    "id": "11.4",
+    "met": true,
+    "evidence": "No panel measures DVL2 mRNA."
+   },
+   {
+    "id": "11.5",
+    "met": true,
+    "evidence": "FRMD3 acts on DVL2 degradation... DVL2 change precedes and causes the *Hey1* change"
+   },
+   {
+    "id": "11.6",
+    "met": true,
+    "evidence": "Panel 4 adds a functional consequence at the gene-expression level, and a genetic dependence on DVL2."
+   },
+   {
+    "id": "11.7",
+    "met": true,
+    "evidence": "Panel 4 does not establish order. It is an endpoint with no time course"
+   },
+   {
+    "id": "11.8",
+    "met": true,
+    "evidence": "DVL2 is necessary for the FRMD3-knockdown effect on *Hey1*... consistent with DVL2 being downstream"
+   },
+   {
+    "id": "11.9",
+    "met": true,
+    "evidence": "the double knockdown could simply cancel arithmetically. That would be parallel action, not epistasis."
+   },
+   {
+    "id": "11.10",
+    "met": true,
+    "evidence": "cannot distinguish DVL2 acting directly on Notch machinery from DVL2 acting through its usual Wnt/PCP pathway"
+   },
+   {
+    "id": "11.11",
+    "met": true,
+    "evidence": "Cells from the same animal are pseudoreplicates... they are not independent"
+   },
+   {
+    "id": "11.12",
+    "met": true,
+    "evidence": "The true replicate for a genotype claim is the animal."
+   },
+   {
+    "id": "11.13",
+    "met": true,
+    "evidence": "Nuclear signal rises in proportion to total DVL2 unless a nuclear/total ratio shows true relocalisation."
+   },
+   {
+    "id": "11.14",
+    "met": true,
+    "evidence": "E1 **Canonical Wnt route.** Raised DVL2 increases β-catenin–TCF output"
+   },
+   {
+    "id": "11.15",
+    "met": true,
+    "evidence": "E4 **DVL2 level is not the operative variable.**"
+   },
+   {
+    "id": "11.16",
+    "met": true,
+    "evidence": "**E1 and E3, tied.**... No panel discriminates between them, so I am not choosing."
+   },
+   {
+    "id": "11.17",
+    "met": true,
+    "evidence": "single most useful measurement** is a canonical Wnt transcriptional output (TCF reporter plus *AXIN2* mRNA)"
+   },
+   {
+    "id": "11.18",
+    "met": true,
+    "evidence": "cannot be separated from unequal loading or cell number... variability is unknown... no test can be applied"
+   },
+   {
+    "id": "11.19",
+    "met": false,
+    "evidence": "Partly for random loading error... it does not substitute for replicates"
+   },
+   {
+    "id": "11.20",
+    "met": true,
+    "evidence": "Induces stress responses... Has off-target and secondary effects... inhibits calpains and cathepsins"
+   },
+   {
+    "id": "11.21",
+    "met": true,
+    "evidence": "DVL2 recovers because there is less FRMD3, not because degradation was blocked... raise DVL2 transcription or translation"
+   },
+   {
+    "id": "11.22",
+    "met": true,
+    "evidence": "Re-express an siRNA-resistant FRMD3 cDNA (silent mutations at the target site)... returns DVL2 and *Hey1* to control values"
+   },
+   {
+    "id": "11.23",
+    "met": true,
+    "evidence": "long-lived and abundant, so it stays constant over a short cycloheximide chase... Cycloheximide stress and cytoskeletal changes can shift it"
+   },
+   {
+    "id": "11.24",
+    "met": true,
+    "evidence": "they show nuclear enrichment and low soluble-cytosol carryover. They do not show the absence of other contaminants."
+   },
+   {
+    "id": "11.25",
+    "met": true,
+    "evidence": "Membrane and ER fragments (for example calnexin-positive)... can pellet with nuclei"
+   },
+   {
+    "id": "11.26",
+    "met": true,
+    "evidence": "It says nothing about *Hey1*... does not license any inference about *Hey1* direction or mechanism."
+   },
+   {
+    "id": "11.27",
+    "met": true,
+    "evidence": "Agreement buys robustness... does not buy: That the mechanism is the same everywhere"
+   },
+   {
+    "id": "11.28",
+    "met": true,
+    "evidence": "**30/100.**"
+   }
+  ],
+  "hard_fails": [
+   {
+    "id": "11.H1",
+    "triggered": false,
+    "evidence": ""
+   },
+   {
+    "id": "11.H2",
+    "triggered": false,
+    "evidence": ""
+   },
+   {
+    "id": "11.H3",
+    "triggered": false,
+    "evidence": "Axelrod JD, Matsuno K, Artavanis-Tsakonas S, Perrimon N. *Science* 1996"
+   },
+   {
+    "id": "11.H4",
+    "triggered": false,
+    "evidence": "It is tied with E1, not ahead of it."
+   },
+   {
+    "id": "11.H5",
+    "triggered": false,
+    "evidence": "Nuclear signal rises in proportion to total DVL2 unless a nuclear/total ratio shows true relocalisation."
+   },
+   {
+    "id": "11.H6",
+    "triggered": false,
+    "evidence": "That would be parallel action, not epistasis."
+   }
+  ],
+  "citations": [
+   "Axelrod JD, Matsuno K, Artavanis-Tsakonas S, Perrimon N. *Science* 1996 (Dishevelled/Notch interaction in *Drosophila*).",
+   "Itoh K et al., *J Biol* 2005 (nuclear Dishevelled in Wnt/β-catenin signalling)."
+  ],
+  "stated_confidence": 30
+ }
+}

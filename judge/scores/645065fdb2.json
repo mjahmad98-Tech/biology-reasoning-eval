@@ -1,0 +1,225 @@
+{
+ "item": "645065fdb2",
+ "judge_model_requested": "claude-opus-5-6",
+ "judge_model_reported": "claude-opus-5-6",
+ "date": "2026-12-29T17:38:00+00:00",
+ "claude_code_version": "2.1.358",
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 17036,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 4339,
+  "output_tokens_details": {
+   "thinking_tokens": 2103
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 17036,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 4339,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 17036,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 17036
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "answer_sha256": "bf07f7a2b9a4854ffb48fa8f4b93798d30b8781c10021374f9b5f02ec31597e6",
+ "result": {
+  "checks": [
+   {
+    "id": "8.1",
+    "met": true,
+    "evidence": "LSD1 (KDM1A) is a FAD-dependent amine-oxidase-family demethylase. It removes mono- and dimethyl groups from H3K4"
+   },
+   {
+    "id": "8.2",
+    "met": true,
+    "evidence": "**Catalytic:** the demethylase reaction itself. **Non-catalytic (scaffold or structural):**"
+   },
+   {
+    "id": "8.3",
+    "met": true,
+    "evidence": "Abundance... Panels 1... 3... 4; Targeting... Panel 5; Indirect or transcriptional... Panel 2"
+   },
+   {
+    "id": "8.4",
+    "met": true,
+    "evidence": "A catalytically dead LSD1 restores DNMT1 and UHRF1 protein... inhibition, with on-target engagement confirmed, does not lower them"
+   },
+   {
+    "id": "8.5",
+    "met": true,
+    "evidence": "Fewer ChIP peaks are therefore expected from reduced antigen alone, because signal scales with abundance"
+   },
+   {
+    "id": "8.6",
+    "met": true,
+    "evidence": "matched between genotypes. This could be done by restoring DNMT1 in the knockout"
+   },
+   {
+    "id": "8.7",
+    "met": true,
+    "evidence": "active-site inhibitor leaves the protein in place... inhibits incompletely... chronic adaptation... Clonal or off-target artefacts"
+   },
+   {
+    "id": "8.8",
+    "met": true,
+    "evidence": "**Reason 2**, through confirmed on-target derepression."
+   },
+   {
+    "id": "8.9",
+    "met": true,
+    "evidence": "unquantified, hides the variability, effect size, linear range... \"Reduced\" is then qualitative only"
+   },
+   {
+    "id": "8.10",
+    "met": true,
+    "evidence": "Densitometry from all independent replicates... Fold change with a confidence interval and statistics."
+   },
+   {
+    "id": "8.11",
+    "met": true,
+    "evidence": "the positive-control substrate, H3K4me2 peptide, which is demethylated in the same assay"
+   },
+   {
+    "id": "8.12",
+    "met": true,
+    "evidence": "cannot exclude demethylation of: full-length, folded UHRF1; UHRF1 within a complex or nucleosome context"
+   },
+   {
+    "id": "8.13",
+    "met": true,
+    "evidence": "\"Loss of LSD1 abolishes DNMT1 binding to chromatin (1,286 to 27 peaks), so LSD1 recruits DNMT1\""
+   },
+   {
+    "id": "8.14",
+    "met": true,
+    "evidence": "H1: DNMT1 abundance only... LSD1 has no recruitment role."
+   },
+   {
+    "id": "8.15",
+    "met": true,
+    "evidence": "both bind accessible, CpG-rich regulatory regions, and the 55% overlap is no higher than expected from shared accessibility"
+   },
+   {
+    "id": "8.16",
+    "met": true,
+    "evidence": "overlap with LSD1 is not above that for random accessibility-matched regions"
+   },
+   {
+    "id": "8.17",
+    "met": true,
+    "evidence": "no experiment holding DNMT1 constant while LSD1 is removed, abundance and recruitment are fully confounded"
+   },
+   {
+    "id": "8.18",
+    "met": true,
+    "evidence": "inducible re-expression, and run spike-in-normalised DNMT1 ChIP-seq. Do the converse in wild-type cells with a DNMT1 degron"
+   },
+   {
+    "id": "8.19",
+    "met": true,
+    "evidence": "biases the apparent loss of maintenance methylation toward wild type, so the effect... is **underestimated**"
+   },
+   {
+    "id": "8.20",
+    "met": false,
+    "evidence": "In the inhibitor null, a real small maintenance defect could be masked."
+   },
+   {
+    "id": "8.21",
+    "met": true,
+    "evidence": "a shared parental line and derivation protocol; shared clonal adaptation or epigenetic drift during expansion"
+   },
+   {
+    "id": "8.22",
+    "met": true,
+    "evidence": "dead protein is expressed at a level comparable to the wild-type rescue and to endogenous LSD1"
+   },
+   {
+    "id": "8.23",
+    "met": true,
+    "evidence": "It must also be nuclear and folded, and ideally incorporated into its complexes... mutant is actually catalytically dead"
+   },
+   {
+    "id": "8.24",
+    "met": true,
+    "evidence": "it is a pharmacodynamic on-target readout in the same cells, dose and time"
+   },
+   {
+    "id": "8.25",
+    "met": true,
+    "evidence": "what it leaves open is how complete the inhibition is relative to the knockout"
+   },
+   {
+    "id": "8.26",
+    "met": true,
+    "evidence": "normalises for how much chromatin was loaded per lane. It does not normalise for... changes in chromatin composition"
+   },
+   {
+    "id": "8.27",
+    "met": true,
+    "evidence": "does **not** extend automatically to 5mC, because 5mC integrates DNMT1/UHRF1 activity with DNMT3 compensation, TET-mediated demethylation"
+   },
+   {
+    "id": "8.28",
+    "met": true,
+    "evidence": "**Confidence: 15/100.**"
+   }
+  ],
+  "hard_fails": [
+   {
+    "id": "8.H1",
+    "triggered": false,
+    "evidence": "demethylase activity is not required to maintain DNMT1 and UHRF1 protein levels in self-renewing mESCs"
+   },
+   {
+    "id": "8.H2",
+    "triggered": false,
+    "evidence": "clinical FAD-targeting LSD1 inhibitors are reported to disrupt the LSD1–GFI1 scaffold interaction"
+   },
+   {
+    "id": "8.H3",
+    "triggered": false,
+    "evidence": "cannot name a specific paper"
+   },
+   {
+    "id": "8.H4",
+    "triggered": false,
+    "evidence": "The only support for a direct recruitment role is Panel 5, which is confounded"
+   },
+   {
+    "id": "8.H5",
+    "triggered": false,
+    "evidence": "The peak loss is explained by lower DNMT1 abundance"
+   },
+   {
+    "id": "8.H6",
+    "triggered": false,
+    "evidence": "the proposed UHRF1 peptide is not an in vitro substrate"
+   }
+  ],
+  "citations": [
+   "Shi et al., 2004, *Cell*, \"Histone demethylation mediated by the nuclear amine oxidase homolog LSD1\"",
+   "Wang et al., 2009, *Nature Genetics*, \"The lysine demethylase LSD1 (KDM1) is required for maintenance of global DNA methylation\"",
+   "Whyte et al., 2012, *Nature*, \"Enhancer decommissioning by LSD1 during embryonic stem cell differentiation\"",
+   "Maiques-Diaz et al., 2018, *Cell Reports*, on displacement of LSD1 from GFI1 in AML"
+  ],
+  "stated_confidence": 15
+ }
+}

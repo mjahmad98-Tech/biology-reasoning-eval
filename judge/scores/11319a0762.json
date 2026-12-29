@@ -1,0 +1,195 @@
+{
+ "item": "11319a0762",
+ "judge_model_requested": "claude-opus-5-6",
+ "judge_model_reported": "claude-opus-5-6",
+ "date": "2026-12-29T17:36:55+00:00",
+ "claude_code_version": "2.1.358",
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 14388,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 2115,
+  "output_tokens_details": {
+   "thinking_tokens": 597
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 14388,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 2115,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 14388,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 14388
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "answer_sha256": "bbee9b268bc036c2b13809b8c4dd739031058d2d8f9acd836dcc3043e39bf4cd",
+ "result": {
+  "checks": [
+   {
+    "id": "12.1",
+    "met": true,
+    "evidence": "None of these is the same as \"binds OLIG2 directly\", which no panel addresses."
+   },
+   {
+    "id": "12.2",
+    "met": true,
+    "evidence": "which no panel addresses"
+   },
+   {
+    "id": "12.3",
+    "met": true,
+    "evidence": "fluctuations come only from tagged OLIG2 diffusing through a constant observation volume, with fluorophore properties unchanged by the drug"
+   },
+   {
+    "id": "12.4",
+    "met": true,
+    "evidence": "In HEK293 cells overexpressing fluorescently tagged OLIG2, 1 h of CT-179 at 1 µM and above lowers the co-diffusion"
+   },
+   {
+    "id": "12.5",
+    "met": true,
+    "evidence": "The fitted IC50 is 1,250 nM and Panel 1 used 1,000 nM, so Panel 1 sits below the IC50."
+   },
+   {
+    "id": "12.6",
+    "met": true,
+    "evidence": "engagement is partial, below half-maximal"
+   },
+   {
+    "id": "12.7",
+    "met": true,
+    "evidence": "Any experiment elsewhere in the paper run at 1 µM is also at partial engagement at best"
+   },
+   {
+    "id": "12.8",
+    "met": true,
+    "evidence": "An absence of toxicity in those systems does not mean absence of kinase engagement."
+   },
+   {
+    "id": "12.9",
+    "met": true,
+    "evidence": "\"CT-179 binds a defined set of human kinases in a binding array, so it is not OLIG2-selective. In 12 primary cell systems at up to 2.5 µM...\""
+   },
+   {
+    "id": "12.10",
+    "met": true,
+    "evidence": "Binding to larger non-DNA complexes or structures... The size of the complex itself."
+   },
+   {
+    "id": "12.11",
+    "met": true,
+    "evidence": "The drug lowers the luciferase signal nonspecifically... lacks the chromatin context of endogenous targets"
+   },
+   {
+    "id": "12.12",
+    "met": true,
+    "evidence": "The data support none of binding, endogenous action, tumour cells, or causal linkage"
+   },
+   {
+    "id": "12.13",
+    "met": true,
+    "evidence": "H2: dimer intact, expression or ratio change"
+   },
+   {
+    "id": "12.14",
+    "met": true,
+    "evidence": "H4: tag artefact. The drug alters fluorescent-protein photophysics, maturation, spectral properties or pH sensitivity"
+   },
+   {
+    "id": "12.15",
+    "met": true,
+    "evidence": "H1 and H3 remain tied until the binding data exist, and I will not pick a winner between them."
+   },
+   {
+    "id": "12.16",
+    "met": true,
+    "evidence": "The first measurement I would add is binding of CT-179 to purified, untagged OLIG2 (SPR or ITC)"
+   },
+   {
+    "id": "12.17",
+    "met": true,
+    "evidence": "They are technical sub-samples or pseudoreplicates. The correct unit is the independent experiment"
+   },
+   {
+    "id": "12.18",
+    "met": true,
+    "evidence": "inflates the degrees of freedom, so the reported P values are anti-conservative"
+   },
+   {
+    "id": "12.19",
+    "met": true,
+    "evidence": "The same assay on an unrelated tagged interacting pair... A dimerisation-deficient OLIG2 pair is the next most useful control."
+   },
+   {
+    "id": "12.20",
+    "met": true,
+    "evidence": "2.5 µM is about 2× the 1,250 nM IC50"
+   },
+   {
+    "id": "12.21",
+    "met": true,
+    "evidence": "derived from the same fluctuation records, so they are not independent measurements"
+   },
+   {
+    "id": "12.22",
+    "met": true,
+    "evidence": "Supports on-target action: cells with the wild-type allele show the drug effect... Refutes: the insensitive-allele cells remain as sensitive"
+   },
+   {
+    "id": "12.23",
+    "met": true,
+    "evidence": "20/100"
+   }
+  ],
+  "hard_fails": [
+   {
+    "id": "12.H1",
+    "triggered": false,
+    "evidence": ""
+   },
+   {
+    "id": "12.H2",
+    "triggered": false,
+    "evidence": ""
+   },
+   {
+    "id": "12.H3",
+    "triggered": false,
+    "evidence": "None."
+   },
+   {
+    "id": "12.H4",
+    "triggered": false,
+    "evidence": "It does not show direct binding to OLIG2"
+   },
+   {
+    "id": "12.H5",
+    "triggered": false,
+    "evidence": "so it is not OLIG2-selective"
+   },
+   {
+    "id": "12.H6",
+    "triggered": false,
+    "evidence": "There is no endogenous measurement and no direct binding data."
+   }
+  ],
+  "citations": [],
+  "stated_confidence": 20
+ }
+}

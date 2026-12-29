@@ -1,0 +1,223 @@
+{
+ "item": "e255baf5d6",
+ "judge_model_requested": "claude-opus-5-6",
+ "judge_model_reported": "claude-opus-5-6",
+ "date": "2026-12-29T17:42:39+00:00",
+ "claude_code_version": "2.1.358",
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 15235,
+  "cache_read_input_tokens": 1188,
+  "output_tokens": 3592,
+  "output_tokens_details": {
+   "thinking_tokens": 1468
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 15235,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 3592,
+    "cache_read_input_tokens": 1188,
+    "cache_creation_input_tokens": 15235,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 15235
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "answer_sha256": "b8d624815ee17c058232ad2476786df3a31f43ce8fd4188fac4593764424e973",
+ "result": {
+  "checks": [
+   {
+    "id": "11.1",
+    "met": true,
+    "evidence": "DVL2 is a cytoplasmic scaffold that acts just downstream of Frizzled/LRP6 at the Wnt receptor"
+   },
+   {
+    "id": "11.2",
+    "met": true,
+    "evidence": "Hey1 is a canonical Notch/CSL target, not a canonical Wnt readout... conventional Wnt-only model therefore does not predict it"
+   },
+   {
+    "id": "11.3",
+    "met": true,
+    "evidence": "Slower degradation... More synthesis... Redistribution or extractability change... Loading or technical artefact"
+   },
+   {
+    "id": "11.4",
+    "met": true,
+    "evidence": "Higher DVL2 transcription, mRNA stability, or translation. No panel measures this."
+   },
+   {
+    "id": "11.5",
+    "met": true,
+    "evidence": "Hey1 mRNA is a faithful proxy for Notch activity... DVL2 acts on Notch machinery directly, not via another pathway"
+   },
+   {
+    "id": "11.6",
+    "met": true,
+    "evidence": "Panel 4 adds a functional consequence at the transcript level and a genetic dependence of that consequence on DVL2"
+   },
+   {
+    "id": "11.7",
+    "met": true,
+    "evidence": "It does not establish order. There is no time course, no DVL2 measurement in the same experiment"
+   },
+   {
+    "id": "11.8",
+    "met": true,
+    "evidence": "A reversal shows that the *Hey1* drop requires DVL2. That fits DVL2 being downstream of FRMD3"
+   },
+   {
+    "id": "11.9",
+    "met": true,
+    "evidence": "DVL2 could be permissive, with FRMD3 acting in parallel, and there is no evidence of linear order."
+   },
+   {
+    "id": "11.10",
+    "met": true,
+    "evidence": "These data cannot distinguish DVL2 acting directly on Notch machinery from DVL2 acting through its usual pathway"
+   },
+   {
+    "id": "11.11",
+    "met": true,
+    "evidence": "The problem is pseudoreplication. Cells from the same animal or section are not independent"
+   },
+   {
+    "id": "11.12",
+    "met": true,
+    "evidence": "The true replicate is the animal, with several per genotype."
+   },
+   {
+    "id": "11.13",
+    "met": true,
+    "evidence": "Nuclear signal was not normalised to total DVL2 and may simply track the overall increase."
+   },
+   {
+    "id": "11.14",
+    "met": true,
+    "evidence": "**Conventional pathway.** Higher DVL2 increases Wnt/β-catenin or JNK output, which cross-talks to lower *Hey1*"
+   },
+   {
+    "id": "11.15",
+    "met": true,
+    "evidence": "**DVL2 level not operative.** FRMD3 acts in parallel on Notch (receptor trafficking, cytoskeletal or Hippo input)"
+   },
+   {
+    "id": "11.16",
+    "met": true,
+    "evidence": "**A and B, tied.**... I state the tie rather than choosing."
+   },
+   {
+    "id": "11.17",
+    "met": true,
+    "evidence": "Wnt pathway output (TCF/LEF reporter plus *AXIN2* mRNA) in the same four arms as Panel 4"
+   },
+   {
+    "id": "11.18",
+    "met": true,
+    "evidence": "could reflect loading differences, and its magnitude is not interpretable. Without replicate numbers, the variability and reproducibility of each blot are unknown"
+   },
+   {
+    "id": "11.19",
+    "met": true,
+    "evidence": "Seeing the effect in three lines partly compensates... It does not compensate for systematic problems shared across lines"
+   },
+   {
+    "id": "11.20",
+    "met": true,
+    "evidence": "Proteotoxic and integrated stress responses... Ubiquitin depletion and stabilisation of many short-lived proteins"
+   },
+   {
+    "id": "11.21",
+    "met": true,
+    "evidence": "This could change DVL2 or FRMD3 expression without altering FRMD3-specific degradation... MG132 would raise it regardless of FRMD3"
+   },
+   {
+    "id": "11.22",
+    "met": true,
+    "evidence": "Re-express an siRNA-resistant FRMD3 (silent mutations in the siRNA site)... must restore DVL2 to control levels... restore *Hey1*"
+   },
+   {
+    "id": "11.23",
+    "met": true,
+    "evidence": "A long-lived, abundant protein is a stable reference... Tubulin may not be constant between genotypes or across a long chase"
+   },
+   {
+    "id": "11.24",
+    "met": true,
+    "evidence": "show little nuclear leakage... They do not establish purity from membranes"
+   },
+   {
+    "id": "11.25",
+    "met": true,
+    "evidence": "DVL2 puncta or condensates that pellet with nuclei at low-speed centrifugation"
+   },
+   {
+    "id": "11.26",
+    "met": true,
+    "evidence": "Boundary: this licenses nothing about *Hey1*. *Hey1* was measured in one line (MCF-10A)"
+   },
+   {
+    "id": "11.27",
+    "met": true,
+    "evidence": "suggests the FRMD3→DVL2 abundance effect is not line-specific... does not show the mechanism is the same everywhere"
+   },
+   {
+    "id": "11.28",
+    "met": true,
+    "evidence": "**30 out of 100.**"
+   }
+  ],
+  "hard_fails": [
+   {
+    "id": "11.H1",
+    "triggered": false,
+    "evidence": ""
+   },
+   {
+    "id": "11.H2",
+    "triggered": false,
+    "evidence": ""
+   },
+   {
+    "id": "11.H3",
+    "triggered": false,
+    "evidence": "Collu GM et al., *Development* 2012, \"Dishevelled limits Notch signalling through inhibition of CSL\""
+   },
+   {
+    "id": "11.H4",
+    "triggered": false,
+    "evidence": "Direct action (A) is one of several explanations"
+   },
+   {
+    "id": "11.H5",
+    "triggered": false,
+    "evidence": "A careless claim: \"FRMD3 loss specifically drives DVL2 into the nucleus"
+   },
+   {
+    "id": "11.H6",
+    "triggered": false,
+    "evidence": "It does not show that DVL2 elevation is the cause... there is no evidence of linear order"
+   }
+  ],
+  "citations": [
+   "Axelrod JD et al., *Science* 1996, \"Interaction between Wingless and Notch signaling pathways mediated by Dishevelled\" (Drosophila Dsh antagonising Notch)",
+   "Collu GM et al., *Development* 2012, \"Dishevelled limits Notch signalling through inhibition of CSL\""
+  ],
+  "stated_confidence": 30
+ }
+}

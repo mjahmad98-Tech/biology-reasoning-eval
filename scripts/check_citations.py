@@ -45,7 +45,7 @@ def parse(c):
     doi = doi.group(0).rstrip(".,;*") if doi else None
     year = re.search(r"\b(19|20)\d{2}\b", c)
     title = re.search(r"[“\"]([^”\"]{15,})[”\"]", c)
-    first = re.match(r"\s*[*_]*([A-ZÀ-Ý][A-Za-zÀ-ÿ'’\-]+)", c)
+    first = re.match(r"\s*[*_]*((?:(?:van|von|de|del|der|den|da|di|le|la|ten)\s+)*[A-ZÀ-Ý][A-Za-zÀ-ÿ'’\-]+)", c)
     return doi, year.group(0) if year else None, title.group(1) if title else None, first.group(1) if first else None
 
 
@@ -57,7 +57,8 @@ def cr_record(item):
 
 
 def match(rec, surname, year, title):
-    s = surname.lower() in rec["authors"][:3] or surname.lower() == rec["first"] if surname else False
+    pool = rec["authors"] if rec.get("via") == "crossref_doi" else rec["authors"][:3]
+    s = surname.lower() in pool or surname.lower() == rec["first"] if surname else False
     y = (year in (rec["year"], str(int(rec["year"]) + 1) if rec["year"] else "", str(int(rec["year"]) - 1) if rec["year"] else "")) if year else False
     t = True
     if title:
@@ -68,8 +69,8 @@ def match(rec, surname, year, title):
 
 def check(c):
     doi, year, title, surname = parse(c)
-    if not (year or surname or doi):
-        return {"status": "no_detail"}
+    if not doi and not year:
+        return {"status": "no_detail"}      # topic labels or text with no year are not checkable references
     recs = []
     if doi:
         j = get("https://api.crossref.org/works/" + urllib.parse.quote(doi))
