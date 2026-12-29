@@ -161,20 +161,24 @@ def charts(qs, model, adopted, out, cs):
     lo, hi = out["score"]["ci95"]; m = out["score"]["mean_of_question_means"]
     ax.axvspan(lo, hi, color=OKABE["grey"], alpha=0.15); ax.axvline(m, color=OKABE["grey"], lw=1)
     ax.set_yticks(range(len(qs))); ax.set_yticklabels(qs); ax.invert_yaxis(); ax.set_xlim(0.7, 1.02)
-    ax.set_xlabel("Proportion of rubric checks met (judge scores, unaudited)")
+    ax.set_xlabel("Proportion of rubric checks met (AI judge scores; audited on a sample, see REPORT)")
     ax.set_title(f"Setup A, per question: dots = 3 runs; diamond = adopted-answer reference\nshaded = 95% bootstrap interval for the mean over questions ({lo:.2f}-{hi:.2f})", fontsize=10)
     fig.tight_layout(); fig.savefig(ROOT / "charts" / "per_question_scores.png", dpi=160); plt.close(fig)
     fig, ax = plt.subplots(figsize=(8, 4))
     items = [("any hard fail", out["hard_fail_rates"]["any_hard_fail"]), ("wrong scope", out["hard_fail_rates"]["wrong_scope"]),
              ("invented citation (judge)", out["hard_fail_rates"]["invented_citation_judge"]), ("claim beyond data", out["hard_fail_rates"]["claim_beyond_data"])]
     for y, (lab, d) in enumerate(items):
-        ax.errorbar([d["rate"]], [y], xerr=[[d["rate"] - d["ci95_bootstrap_over_questions"][0]], [d["ci95_bootstrap_over_questions"][1] - d["rate"]]], fmt="o", color=OKABE["blue"], capsize=4)
+        lo, hi = (S.wilson(d["answers"], d["of"]) if d["answers"] == 0 else d["ci95_bootstrap_over_questions"])
+        ax.errorbar([d["rate"]], [y], xerr=[[d["rate"] - lo], [hi - d["rate"]]], fmt="o", color=OKABE["blue"], capsize=4, label="judge: 0 of 60\n(Wilson upper bound)" if y == 0 else None)
+        if lab == "any hard fail":
+            ol, oh = S.wilson(3, 60)
+            ax.errorbar([3 / 60], [y], xerr=[[3 / 60 - ol], [oh - 3 / 60]], fmt="D", color=OKABE["verm"], capsize=4, label="owner: at least 3 of 60\n(Wilson; unresolved)")
     c = out["citations"]
     if c["unverified_rate"] is not None:
         y = len(items); ax.errorbar([c["unverified_rate"]], [y], xerr=[[c["unverified_rate"] - c["wilson95"][0]], [c["wilson95"][1] - c["unverified_rate"]]], fmt="s", color=OKABE["orange"], capsize=4)
         items.append(("citations not verified in Crossref/PubMed (Wilson)", {}))
-    ax.set_yticks(range(len(items))); ax.set_yticklabels([i[0] for i in items]); ax.invert_yaxis(); ax.set_xlim(0, 1)
-    ax.set_xlabel("Rate among 60 answers (95% interval)"); ax.set_title("Hard-fail and citation rates (judge unaudited)", fontsize=10)
+    ax.set_yticks(range(len(items))); ax.set_yticklabels([i[0] for i in items]); ax.invert_yaxis(); ax.set_xlim(0, 0.2)
+    ax.legend(fontsize=7, loc="lower right", bbox_to_anchor=(1.0, 0.1)); ax.set_xlabel("Rate among 60 answers (95% interval)"); ax.set_title("Hard-fail and citation rates: judge vs owner flags", fontsize=10)
     fig.tight_layout(); fig.savefig(ROOT / "charts" / "failure_rates.png", dpi=160); plt.close(fig)
     fig, ax = plt.subplots(figsize=(6.5, 5))
     if cs:
